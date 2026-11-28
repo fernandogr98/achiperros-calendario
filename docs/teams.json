@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:30",
+ "updated": "2026-11-28T22:00",
  "competitions": [
   {
    "id": "409114",
@@ -10,14 +10,14 @@
      "name": "BURDEL KING",
      "pos": 1,
      "phase": "",
-     "pj": 8,
-     "g": 7,
+     "pj": 9,
+     "g": 8,
      "e": 0,
      "p": 1,
-     "gf": 44,
+     "gf": 46,
      "gc": 13,
-     "dg": 31,
-     "pts": 21,
+     "dg": 33,
+     "pts": 24,
      "form": [
       "V",
       "V",
@@ -80,6 +80,13 @@
        "home": "BURDEL KING",
        "away": "LOS PATXIS FC",
        "score": "8-0",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-28T20:00:00",
+       "home": "CDE FORUSIA",
+       "away": "BURDEL KING",
+       "score": "0-2",
        "result": "V"
       }
      ]
@@ -247,20 +254,20 @@
      "name": "CDE FORUSIA",
      "pos": 4,
      "phase": "",
-     "pj": 7,
+     "pj": 8,
      "g": 6,
      "e": 0,
-     "p": 1,
+     "p": 2,
      "gf": 35,
-     "gc": 14,
-     "dg": 21,
+     "gc": 16,
+     "dg": 19,
      "pts": 18,
      "form": [
       "V",
       "V",
-      "V",
       "D",
-      "V"
+      "V",
+      "D"
      ],
      "matches": [
       {
@@ -311,6 +318,13 @@
        "away": "CDE FORUSIA",
        "score": "5-11",
        "result": "V"
+      },
+      {
+       "date": "2026-11-28T20:00:00",
+       "home": "CDE FORUSIA",
+       "away": "BURDEL KING",
+       "score": "0-2",
+       "result": "D"
       }
      ]
     },
