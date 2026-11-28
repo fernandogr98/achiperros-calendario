@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T08:00",
+ "updated": "2026-11-28T19:30",
  "competitions": [
   {
    "id": "409114",
@@ -473,9 +473,88 @@
      ]
     },
     {
+     "id": "2870267",
+     "name": "BARÇA MURAI",
+     "pos": 7,
+     "phase": "",
+     "pj": 8,
+     "g": 4,
+     "e": 0,
+     "p": 4,
+     "gf": 28,
+     "gc": 23,
+     "dg": 5,
+     "pts": 12,
+     "form": [
+      "V",
+      "D",
+      "V",
+      "V",
+      "V"
+     ],
+     "matches": [
+      {
+       "date": "2026-09-20T19:00:00",
+       "home": "BARÇA MURAI",
+       "away": "GALÁCTICOS FC",
+       "score": "2-4",
+       "result": "D"
+      },
+      {
+       "date": "2026-10-04T19:00:00",
+       "home": "BARÇA MURAI",
+       "away": "ACHIPERROS FC",
+       "score": "3-6",
+       "result": "D"
+      },
+      {
+       "date": "2026-10-10T18:00:00",
+       "home": "BURDEL KING",
+       "away": "BARÇA MURAI",
+       "score": "4-0",
+       "result": "D"
+      },
+      {
+       "date": "2026-11-06T21:00:00",
+       "home": "BARÇA MURAI",
+       "away": "MANCHESTER PITIS",
+       "score": "3-0",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-07T17:00:00",
+       "home": "BARÇA MURAI",
+       "away": "SEITO DURO FC",
+       "score": "1-2",
+       "result": "D"
+      },
+      {
+       "date": "2026-11-15T20:00:00",
+       "home": "LOS DE SIEMPRE FC",
+       "away": "BARÇA MURAI",
+       "score": "3-5",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-21T20:00:00",
+       "home": "BARÇA MURAI",
+       "away": "BASTARD MÜNCHEN",
+       "score": "7-2",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-28T18:00:00",
+       "home": "LOS PATXIS FC",
+       "away": "BARÇA MURAI",
+       "score": "2-7",
+       "result": "V"
+      }
+     ]
+    },
+    {
      "id": "2538199",
      "name": "SKUAD DEL GÜEBO",
-     "pos": 7,
+     "pos": 8,
      "phase": "",
      "pj": 8,
      "g": 3,
@@ -554,7 +633,7 @@
     {
      "id": "1899890",
      "name": "GALÁCTICOS FC",
-     "pos": 8,
+     "pos": 9,
      "phase": "",
      "pj": 9,
      "g": 3,
@@ -640,7 +719,7 @@
     {
      "id": "2726443",
      "name": "LEGIÓN SUR F.C.",
-     "pos": 9,
+     "pos": 10,
      "phase": "",
      "pj": 9,
      "g": 3,
@@ -726,7 +805,7 @@
     {
      "id": "2723836",
      "name": "LOS DE SIEMPRE FC",
-     "pos": 10,
+     "pos": 11,
      "phase": "",
      "pj": 8,
      "g": 3,
@@ -798,78 +877,6 @@
        "home": "MANCHESTER PITIS",
        "away": "LOS DE SIEMPRE FC",
        "score": "0-3",
-       "result": "V"
-      }
-     ]
-    },
-    {
-     "id": "2870267",
-     "name": "BARÇA MURAI",
-     "pos": 11,
-     "phase": "",
-     "pj": 7,
-     "g": 3,
-     "e": 0,
-     "p": 4,
-     "gf": 21,
-     "gc": 21,
-     "dg": 0,
-     "pts": 9,
-     "form": [
-      "D",
-      "V",
-      "D",
-      "V",
-      "V"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-20T19:00:00",
-       "home": "BARÇA MURAI",
-       "away": "GALÁCTICOS FC",
-       "score": "2-4",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-04T19:00:00",
-       "home": "BARÇA MURAI",
-       "away": "ACHIPERROS FC",
-       "score": "3-6",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-10T18:00:00",
-       "home": "BURDEL KING",
-       "away": "BARÇA MURAI",
-       "score": "4-0",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-06T21:00:00",
-       "home": "BARÇA MURAI",
-       "away": "MANCHESTER PITIS",
-       "score": "3-0",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-07T17:00:00",
-       "home": "BARÇA MURAI",
-       "away": "SEITO DURO FC",
-       "score": "1-2",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-15T20:00:00",
-       "home": "LOS DE SIEMPRE FC",
-       "away": "BARÇA MURAI",
-       "score": "3-5",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-21T20:00:00",
-       "home": "BARÇA MURAI",
-       "away": "BASTARD MÜNCHEN",
-       "score": "7-2",
        "result": "V"
       }
      ]
@@ -958,13 +965,13 @@
      "name": "LOS PATXIS FC",
      "pos": 13,
      "phase": "",
-     "pj": 8,
+     "pj": 9,
      "g": 0,
      "e": 1,
-     "p": 7,
-     "gf": 11,
-     "gc": 63,
-     "dg": -52,
+     "p": 8,
+     "gf": 13,
+     "gc": 70,
+     "dg": -57,
      "pts": 1,
      "form": [
       "D",
@@ -1028,6 +1035,13 @@
        "home": "BURDEL KING",
        "away": "LOS PATXIS FC",
        "score": "8-0",
+       "result": "D"
+      },
+      {
+       "date": "2026-11-28T18:00:00",
+       "home": "LOS PATXIS FC",
+       "away": "BARÇA MURAI",
+       "score": "2-7",
        "result": "D"
       }
      ]
