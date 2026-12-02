@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:00",
+ "updated": "2026-12-02T20:10",
  "competitions": [
   {
    "id": "409114",
@@ -96,17 +96,17 @@
      "name": "SEITO DURO FC",
      "pos": 2,
      "phase": "",
-     "pj": 8,
-     "g": 7,
+     "pj": 9,
+     "g": 8,
      "e": 0,
      "p": 1,
-     "gf": 32,
-     "gc": 16,
-     "dg": 16,
-     "pts": 21,
+     "gf": 42,
+     "gc": 17,
+     "dg": 25,
+     "pts": 24,
      "form": [
-      "V",
       "D",
+      "V",
       "V",
       "V",
       "V"
@@ -167,6 +167,13 @@
        "away": "SEITO DURO FC",
        "score": "2-5",
        "result": "V"
+      },
+      {
+       "date": "2026-11-29T13:00:00",
+       "home": "SEITO DURO FC",
+       "away": "ACHIPERROS FC",
+       "score": "10-1",
+       "result": "V"
       }
      ]
     },
@@ -175,20 +182,20 @@
      "name": "ACHIPERROS FC",
      "pos": 3,
      "phase": "",
-     "pj": 8,
+     "pj": 9,
      "g": 6,
      "e": 1,
-     "p": 1,
-     "gf": 45,
-     "gc": 14,
-     "dg": 31,
+     "p": 2,
+     "gf": 46,
+     "gc": 24,
+     "dg": 22,
      "pts": 19,
      "form": [
-      "D",
       "V",
       "V",
       "E",
-      "V"
+      "V",
+      "D"
      ],
      "matches": [
       {
@@ -246,6 +253,13 @@
        "away": "SKUAD DEL GÜEBO",
        "score": "3-0",
        "result": "V"
+      },
+      {
+       "date": "2026-11-29T13:00:00",
+       "home": "SEITO DURO FC",
+       "away": "ACHIPERROS FC",
+       "score": "10-1",
+       "result": "D"
       }
      ]
     },
@@ -900,20 +914,20 @@
      "name": "BASTARD MÜNCHEN",
      "pos": 12,
      "phase": "",
-     "pj": 8,
-     "g": 1,
+     "pj": 9,
+     "g": 2,
      "e": 1,
      "p": 6,
-     "gf": 13,
-     "gc": 28,
-     "dg": -15,
-     "pts": 4,
+     "gf": 23,
+     "gc": 29,
+     "dg": -6,
+     "pts": 7,
      "form": [
-      "D",
       "D",
       "V",
       "D",
-      "D"
+      "D",
+      "V"
      ],
      "matches": [
       {
@@ -971,6 +985,13 @@
        "away": "BASTARD MÜNCHEN",
        "score": "7-2",
        "result": "D"
+      },
+      {
+       "date": "2026-11-29T14:00:00",
+       "home": "BASTARD MÜNCHEN",
+       "away": "MANCHESTER PITIS",
+       "score": "10-1",
+       "result": "V"
       }
      ]
     },
@@ -1065,13 +1086,13 @@
      "name": "MANCHESTER PITIS",
      "pos": 14,
      "phase": "",
-     "pj": 8,
+     "pj": 9,
      "g": 0,
      "e": 0,
-     "p": 8,
-     "gf": 0,
-     "gc": 24,
-     "dg": -24,
+     "p": 9,
+     "gf": 1,
+     "gc": 34,
+     "dg": -33,
      "pts": 0,
      "form": [
       "D",
@@ -1135,6 +1156,13 @@
        "home": "MANCHESTER PITIS",
        "away": "LOS DE SIEMPRE FC",
        "score": "0-3",
+       "result": "D"
+      },
+      {
+       "date": "2026-11-29T14:00:00",
+       "home": "BASTARD MÜNCHEN",
+       "away": "MANCHESTER PITIS",
+       "score": "10-1",
        "result": "D"
       }
      ]
@@ -1283,96 +1311,24 @@
      ]
     },
     {
-     "id": "2874265",
-     "name": "CREATIVE PROJECT",
-     "pos": 3,
-     "phase": "Fase oro",
-     "pj": 7,
-     "g": 4,
-     "e": 1,
-     "p": 2,
-     "gf": 61,
-     "gc": 23,
-     "dg": 38,
-     "pts": 13,
-     "form": [
-      "D",
-      "V",
-      "V",
-      "V",
-      "V"
-     ],
-     "matches": [
-      {
-       "date": "2026-10-01T21:15:00",
-       "home": "CREATIVE PROJECT",
-       "away": "SANFERDOG",
-       "score": "2-2",
-       "result": "E"
-      },
-      {
-       "date": "2026-10-06T22:15:00",
-       "home": "CREATIVE PROJECT",
-       "away": "ACHIPERROS FC",
-       "score": "3-8",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-22T21:15:00",
-       "home": "PUB OSCAR F.C.",
-       "away": "CREATIVE PROJECT",
-       "score": "3-0",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-27T22:15:00",
-       "home": "CREATIVE PROJECT",
-       "away": "BARRIO SÉSAMO",
-       "score": "15-1",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-12T21:15:00",
-       "home": "FONTANERÍA RUBIO",
-       "away": "CREATIVE PROJECT",
-       "score": "4-16",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-18T22:15:00",
-       "home": "CREATIVE PROJECT",
-       "away": "BAR CON PAN Y TODO NAVALCARNERO",
-       "score": "9-4",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-26T21:15:00",
-       "home": "POLEMICAS APARTE FC",
-       "away": "CREATIVE PROJECT",
-       "score": "1-16",
-       "result": "V"
-      }
-     ]
-    },
-    {
      "id": "1871444",
      "name": "ALLIGATORS",
-     "pos": 4,
+     "pos": 3,
      "phase": "Fase oro",
-     "pj": 7,
-     "g": 4,
+     "pj": 8,
+     "g": 5,
      "e": 1,
      "p": 2,
-     "gf": 45,
-     "gc": 31,
-     "dg": 14,
-     "pts": 13,
+     "gf": 53,
+     "gc": 38,
+     "dg": 15,
+     "pts": 16,
      "form": [
-      "V",
       "D",
       "V",
       "V",
-      "E"
+      "E",
+      "V"
      ],
      "matches": [
       {
@@ -1423,13 +1379,178 @@
        "away": "F.C SKBIA-2",
        "score": "5-5",
        "result": "E"
+      },
+      {
+       "date": "2026-12-01T21:15:00",
+       "home": "CREATIVE PROJECT",
+       "away": "ALLIGATORS",
+       "score": "7-8",
+       "result": "V"
+      }
+     ]
+    },
+    {
+     "id": "2806044",
+     "name": "CDE FORUSIA",
+     "pos": 4,
+     "phase": "Fase oro",
+     "pj": 8,
+     "g": 5,
+     "e": 0,
+     "p": 3,
+     "gf": 60,
+     "gc": 40,
+     "dg": 20,
+     "pts": 15,
+     "form": [
+      "V",
+      "V",
+      "D",
+      "V",
+      "V"
+     ],
+     "matches": [
+      {
+       "date": "2026-09-29T21:15:00",
+       "home": "FONTANERÍA RUBIO",
+       "away": "CDE FORUSIA",
+       "score": "4-3",
+       "result": "D"
+      },
+      {
+       "date": "2026-10-07T22:15:00",
+       "home": "CDE FORUSIA",
+       "away": "BAR CON PAN Y TODO NAVALCARNERO",
+       "score": "7-6",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-20T22:15:00",
+       "home": "POLEMICAS APARTE FC",
+       "away": "CDE FORUSIA",
+       "score": "6-5",
+       "result": "D"
+      },
+      {
+       "date": "2026-11-05T21:15:00",
+       "home": "CDE FORUSIA",
+       "away": "ALLIGATORS",
+       "score": "8-6",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-11T21:15:00",
+       "home": "BETA - PUBLIX CF",
+       "away": "CDE FORUSIA",
+       "score": "4-9",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-16T22:15:00",
+       "home": "SANFERDOG",
+       "away": "CDE FORUSIA",
+       "score": "6-5",
+       "result": "D"
+      },
+      {
+       "date": "2026-11-24T21:15:00",
+       "home": "CDE FORUSIA",
+       "away": "RECRELEGENS F.C.",
+       "score": "10-6",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-30T21:15:00",
+       "home": "MONSINES FC",
+       "away": "CDE FORUSIA",
+       "score": "2-13",
+       "result": "V"
+      }
+     ]
+    },
+    {
+     "id": "2874265",
+     "name": "CREATIVE PROJECT",
+     "pos": 5,
+     "phase": "Fase plata",
+     "pj": 8,
+     "g": 4,
+     "e": 1,
+     "p": 3,
+     "gf": 68,
+     "gc": 31,
+     "dg": 37,
+     "pts": 13,
+     "form": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "D"
+     ],
+     "matches": [
+      {
+       "date": "2026-10-01T21:15:00",
+       "home": "CREATIVE PROJECT",
+       "away": "SANFERDOG",
+       "score": "2-2",
+       "result": "E"
+      },
+      {
+       "date": "2026-10-06T22:15:00",
+       "home": "CREATIVE PROJECT",
+       "away": "ACHIPERROS FC",
+       "score": "3-8",
+       "result": "D"
+      },
+      {
+       "date": "2026-10-22T21:15:00",
+       "home": "PUB OSCAR F.C.",
+       "away": "CREATIVE PROJECT",
+       "score": "3-0",
+       "result": "D"
+      },
+      {
+       "date": "2026-10-27T22:15:00",
+       "home": "CREATIVE PROJECT",
+       "away": "BARRIO SÉSAMO",
+       "score": "15-1",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-12T21:15:00",
+       "home": "FONTANERÍA RUBIO",
+       "away": "CREATIVE PROJECT",
+       "score": "4-16",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-18T22:15:00",
+       "home": "CREATIVE PROJECT",
+       "away": "BAR CON PAN Y TODO NAVALCARNERO",
+       "score": "9-4",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-26T21:15:00",
+       "home": "POLEMICAS APARTE FC",
+       "away": "CREATIVE PROJECT",
+       "score": "1-16",
+       "result": "V"
+      },
+      {
+       "date": "2026-12-01T21:15:00",
+       "home": "CREATIVE PROJECT",
+       "away": "ALLIGATORS",
+       "score": "7-8",
+       "result": "D"
       }
      ]
     },
     {
      "id": "30129",
      "name": "PUB OSCAR F.C.",
-     "pos": 5,
+     "pos": 6,
      "phase": "Fase plata",
      "pj": 6,
      "g": 4,
@@ -1494,7 +1615,7 @@
     {
      "id": "1327061",
      "name": "BAR CON PAN Y TODO NAVALCARNERO",
-     "pos": 6,
+     "pos": 7,
      "phase": "Fase plata",
      "pj": 7,
      "g": 4,
@@ -1564,96 +1685,24 @@
      ]
     },
     {
-     "id": "2806044",
-     "name": "CDE FORUSIA",
-     "pos": 7,
-     "phase": "Fase plata",
-     "pj": 7,
-     "g": 4,
-     "e": 0,
-     "p": 3,
-     "gf": 47,
-     "gc": 38,
-     "dg": 9,
-     "pts": 12,
-     "form": [
-      "D",
-      "V",
-      "V",
-      "D",
-      "V"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-29T21:15:00",
-       "home": "FONTANERÍA RUBIO",
-       "away": "CDE FORUSIA",
-       "score": "4-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-07T22:15:00",
-       "home": "CDE FORUSIA",
-       "away": "BAR CON PAN Y TODO NAVALCARNERO",
-       "score": "7-6",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-20T22:15:00",
-       "home": "POLEMICAS APARTE FC",
-       "away": "CDE FORUSIA",
-       "score": "6-5",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-05T21:15:00",
-       "home": "CDE FORUSIA",
-       "away": "ALLIGATORS",
-       "score": "8-6",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-11T21:15:00",
-       "home": "BETA - PUBLIX CF",
-       "away": "CDE FORUSIA",
-       "score": "4-9",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-16T22:15:00",
-       "home": "SANFERDOG",
-       "away": "CDE FORUSIA",
-       "score": "6-5",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-24T21:15:00",
-       "home": "CDE FORUSIA",
-       "away": "RECRELEGENS F.C.",
-       "score": "10-6",
-       "result": "V"
-      }
-     ]
-    },
-    {
      "id": "1871372",
      "name": "MONSINES FC",
      "pos": 8,
      "phase": "Fase plata",
-     "pj": 7,
+     "pj": 8,
      "g": 4,
      "e": 0,
-     "p": 3,
-     "gf": 36,
-     "gc": 27,
-     "dg": 9,
+     "p": 4,
+     "gf": 38,
+     "gc": 40,
+     "dg": -2,
      "pts": 12,
      "form": [
-      "V",
       "D",
       "V",
       "D",
-      "V"
+      "V",
+      "D"
      ],
      "matches": [
       {
@@ -1704,6 +1753,13 @@
        "away": "MONSINES FC",
        "score": "1-2",
        "result": "V"
+      },
+      {
+       "date": "2026-11-30T21:15:00",
+       "home": "MONSINES FC",
+       "away": "CDE FORUSIA",
+       "score": "2-13",
+       "result": "D"
       }
      ]
     },
@@ -1856,20 +1912,20 @@
      "name": "FONTANERÍA RUBIO",
      "pos": 11,
      "phase": "",
-     "pj": 6,
-     "g": 1,
+     "pj": 7,
+     "g": 2,
      "e": 1,
      "p": 4,
-     "gf": 17,
-     "gc": 40,
-     "dg": -23,
-     "pts": 4,
+     "gf": 24,
+     "gc": 44,
+     "dg": -20,
+     "pts": 7,
      "form": [
-      "E",
       "D",
       "D",
       "D",
-      "D"
+      "D",
+      "V"
      ],
      "matches": [
       {
@@ -1913,6 +1969,13 @@
        "away": "FONTANERÍA RUBIO",
        "score": "9-0",
        "result": "D"
+      },
+      {
+       "date": "2026-12-01T22:15:00",
+       "home": "BARRIO SÉSAMO",
+       "away": "FONTANERÍA RUBIO",
+       "score": "4-7",
+       "result": "V"
       }
      ]
     },
@@ -2051,13 +2114,13 @@
      "name": "BARRIO SÉSAMO",
      "pos": 14,
      "phase": "",
-     "pj": 6,
+     "pj": 7,
      "g": 0,
      "e": 0,
-     "p": 6,
-     "gf": 7,
-     "gc": 76,
-     "dg": -69,
+     "p": 7,
+     "gf": 11,
+     "gc": 83,
+     "dg": -72,
      "pts": 0,
      "form": [
       "D",
@@ -2107,6 +2170,13 @@
        "home": "BARRIO SÉSAMO",
        "away": "SANFERDOG",
        "score": "0-17",
+       "result": "D"
+      },
+      {
+       "date": "2026-12-01T22:15:00",
+       "home": "BARRIO SÉSAMO",
+       "away": "FONTANERÍA RUBIO",
+       "score": "4-7",
        "result": "D"
       }
      ]

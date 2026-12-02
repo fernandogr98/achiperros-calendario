@@ -1114,6 +1114,135 @@
   "referee": "TITO GARCIA GARCIA",
   "report": ""
  },
+ "9079578": {
+  "away": [
+   {
+    "name": "SERGIO RIVERA",
+    "num": "7",
+    "stats": {}
+   },
+   {
+    "name": "FERNANDO GALLARDO",
+    "num": "8",
+    "stats": {}
+   },
+   {
+    "name": "RODRIGO ALONSO",
+    "num": "9",
+    "stats": {}
+   },
+   {
+    "name": "DANIEL BAJO",
+    "num": "10",
+    "stats": {
+     "Autogol": 1
+    }
+   },
+   {
+    "name": "VÍCTOR HUGO KARASKIEWICZ",
+    "num": "11",
+    "stats": {}
+   },
+   {
+    "name": "ÁLVARO PASCUAL",
+    "num": "18",
+    "stats": {
+     "Gol": 1
+    }
+   },
+   {
+    "name": "ADRIÁN SIERRA",
+    "num": "19",
+    "stats": {}
+   },
+   {
+    "name": "JORGE ALBERTO RODRÍGUEZ",
+    "num": "24",
+    "stats": {}
+   },
+   {
+    "name": "SEBASTIÁN GALEANO",
+    "num": "29",
+    "stats": {}
+   },
+   {
+    "name": "VÍCTOR ALCARAZ",
+    "num": "33",
+    "stats": {}
+   },
+   {
+    "name": "MANUEL RAMÓN",
+    "num": "73",
+    "stats": {
+     "Gol recibido": 10
+    }
+   }
+  ],
+  "fetched": "2026-12-02",
+  "home": [
+   {
+    "name": "SERGIO MUÑOZ",
+    "num": "4",
+    "stats": {}
+   },
+   {
+    "name": "MIGUEL ANGEL BUITRAGO",
+    "num": "7",
+    "stats": {
+     "Gol": 3,
+     "MVP": 1,
+     "Tarjeta Amarilla": 1
+    }
+   },
+   {
+    "name": "SAMUEL SÁNCHEZ",
+    "num": "8",
+    "stats": {}
+   },
+   {
+    "name": "LUCAS VALERA",
+    "num": "10",
+    "stats": {
+     "Gol": 2
+    }
+   },
+   {
+    "name": "ÓSCAR DANIEL VAZQUEZ",
+    "num": "11",
+    "stats": {
+     "Gol": 1
+    }
+   },
+   {
+    "name": "MARCOS OLIVA",
+    "num": "16",
+    "stats": {}
+   },
+   {
+    "name": "MIGUEL MELO",
+    "num": "19",
+    "stats": {
+     "Gol": 2
+    }
+   },
+   {
+    "name": "SAÚL VALERA",
+    "num": "21",
+    "stats": {
+     "Gol": 1
+    }
+   },
+   {
+    "name": "JOSÉ MOLINA",
+    "num": "33",
+    "stats": {
+     "Gol recibido": 1
+    }
+   }
+  ],
+  "referee": "Jaime Ibañez Martínez",
+  "report": ""
+ },
  "9084232": {
   "away": [
    {
