@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:00+01:00",
+ "updated": "2026-12-03T15:30+01:00",
  "competitions": [
   {
    "name": "FÚTBOL 7 FINDE 26/27 1ª DIVISIÓN",
@@ -3711,110 +3711,122 @@
   }
  ],
  "next_rival": {
-  "name": "POLEMICAS APARTE FC",
-  "match_id": "9087081",
+  "name": "BARRIO SÉSAMO",
+  "match_id": "9087057",
   "competition": "FÚTBOL 7 LABORAL 26/27",
-  "date": "2026-12-03T21:15:00",
+  "date": "2026-12-09T22:15:00",
   "venue": "Fútbol 7 Club Deportivo Estoril II",
-  "home": true,
-  "url": "https://www.competize.com/es/matches/view/9087081",
-  "matchday": "Jornada 8",
+  "home": false,
+  "url": "https://www.competize.com/es/matches/view/9087057",
+  "matchday": "Jornada 5",
   "standing": {
-   "pos": 9,
+   "pos": 14,
    "phase": "",
-   "team": "POLEMICAS APARTE FC",
-   "team_id": "2870356",
+   "team": "BARRIO SÉSAMO",
+   "team_id": "30160",
    "j": 7,
-   "g": 4,
+   "g": 0,
    "e": 0,
-   "p": 3,
-   "gf": 30,
-   "gc": 43,
-   "dg": -13,
-   "pts": 12
+   "p": 7,
+   "gf": 11,
+   "gc": 83,
+   "dg": -72,
+   "pts": 0
   },
-  "rival_id": "2870356",
+  "rival_id": "30160",
   "top_scorers": [
    {
-    "Posición": 3,
-    "Nombre": "JESUS JAVIER RODRÍGUEZ",
-    "Equipo": "POLEMICAS APARTE FC",
+    "Posición": 43,
+    "Nombre": "SERGIO CAMACHO",
+    "Equipo": "BARRIO SÉSAMO",
     "Part.": 7,
-    "Goles": 17
+    "Goles": 4
    },
    {
-    "Posición": 54,
-    "Nombre": "JAVIER VAQUERO",
-    "Equipo": "POLEMICAS APARTE FC",
-    "Part.": 7,
+    "Posición": 68,
+    "Nombre": "PABLO MORENO",
+    "Equipo": "BARRIO SÉSAMO",
+    "Part.": 3,
     "Goles": 3
    },
    {
-    "Posición": 67,
-    "Nombre": "ROMAN CASTILLO",
-    "Equipo": "POLEMICAS APARTE FC",
-    "Part.": 4,
+    "Posición": 69,
+    "Nombre": "FRANCESCO CHECHILE",
+    "Equipo": "BARRIO SÉSAMO",
+    "Part.": 2,
     "Goles": 3
    }
   ],
   "sanctions": [],
   "last_results": [
    {
-    "date": "2026-11-26T21:15:00",
-    "home": "POLEMICAS APARTE FC",
-    "away": "CREATIVE PROJECT",
+    "date": "2026-12-01T22:15:00",
+    "home": "BARRIO SÉSAMO",
+    "away": "FONTANERÍA RUBIO",
     "score": [
-     "1",
-     "16"
+     "4",
+     "7"
     ],
     "result": "D",
-    "url": "https://www.competize.com/es/matches/view/9087073"
+    "url": "https://www.competize.com/es/matches/view/9087083"
    },
    {
-    "date": "2026-11-26T21:15:00",
-    "home": "POLEMICAS APARTE FC",
-    "away": "CREATIVE PROJECT",
+    "date": "2026-11-25T21:15:00",
+    "home": "BARRIO SÉSAMO",
+    "away": "SANFERDOG",
     "score": [
-     "1",
-     "16"
+     "0",
+     "17"
     ],
     "result": "D",
-    "url": "https://www.competize.com/es/matches/view/9087073"
+    "url": "https://www.competize.com/es/matches/view/9087070"
    },
    {
-    "date": "2026-11-26T21:15:00",
-    "home": "POLEMICAS APARTE FC",
-    "away": "CREATIVE PROJECT",
+    "date": "2026-11-16T21:15:00",
+    "home": "PUB OSCAR F.C.",
+    "away": "BARRIO SÉSAMO",
     "score": [
-     "1",
-     "16"
+     "18",
+     "2"
     ],
     "result": "D",
-    "url": "https://www.competize.com/es/matches/view/9087073"
+    "url": "https://www.competize.com/es/matches/view/9087069"
    },
    {
-    "date": "2026-11-26T21:15:00",
-    "home": "POLEMICAS APARTE FC",
-    "away": "CREATIVE PROJECT",
+    "date": "2026-10-27T22:15:00",
+    "home": "CREATIVE PROJECT",
+    "away": "BARRIO SÉSAMO",
     "score": [
-     "1",
-     "16"
+     "15",
+     "1"
     ],
     "result": "D",
-    "url": "https://www.competize.com/es/matches/view/9087073"
+    "url": "https://www.competize.com/es/matches/view/9087054"
    },
    {
-    "date": "2026-11-26T21:15:00",
-    "home": "POLEMICAS APARTE FC",
-    "away": "CREATIVE PROJECT",
+    "date": "2026-10-21T21:15:00",
+    "home": "BARRIO SÉSAMO",
+    "away": "F.C SKBIA-2",
     "score": [
-     "1",
-     "16"
+     "2",
+     "11"
     ],
     "result": "D",
-    "url": "https://www.competize.com/es/matches/view/9087073"
+    "url": "https://www.competize.com/es/matches/view/9087044"
    }
   ],
-  "head_to_head": []
+  "head_to_head": [
+   {
+    "date": "2024-12-03T20:30:00",
+    "home": "ACHIPERROS FC",
+    "away": "BARRIO SÉSAMO",
+    "score": [
+     "6",
+     "0"
+    ],
+    "result": "V",
+    "url": "https://www.competize.com/es/matches/view/8029613"
+   }
+  ]
  }
 }
