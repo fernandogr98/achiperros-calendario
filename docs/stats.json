@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:31+01:00",
+ "updated": "2026-12-09T23:01+01:00",
  "competitions": [
   {
    "name": "FÚTBOL 7 FINDE 26/27 1ª DIVISIÓN",
@@ -3711,122 +3711,110 @@
   }
  ],
  "next_rival": {
-  "name": "BARRIO SÉSAMO",
-  "match_id": "9087057",
-  "competition": "FÚTBOL 7 LABORAL 26/27",
-  "date": "2026-12-09T22:15:00",
+  "name": "PORRATHINAIKOS",
+  "match_id": "9079585",
+  "competition": "FÚTBOL 7 FINDE 26/27 1ª DIVISIÓN",
+  "date": "2026-12-12T16:00:00",
   "venue": "Fútbol 7 Club Deportivo Estoril II",
-  "home": false,
-  "url": "https://www.competize.com/es/matches/view/9087057",
-  "matchday": "Jornada 5",
+  "home": true,
+  "url": "https://www.competize.com/es/matches/view/9079585",
+  "matchday": "Jornada 10",
   "standing": {
-   "pos": 14,
+   "pos": 5,
    "phase": "",
-   "team": "BARRIO SÉSAMO",
-   "team_id": "30160",
-   "j": 7,
-   "g": 0,
-   "e": 0,
-   "p": 7,
-   "gf": 11,
-   "gc": 83,
-   "dg": -72,
-   "pts": 0
+   "team": "PORRATHINAIKOS",
+   "team_id": "2870362",
+   "j": 9,
+   "g": 5,
+   "e": 2,
+   "p": 2,
+   "gf": 20,
+   "gc": 15,
+   "dg": 5,
+   "pts": 17
   },
-  "rival_id": "30160",
+  "rival_id": "2870362",
   "top_scorers": [
    {
-    "Posición": 43,
-    "Nombre": "SERGIO CAMACHO",
-    "Equipo": "BARRIO SÉSAMO",
-    "Part.": 7,
+    "Posición": 31,
+    "Nombre": "VLAD ANDREI",
+    "Equipo": "PORRATHINAIKOS",
+    "Part.": 6,
     "Goles": 4
    },
    {
-    "Posición": 68,
-    "Nombre": "PABLO MORENO",
-    "Equipo": "BARRIO SÉSAMO",
-    "Part.": 3,
+    "Posición": 45,
+    "Nombre": "SIRO IBARGOYEN",
+    "Equipo": "PORRATHINAIKOS",
+    "Part.": 6,
     "Goles": 3
    },
    {
-    "Posición": 69,
-    "Nombre": "FRANCESCO CHECHILE",
-    "Equipo": "BARRIO SÉSAMO",
-    "Part.": 2,
-    "Goles": 3
+    "Posición": 76,
+    "Nombre": "ÁLVARO GAGO",
+    "Equipo": "PORRATHINAIKOS",
+    "Part.": 8,
+    "Goles": 1
    }
   ],
   "sanctions": [],
   "last_results": [
    {
-    "date": "2026-12-01T22:15:00",
-    "home": "BARRIO SÉSAMO",
-    "away": "FONTANERÍA RUBIO",
+    "date": "2026-11-22T15:00:00",
+    "home": "PORRATHINAIKOS",
+    "away": "LEGIÓN SUR F.C.",
     "score": [
-     "4",
-     "7"
-    ],
-    "result": "D",
-    "url": "https://www.competize.com/es/matches/view/9087083"
-   },
-   {
-    "date": "2026-11-25T21:15:00",
-    "home": "BARRIO SÉSAMO",
-    "away": "SANFERDOG",
-    "score": [
-     "0",
-     "17"
-    ],
-    "result": "D",
-    "url": "https://www.competize.com/es/matches/view/9087070"
-   },
-   {
-    "date": "2026-11-16T21:15:00",
-    "home": "PUB OSCAR F.C.",
-    "away": "BARRIO SÉSAMO",
-    "score": [
-     "18",
-     "2"
-    ],
-    "result": "D",
-    "url": "https://www.competize.com/es/matches/view/9087069"
-   },
-   {
-    "date": "2026-10-27T22:15:00",
-    "home": "CREATIVE PROJECT",
-    "away": "BARRIO SÉSAMO",
-    "score": [
-     "15",
-     "1"
-    ],
-    "result": "D",
-    "url": "https://www.competize.com/es/matches/view/9087054"
-   },
-   {
-    "date": "2026-10-21T21:15:00",
-    "home": "BARRIO SÉSAMO",
-    "away": "F.C SKBIA-2",
-    "score": [
-     "2",
-     "11"
-    ],
-    "result": "D",
-    "url": "https://www.competize.com/es/matches/view/9087044"
-   }
-  ],
-  "head_to_head": [
-   {
-    "date": "2024-12-03T20:30:00",
-    "home": "ACHIPERROS FC",
-    "away": "BARRIO SÉSAMO",
-    "score": [
-     "6",
+     "3",
      "0"
     ],
     "result": "V",
-    "url": "https://www.competize.com/es/matches/view/8029613"
+    "url": "https://www.competize.com/es/matches/view/9079572"
+   },
+   {
+    "date": "2026-11-22T15:00:00",
+    "home": "PORRATHINAIKOS",
+    "away": "LEGIÓN SUR F.C.",
+    "score": [
+     "3",
+     "0"
+    ],
+    "result": "V",
+    "url": "https://www.competize.com/es/matches/view/9079572"
+   },
+   {
+    "date": "2026-11-22T15:00:00",
+    "home": "PORRATHINAIKOS",
+    "away": "LEGIÓN SUR F.C.",
+    "score": [
+     "3",
+     "0"
+    ],
+    "result": "V",
+    "url": "https://www.competize.com/es/matches/view/9079572"
+   },
+   {
+    "date": "2026-11-22T15:00:00",
+    "home": "PORRATHINAIKOS",
+    "away": "LEGIÓN SUR F.C.",
+    "score": [
+     "3",
+     "0"
+    ],
+    "result": "V",
+    "url": "https://www.competize.com/es/matches/view/9079572"
+   },
+   {
+    "date": "2026-11-22T15:00:00",
+    "home": "PORRATHINAIKOS",
+    "away": "LEGIÓN SUR F.C.",
+    "score": [
+     "3",
+     "0"
+    ],
+    "result": "V",
+    "url": "https://www.competize.com/es/matches/view/9079572"
    }
-  ]
+  ],
+  "head_to_head": []
  }
 }
