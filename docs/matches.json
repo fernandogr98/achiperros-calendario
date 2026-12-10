@@ -1834,6 +1834,119 @@
   "referee": "Sergio De la iglesia de la iglesia",
   "report": ""
  },
+ "9087057": {
+  "away": [
+   {
+    "name": "DIEGO MANZANO",
+    "num": "1",
+    "stats": {
+     "Gol recibido": 1
+    }
+   },
+   {
+    "name": "SERGIO RIVERA",
+    "num": "7",
+    "stats": {
+     "Gol": 1
+    }
+   },
+   {
+    "name": "FERNANDO GALLARDO",
+    "num": "8",
+    "stats": {}
+   },
+   {
+    "name": "RODRIGO ALONSO",
+    "num": "9",
+    "stats": {
+     "Gol": 1
+    }
+   },
+   {
+    "name": "DANIEL BAJO",
+    "num": "10",
+    "stats": {
+     "Gol": 3
+    }
+   },
+   {
+    "name": "ÁLVARO PASCUAL",
+    "num": "18",
+    "stats": {
+     "Gol": 4,
+     "MVP": 1
+    }
+   },
+   {
+    "name": "ROBERTO RIVAS",
+    "num": "22",
+    "stats": {}
+   },
+   {
+    "name": "SEBASTIÁN GALEANO",
+    "num": "29",
+    "stats": {}
+   },
+   {
+    "name": "DAWID DARIUSZ CHRUSCIEL",
+    "num": "78",
+    "stats": {}
+   },
+   {
+    "name": "VÍCTOR CENDRERO",
+    "num": "89",
+    "stats": {
+     "Gol": 2
+    }
+   }
+  ],
+  "fetched": "2026-12-10",
+  "home": [
+   {
+    "name": "ENRIQUE RODRÍGUEZ",
+    "num": "4",
+    "stats": {
+     "Gol": 1
+    }
+   },
+   {
+    "name": "JULIO PRIETO",
+    "num": "7",
+    "stats": {}
+   },
+   {
+    "name": "ENRIQUE ORTIZ RODRIGUEZ",
+    "num": "10",
+    "stats": {}
+   },
+   {
+    "name": "CARLOS CASTUERA",
+    "num": "13",
+    "stats": {
+     "Gol recibido": 12
+    }
+   },
+   {
+    "name": "ENRIQUE ORTIZ",
+    "num": "14",
+    "stats": {
+     "Autogol": 1
+    }
+   },
+   {
+    "name": "PABLO MORENO",
+    "num": "21",
+    "stats": {}
+   },
+   {
+    "name": "FRANCESCO CHECHILE",
+    "num": "77",
+    "stats": {}
+   }
+  ],
+  "referee": "Jaime Ibañez Martínez",
+  "report": ""
+ },
  "9087068": {
   "away": [
    {

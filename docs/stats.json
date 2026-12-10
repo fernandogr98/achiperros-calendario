@@ -1,6 +1,1731 @@
 {
- "updated": "2026-12-10T11:01+01:00",
+ "updated": "2026-12-10T23:01+01:00",
  "competitions": [
+  {
+   "name": "FÚTBOL 7 LABORAL 26/27",
+   "url": "https://www.competize.com/es/competition/view/409666-futbol-7-laboral-2627",
+   "id": "409666",
+   "standings": [
+    {
+     "pos": 1,
+     "phase": "Fase oro",
+     "team": "ACHIPERROS FC",
+     "team_id": "2538202",
+     "j": 7,
+     "g": 7,
+     "e": 0,
+     "p": 0,
+     "gf": 53,
+     "gc": 12,
+     "dg": 41,
+     "pts": 21
+    },
+    {
+     "pos": 2,
+     "phase": "Fase oro",
+     "team": "SANFERDOG",
+     "team_id": "2332120",
+     "j": 8,
+     "g": 6,
+     "e": 1,
+     "p": 1,
+     "gf": 54,
+     "gc": 22,
+     "dg": 32,
+     "pts": 19
+    },
+    {
+     "pos": 3,
+     "phase": "Fase oro",
+     "team": "ALLIGATORS",
+     "team_id": "1871444",
+     "j": 8,
+     "g": 5,
+     "e": 1,
+     "p": 2,
+     "gf": 53,
+     "gc": 38,
+     "dg": 15,
+     "pts": 16
+    },
+    {
+     "pos": 4,
+     "phase": "Fase oro",
+     "team": "PUB OSCAR F.C.",
+     "team_id": "30129",
+     "j": 7,
+     "g": 5,
+     "e": 0,
+     "p": 2,
+     "gf": 46,
+     "gc": 19,
+     "dg": 27,
+     "pts": 15
+    },
+    {
+     "pos": 5,
+     "phase": "Fase plata",
+     "team": "CDE FORUSIA",
+     "team_id": "2806044",
+     "j": 8,
+     "g": 5,
+     "e": 0,
+     "p": 3,
+     "gf": 60,
+     "gc": 40,
+     "dg": 20,
+     "pts": 15
+    },
+    {
+     "pos": 6,
+     "phase": "Fase plata",
+     "team": "CREATIVE PROJECT",
+     "team_id": "2874265",
+     "j": 8,
+     "g": 4,
+     "e": 1,
+     "p": 3,
+     "gf": 68,
+     "gc": 31,
+     "dg": 37,
+     "pts": 13
+    },
+    {
+     "pos": 7,
+     "phase": "Fase plata",
+     "team": "BAR CON PAN Y TODO NAVALCARNERO",
+     "team_id": "1327061",
+     "j": 7,
+     "g": 4,
+     "e": 0,
+     "p": 3,
+     "gf": 45,
+     "gc": 27,
+     "dg": 18,
+     "pts": 12
+    },
+    {
+     "pos": 8,
+     "phase": "Fase plata",
+     "team": "MONSINES FC",
+     "team_id": "1871372",
+     "j": 8,
+     "g": 4,
+     "e": 0,
+     "p": 4,
+     "gf": 38,
+     "gc": 40,
+     "dg": -2,
+     "pts": 12
+    },
+    {
+     "pos": 9,
+     "phase": "",
+     "team": "POLEMICAS APARTE FC",
+     "team_id": "2870356",
+     "j": 7,
+     "g": 4,
+     "e": 0,
+     "p": 3,
+     "gf": 30,
+     "gc": 43,
+     "dg": -13,
+     "pts": 12
+    },
+    {
+     "pos": 10,
+     "phase": "",
+     "team": "F.C SKBIA-2",
+     "team_id": "2739966",
+     "j": 7,
+     "g": 2,
+     "e": 1,
+     "p": 4,
+     "gf": 24,
+     "gc": 39,
+     "dg": -15,
+     "pts": 7
+    },
+    {
+     "pos": 11,
+     "phase": "",
+     "team": "FONTANERÍA RUBIO",
+     "team_id": "2332125",
+     "j": 8,
+     "g": 2,
+     "e": 1,
+     "p": 5,
+     "gf": 24,
+     "gc": 47,
+     "dg": -23,
+     "pts": 7
+    },
+    {
+     "pos": 12,
+     "phase": "",
+     "team": "RECRELEGENS F.C.",
+     "team_id": "2874263",
+     "j": 7,
+     "g": 1,
+     "e": 1,
+     "p": 5,
+     "gf": 19,
+     "gc": 48,
+     "dg": -29,
+     "pts": 4
+    },
+    {
+     "pos": 13,
+     "phase": "",
+     "team": "BETA - PUBLIX CF",
+     "team_id": "30142",
+     "j": 6,
+     "g": 0,
+     "e": 0,
+     "p": 6,
+     "gf": 14,
+     "gc": 39,
+     "dg": -25,
+     "pts": 0
+    },
+    {
+     "pos": 14,
+     "phase": "",
+     "team": "BARRIO SÉSAMO",
+     "team_id": "30160",
+     "j": 8,
+     "g": 0,
+     "e": 0,
+     "p": 8,
+     "gf": 12,
+     "gc": 95,
+     "dg": -83,
+     "pts": 0
+    }
+   ],
+   "sanctions": [
+    {
+     "round": "Jornada 6",
+     "date": "17 Nov 2026",
+     "type": "Sanción",
+     "player": "ANDRES GONZALEZ",
+     "match": "ACHIPERROS FC vs FONTANERÍA RUBIO",
+     "text": "El deportista ANDRES GONZALEZ ha sido sancionado con 1 partido por el siguiente motivo: haber recibido una tarjeta roja en el partido ACHIPERROS FC vs FONTANERÍA RUBIO ."
+    }
+   ],
+   "rankings": {
+    "goleadores": {
+     "columns": [
+      "Posición",
+      "Nombre",
+      "Equipo",
+      "Part.",
+      "Goles"
+     ],
+     "rows": [
+      {
+       "Posición": 1,
+       "Nombre": "JOSE LUIS GINÉS",
+       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
+       "Part.": 7,
+       "Goles": 21
+      },
+      {
+       "Posición": 2,
+       "Nombre": "JOSE LUIS FUENTES",
+       "Equipo": "ALLIGATORS",
+       "Part.": 7,
+       "Goles": 19
+      },
+      {
+       "Posición": 3,
+       "Nombre": "JESUS JAVIER RODRÍGUEZ",
+       "Equipo": "POLEMICAS APARTE FC",
+       "Part.": 7,
+       "Goles": 17
+      },
+      {
+       "Posición": 4,
+       "Nombre": "ÁLVARO PASCUAL",
+       "Equipo": "ACHIPERROS FC",
+       "Part.": 6,
+       "Goles": 15
+      },
+      {
+       "Posición": 5,
+       "Nombre": "ISAAC GUERRERO",
+       "Equipo": "CDE FORUSIA",
+       "Part.": 7,
+       "Goles": 14
+      },
+      {
+       "Posición": 6,
+       "Nombre": "FERNANDO VALENZUELA",
+       "Equipo": "CREATIVE PROJECT",
+       "Part.": 5,
+       "Goles": 14
+      },
+      {
+       "Posición": 7,
+       "Nombre": "ENMANUEL LOPETE",
+       "Equipo": "CREATIVE PROJECT",
+       "Part.": 4,
+       "Goles": 14
+      },
+      {
+       "Posición": 8,
+       "Nombre": "SANTIAGO CORVILLO",
+       "Equipo": "SANFERDOG",
+       "Part.": 6,
+       "Goles": 13
+      },
+      {
+       "Posición": 9,
+       "Nombre": "DANIEL BAJO",
+       "Equipo": "ACHIPERROS FC",
+       "Part.": 7,
+       "Goles": 12
+      },
+      {
+       "Posición": 10,
+       "Nombre": "HUGO PEREZ",
+       "Equipo": "PUB OSCAR F.C.",
+       "Part.": 5,
+       "Goles": 11
+      },
+      {
+       "Posición": 11,
+       "Nombre": "ALEX ALMAGRO",
+       "Equipo": "ALLIGATORS",
+       "Part.": 4,
+       "Goles": 11
+      },
+      {
+       "Posición": 12,
+       "Nombre": "ERICK CRUZ",
+       "Equipo": "CDE FORUSIA",
+       "Part.": 4,
+       "Goles": 10
+      },
+      {
+       "Posición": 13,
+       "Nombre": "BORJA CALVO",
+       "Equipo": "CREATIVE PROJECT",
+       "Part.": 6,
+       "Goles": 9
+      },
+      {
+       "Posición": 14,
+       "Nombre": "ANTONIO AGUADO",
+       "Equipo": "F.C SKBIA-2",
+       "Part.": 6,
+       "Goles": 9
+      },
+      {
+       "Posición": 15,
+       "Nombre": "ALEJANDRO AGRAMONTE",
+       "Equipo": "SANFERDOG",
+       "Part.": 6,
+       "Goles": 9
+      },
+      {
+       "Posición": 16,
+       "Nombre": "LUIS MARTÍNEZ",
+       "Equipo": "SANFERDOG",
+       "Part.": 8,
+       "Goles": 8
+      },
+      {
+       "Posición": 17,
+       "Nombre": "ALVARO SÁNCHEZ",
+       "Equipo": "CDE FORUSIA",
+       "Part.": 8,
+       "Goles": 7
+      },
+      {
+       "Posición": 18,
+       "Nombre": "MIGUEL ÁNGEL ORTEGA",
+       "Equipo": "MONSINES FC",
+       "Part.": 7,
+       "Goles": 7
+      },
+      {
+       "Posición": 19,
+       "Nombre": "JOSE NIETO",
+       "Equipo": "CDE FORUSIA",
+       "Part.": 7,
+       "Goles": 7
+      },
+      {
+       "Posición": 20,
+       "Nombre": "MIGUEL ÁNGEL FERNÁNDEZ",
+       "Equipo": "MONSINES FC",
+       "Part.": 6,
+       "Goles": 7
+      },
+      {
+       "Posición": 21,
+       "Nombre": "MARIO MENENDEZ",
+       "Equipo": "PUB OSCAR F.C.",
+       "Part.": 6,
+       "Goles": 7
+      },
+      {
+       "Posición": 22,
+       "Nombre": "ALEJANDRO CARLOS",
+       "Equipo": "CREATIVE PROJECT",
+       "Part.": 5,
+       "Goles": 7
+      },
+      {
+       "Posición": 23,
+       "Nombre": "CARLOS GUTIERREZ",
+       "Equipo": "CDE FORUSIA",
+       "Part.": 4,
+       "Goles": 7
+      },
+      {
+       "Posición": 24,
+       "Nombre": "MIGUEL RUIZ",
+       "Equipo": "FONTANERÍA RUBIO",
+       "Part.": 8,
+       "Goles": 6
+      },
+      {
+       "Posición": 25,
+       "Nombre": "FRANCISCO DE LA RED",
+       "Equipo": "CREATIVE PROJECT",
+       "Part.": 8,
+       "Goles": 6
+      },
+      {
+       "Posición": 26,
+       "Nombre": "ADRIAN GARCÍA",
+       "Equipo": "CDE FORUSIA",
+       "Part.": 8,
+       "Goles": 6
+      },
+      {
+       "Posición": 27,
+       "Nombre": "LUIS DAVID BLÁZQUEZ",
+       "Equipo": "SANFERDOG",
+       "Part.": 7,
+       "Goles": 6
+      },
+      {
+       "Posición": 28,
+       "Nombre": "DAVID PEREZAGUA",
+       "Equipo": "PUB OSCAR F.C.",
+       "Part.": 7,
+       "Goles": 6
+      },
+      {
+       "Posición": 29,
+       "Nombre": "DAVID REDONDO",
+       "Equipo": "MONSINES FC",
+       "Part.": 6,
+       "Goles": 6
+      },
+      {
+       "Posición": 30,
+       "Nombre": "DANIEL MARTÍN",
+       "Equipo": "RECRELEGENS F.C.",
+       "Part.": 5,
+       "Goles": 6
+      },
+      {
+       "Posición": 31,
+       "Nombre": "CHAFIK AMRANI",
+       "Equipo": "SANFERDOG",
+       "Part.": 4,
+       "Goles": 6
+      },
+      {
+       "Posición": 32,
+       "Nombre": "ADRIAN TIZÓN",
+       "Equipo": "MONSINES FC",
+       "Part.": 4,
+       "Goles": 6
+      },
+      {
+       "Posición": 33,
+       "Nombre": "RODRIGO GÓMEZ",
+       "Equipo": "SANFERDOG",
+       "Part.": 8,
+       "Goles": 5
+      },
+      {
+       "Posición": 34,
+       "Nombre": "RAUL RUIZ",
+       "Equipo": "FONTANERÍA RUBIO",
+       "Part.": 8,
+       "Goles": 5
+      },
+      {
+       "Posición": 35,
+       "Nombre": "DAVID NIETO",
+       "Equipo": "CREATIVE PROJECT",
+       "Part.": 8,
+       "Goles": 5
+      },
+      {
+       "Posición": 36,
+       "Nombre": "VÍCTOR CENDRERO",
+       "Equipo": "ACHIPERROS FC",
+       "Part.": 7,
+       "Goles": 5
+      },
+      {
+       "Posición": 37,
+       "Nombre": "SERGIO SARDINA",
+       "Equipo": "PUB OSCAR F.C.",
+       "Part.": 7,
+       "Goles": 5
+      },
+      {
+       "Posición": 38,
+       "Nombre": "RODRIGO ALONSO",
+       "Equipo": "ACHIPERROS FC",
+       "Part.": 7,
+       "Goles": 5
+      },
+      {
+       "Posición": 39,
+       "Nombre": "ÁNGEL DE BENITO",
+       "Equipo": "F.C SKBIA-2",
+       "Part.": 6,
+       "Goles": 5
+      },
+      {
+       "Posición": 40,
+       "Nombre": "VÍCTOR HUGO KARASKIEWICZ",
+       "Equipo": "ACHIPERROS FC",
+       "Part.": 6,
+       "Goles": 5
+      },
+      {
+       "Posición": 41,
+       "Nombre": "SERGIO RODRÍGUEZ",
+       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
+       "Part.": 6,
+       "Goles": 5
+      },
+      {
+       "Posición": 42,
+       "Nombre": "RODRIGO AGUERA",
+       "Equipo": "RECRELEGENS F.C.",
+       "Part.": 6,
+       "Goles": 5
+      },
+      {
+       "Posición": 43,
+       "Nombre": "ALEJANDRO UCENDO",
+       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
+       "Part.": 6,
+       "Goles": 5
+      },
+      {
+       "Posición": 44,
+       "Nombre": "ANTONIO CASAS",
+       "Equipo": "ALLIGATORS",
+       "Part.": 5,
+       "Goles": 5
+      },
+      {
+       "Posición": 45,
+       "Nombre": "SERGIO CAMACHO",
+       "Equipo": "BARRIO SÉSAMO",
+       "Part.": 7,
+       "Goles": 4
+      },
+      {
+       "Posición": 46,
+       "Nombre": "RAFAEL LOZANO",
+       "Equipo": "RECRELEGENS F.C.",
+       "Part.": 7,
+       "Goles": 4
+      },
+      {
+       "Posición": 47,
+       "Nombre": "JUAN CARLOS AYUSO",
+       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
+       "Part.": 7,
+       "Goles": 4
+      },
+      {
+       "Posición": 48,
+       "Nombre": "DIEGO GALLEGO",
+       "Equipo": "ALLIGATORS",
+       "Part.": 6,
+       "Goles": 4
+      },
+      {
+       "Posición": 49,
+       "Nombre": "JOSÉ ANTONIO GARCÍA",
+       "Equipo": "ALLIGATORS",
+       "Part.": 5,
+       "Goles": 4
+      },
+      {
+       "Posición": 50,
+       "Nombre": "DAVID PEREZ",
+       "Equipo": "BETA - PUBLIX CF",
+       "Part.": 5,
+       "Goles": 4
+      },
+      {
+       "Posición": 51,
+       "Nombre": "JESUS PASCUAL",
+       "Equipo": "CREATIVE PROJECT",
+       "Part.": 4,
+       "Goles": 4
+      },
+      {
+       "Posición": 52,
+       "Nombre": "JOSE BERNARDO PÉREZ",
+       "Equipo": "MONSINES FC",
+       "Part.": 3,
+       "Goles": 4
+      },
+      {
+       "Posición": 53,
+       "Nombre": "FRANCISCO AGUILERA",
+       "Equipo": "MONSINES FC",
+       "Part.": 8,
+       "Goles": 3
+      },
+      {
+       "Posición": 54,
+       "Nombre": "DIEGO DOMÍNGUEZ",
+       "Equipo": "FONTANERÍA RUBIO",
+       "Part.": 8,
+       "Goles": 3
+      },
+      {
+       "Posición": 55,
+       "Nombre": "RICARDO ANTÚNEZ",
+       "Equipo": "ALLIGATORS",
+       "Part.": 7,
+       "Goles": 3
+      },
+      {
+       "Posición": 56,
+       "Nombre": "JAVIER VAQUERO",
+       "Equipo": "POLEMICAS APARTE FC",
+       "Part.": 7,
+       "Goles": 3
+      },
+      {
+       "Posición": 57,
+       "Nombre": "ANTONIO DENIS FARCAS",
+       "Equipo": "ALLIGATORS",
+       "Part.": 7,
+       "Goles": 3
+      },
+      {
+       "Posición": 58,
+       "Nombre": "ANGEL RODRIGUEZ",
+       "Equipo": "CREATIVE PROJECT",
+       "Part.": 7,
+       "Goles": 3
+      },
+      {
+       "Posición": 59,
+       "Nombre": "ALEJANDRO BRAVO",
+       "Equipo": "SANFERDOG",
+       "Part.": 7,
+       "Goles": 3
+      },
+      {
+       "Posición": 60,
+       "Nombre": "ÁNGEL RUIZ",
+       "Equipo": "FONTANERÍA RUBIO",
+       "Part.": 6,
+       "Goles": 3
+      },
+      {
+       "Posición": 61,
+       "Nombre": "VÍCTOR ALCARAZ",
+       "Equipo": "ACHIPERROS FC",
+       "Part.": 6,
+       "Goles": 3
+      },
+      {
+       "Posición": 62,
+       "Nombre": "ISMAEL PACHECO",
+       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
+       "Part.": 6,
+       "Goles": 3
+      },
+      {
+       "Posición": 63,
+       "Nombre": "EKAITZ ECHEVARRIA",
+       "Equipo": "PUB OSCAR F.C.",
+       "Part.": 6,
+       "Goles": 3
+      },
+      {
+       "Posición": 64,
+       "Nombre": "DAVID GONZALEZ NUÑEZ",
+       "Equipo": "PUB OSCAR F.C.",
+       "Part.": 6,
+       "Goles": 3
+      },
+      {
+       "Posición": 65,
+       "Nombre": "MARCO AGUADO",
+       "Equipo": "BETA - PUBLIX CF",
+       "Part.": 5,
+       "Goles": 3
+      },
+      {
+       "Posición": 66,
+       "Nombre": "ÁLVARO ADAME",
+       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
+       "Part.": 4,
+       "Goles": 3
+      },
+      {
+       "Posición": 67,
+       "Nombre": "ROMAN CASTILLO",
+       "Equipo": "POLEMICAS APARTE FC",
+       "Part.": 4,
+       "Goles": 3
+      },
+      {
+       "Posición": 68,
+       "Nombre": "PABLO MORENO",
+       "Equipo": "BARRIO SÉSAMO",
+       "Part.": 4,
+       "Goles": 3
+      },
+      {
+       "Posición": 69,
+       "Nombre": "FRANCESCO CHECHILE",
+       "Equipo": "BARRIO SÉSAMO",
+       "Part.": 3,
+       "Goles": 3
+      },
+      {
+       "Posición": 70,
+       "Nombre": "RODRIGO ÁLVAREZ",
+       "Equipo": "F.C SKBIA-2",
+       "Part.": 7,
+       "Goles": 2
+      },
+      {
+       "Posición": 71,
+       "Nombre": "JULIÁN ÁLVAREZ",
+       "Equipo": "F.C SKBIA-2",
+       "Part.": 7,
+       "Goles": 2
+      },
+      {
+       "Posición": 72,
+       "Nombre": "JONATHAN FORTES",
+       "Equipo": "PUB OSCAR F.C.",
+       "Part.": 7,
+       "Goles": 2
+      },
+      {
+       "Posición": 73,
+       "Nombre": "JAIR AVILA",
+       "Equipo": "F.C SKBIA-2",
+       "Part.": 7,
+       "Goles": 2
+      },
+      {
+       "Posición": 74,
+       "Nombre": "FERMIN DEL BOSQUE",
+       "Equipo": "POLEMICAS APARTE FC",
+       "Part.": 7,
+       "Goles": 2
+      },
+      {
+       "Posición": 75,
+       "Nombre": "CHRISTIAN CASTRO",
+       "Equipo": "F.C SKBIA-2",
+       "Part.": 7,
+       "Goles": 2
+      },
+      {
+       "Posición": 76,
+       "Nombre": "BORJA GARCÍA",
+       "Equipo": "ALLIGATORS",
+       "Part.": 7,
+       "Goles": 2
+      },
+      {
+       "Posición": 77,
+       "Nombre": "SANTIAGO REDOYA",
+       "Equipo": "FONTANERÍA RUBIO",
+       "Part.": 6,
+       "Goles": 2
+      },
+      {
+       "Posición": 78,
+       "Nombre": "JOSE OSCAR VILA",
+       "Equipo": "POLEMICAS APARTE FC",
+       "Part.": 6,
+       "Goles": 2
+      },
+      {
+       "Posición": 79,
+       "Nombre": "ALBERTO GARRIDO",
+       "Equipo": "BETA - PUBLIX CF",
+       "Part.": 6,
+       "Goles": 2
+      },
+      {
+       "Posición": 80,
+       "Nombre": "VÍCTOR LORANCA",
+       "Equipo": "ALLIGATORS",
+       "Part.": 4,
+       "Goles": 2
+      },
+      {
+       "Posición": 81,
+       "Nombre": "SERGIO RIVERA",
+       "Equipo": "ACHIPERROS FC",
+       "Part.": 4,
+       "Goles": 2
+      },
+      {
+       "Posición": 82,
+       "Nombre": "JUAN NAVAS",
+       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
+       "Part.": 4,
+       "Goles": 2
+      },
+      {
+       "Posición": 83,
+       "Nombre": "CARLOS JAVIER QUINTANA",
+       "Equipo": "ALLIGATORS",
+       "Part.": 4,
+       "Goles": 2
+      },
+      {
+       "Posición": 84,
+       "Nombre": "JAVIER LÓPEZ",
+       "Equipo": "SANFERDOG",
+       "Part.": 3,
+       "Goles": 2
+      },
+      {
+       "Posición": 85,
+       "Nombre": "ALEJANDRO MARTINEZ",
+       "Equipo": "RECRELEGENS F.C.",
+       "Part.": 2,
+       "Goles": 2
+      },
+      {
+       "Posición": 86,
+       "Nombre": "ADRIAN JIMÉNEZ",
+       "Equipo": "CDE FORUSIA",
+       "Part.": 2,
+       "Goles": 2
+      },
+      {
+       "Posición": 87,
+       "Nombre": "JHONATAN BENJUMEA",
+       "Equipo": "FONTANERÍA RUBIO",
+       "Part.": 8,
+       "Goles": 1
+      },
+      {
+       "Posición": 88,
+       "Nombre": "SERGIO RODRÍGUEZ",
+       "Equipo": "POLEMICAS APARTE FC",
+       "Part.": 7,
+       "Goles": 1
+      },
+      {
+       "Posición": 89,
+       "Nombre": "SERGIO AROCA",
+       "Equipo": "SANFERDOG",
+       "Part.": 7,
+       "Goles": 1
+      },
+      {
+       "Posición": 90,
+       "Nombre": "SEBASTIÁN GALEANO",
+       "Equipo": "ACHIPERROS FC",
+       "Part.": 7,
+       "Goles": 1
+      },
+      {
+       "Posición": 91,
+       "Nombre": "ROBERTO RIVAS",
+       "Equipo": "ACHIPERROS FC",
+       "Part.": 7,
+       "Goles": 1
+      },
+      {
+       "Posición": 92,
+       "Nombre": "ROBERTO HIGUERO",
+       "Equipo": "F.C SKBIA-2",
+       "Part.": 7,
+       "Goles": 1
+      },
+      {
+       "Posición": 93,
+       "Nombre": "MANUEL CAPILLA",
+       "Equipo": "F.C SKBIA-2",
+       "Part.": 7,
+       "Goles": 1
+      },
+      {
+       "Posición": 94,
+       "Nombre": "FERNANDO GALLARDO",
+       "Equipo": "ACHIPERROS FC",
+       "Part.": 7,
+       "Goles": 1
+      },
+      {
+       "Posición": 95,
+       "Nombre": "ENRIQUE ORTIZ",
+       "Equipo": "BARRIO SÉSAMO",
+       "Part.": 7,
+       "Goles": 1
+      },
+      {
+       "Posición": 96,
+       "Nombre": "EDWARD LARA",
+       "Equipo": "MONSINES FC",
+       "Part.": 7,
+       "Goles": 1
+      },
+      {
+       "Posición": 97,
+       "Nombre": "DANIEL HERNANDEZ",
+       "Equipo": "CDE FORUSIA",
+       "Part.": 7,
+       "Goles": 1
+      },
+      {
+       "Posición": 98,
+       "Nombre": "ANTONIO J. CANOVAS",
+       "Equipo": "RECRELEGENS F.C.",
+       "Part.": 7,
+       "Goles": 1
+      },
+      {
+       "Posición": 99,
+       "Nombre": "ANDRÉS REY",
+       "Equipo": "MONSINES FC",
+       "Part.": 7,
+       "Goles": 1
+      },
+      {
+       "Posición": 100,
+       "Nombre": "ANDRES GONZALEZ",
+       "Equipo": "FONTANERÍA RUBIO",
+       "Part.": 7,
+       "Goles": 1
+      },
+      {
+       "Posición": 101,
+       "Nombre": "ADRIAN COLMENERO",
+       "Equipo": "PUB OSCAR F.C.",
+       "Part.": 7,
+       "Goles": 1
+      },
+      {
+       "Posición": 102,
+       "Nombre": "AARON NOMBELA",
+       "Equipo": "MONSINES FC",
+       "Part.": 7,
+       "Goles": 1
+      },
+      {
+       "Posición": 103,
+       "Nombre": "ÁLVARO SANZ",
+       "Equipo": "BETA - PUBLIX CF",
+       "Part.": 6,
+       "Goles": 1
+      },
+      {
+       "Posición": 104,
+       "Nombre": "ÁLVARO SANCHEZ",
+       "Equipo": "BETA - PUBLIX CF",
+       "Part.": 6,
+       "Goles": 1
+      },
+      {
+       "Posición": 105,
+       "Nombre": "RUBEN GONZÁLEZ",
+       "Equipo": "CDE FORUSIA",
+       "Part.": 6,
+       "Goles": 1
+      },
+      {
+       "Posición": 106,
+       "Nombre": "JUAN SANZ",
+       "Equipo": "MONSINES FC",
+       "Part.": 6,
+       "Goles": 1
+      },
+      {
+       "Posición": 107,
+       "Nombre": "JORGE CARRASCO",
+       "Equipo": "BETA - PUBLIX CF",
+       "Part.": 6,
+       "Goles": 1
+      },
+      {
+       "Posición": 108,
+       "Nombre": "ENRIQUE RODRÍGUEZ",
+       "Equipo": "BARRIO SÉSAMO",
+       "Part.": 6,
+       "Goles": 1
+      },
+      {
+       "Posición": 109,
+       "Nombre": "CESAR SANZ",
+       "Equipo": "MONSINES FC",
+       "Part.": 6,
+       "Goles": 1
+      },
+      {
+       "Posición": 110,
+       "Nombre": "CARLOS DIAZ",
+       "Equipo": "PUB OSCAR F.C.",
+       "Part.": 6,
+       "Goles": 1
+      },
+      {
+       "Posición": 111,
+       "Nombre": "LUIS ALBERTO PINO",
+       "Equipo": "FONTANERÍA RUBIO",
+       "Part.": 5,
+       "Goles": 1
+      },
+      {
+       "Posición": 112,
+       "Nombre": "JESUS SANTAMARIA",
+       "Equipo": "BETA - PUBLIX CF",
+       "Part.": 5,
+       "Goles": 1
+      },
+      {
+       "Posición": 113,
+       "Nombre": "GILBERTO MOREL",
+       "Equipo": "FONTANERÍA RUBIO",
+       "Part.": 5,
+       "Goles": 1
+      },
+      {
+       "Posición": 114,
+       "Nombre": "ANDRES GARCIA",
+       "Equipo": "CREATIVE PROJECT",
+       "Part.": 5,
+       "Goles": 1
+      },
+      {
+       "Posición": 115,
+       "Nombre": "ALVARO ARANGO",
+       "Equipo": "RECRELEGENS F.C.",
+       "Part.": 5,
+       "Goles": 1
+      },
+      {
+       "Posición": 116,
+       "Nombre": "ADRIÁN SIERRA",
+       "Equipo": "ACHIPERROS FC",
+       "Part.": 5,
+       "Goles": 1
+      },
+      {
+       "Posición": 117,
+       "Nombre": "SERGIO MONSALVE",
+       "Equipo": "CREATIVE PROJECT",
+       "Part.": 4,
+       "Goles": 1
+      },
+      {
+       "Posición": 118,
+       "Nombre": "RUBEN DE MIGUEL",
+       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
+       "Part.": 4,
+       "Goles": 1
+      },
+      {
+       "Posición": 119,
+       "Nombre": "JOSE AITOR VAQUERO",
+       "Equipo": "POLEMICAS APARTE FC",
+       "Part.": 4,
+       "Goles": 1
+      },
+      {
+       "Posición": 120,
+       "Nombre": "ISMAEL PÉREZ",
+       "Equipo": "POLEMICAS APARTE FC",
+       "Part.": 4,
+       "Goles": 1
+      },
+      {
+       "Posición": 121,
+       "Nombre": "FRANCISCO CONTRERAS",
+       "Equipo": "ALLIGATORS",
+       "Part.": 4,
+       "Goles": 1
+      },
+      {
+       "Posición": 122,
+       "Nombre": "BORJA BLANCO",
+       "Equipo": "CDE FORUSIA",
+       "Part.": 4,
+       "Goles": 1
+      },
+      {
+       "Posición": 123,
+       "Nombre": "ADOLFO PALOMARES",
+       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
+       "Part.": 4,
+       "Goles": 1
+      },
+      {
+       "Posición": 124,
+       "Nombre": "WILLIAM DANIEL FIGUEROA",
+       "Equipo": "BETA - PUBLIX CF",
+       "Part.": 3,
+       "Goles": 1
+      },
+      {
+       "Posición": 125,
+       "Nombre": "OSCAR HERRANZ",
+       "Equipo": "CREATIVE PROJECT",
+       "Part.": 3,
+       "Goles": 1
+      },
+      {
+       "Posición": 126,
+       "Nombre": "ERIC RAJA",
+       "Equipo": "CDE FORUSIA",
+       "Part.": 3,
+       "Goles": 1
+      },
+      {
+       "Posición": 127,
+       "Nombre": "CARLOS RODRÍGUEZ",
+       "Equipo": "SANFERDOG",
+       "Part.": 3,
+       "Goles": 1
+      },
+      {
+       "Posición": 128,
+       "Nombre": "BERNARDO ORTEGA",
+       "Equipo": "CREATIVE PROJECT",
+       "Part.": 3,
+       "Goles": 1
+      },
+      {
+       "Posición": 129,
+       "Nombre": "LUIS DELGADO",
+       "Equipo": "CDE FORUSIA",
+       "Part.": 2,
+       "Goles": 1
+      },
+      {
+       "Posición": 130,
+       "Nombre": "LORENZO JEREZ",
+       "Equipo": "ALLIGATORS",
+       "Part.": 2,
+       "Goles": 1
+      },
+      {
+       "Posición": 131,
+       "Nombre": "JORGE ALBERTO RODRÍGUEZ",
+       "Equipo": "ACHIPERROS FC",
+       "Part.": 1,
+       "Goles": 1
+      }
+     ]
+    },
+    "porteros": {
+     "columns": [
+      "Posición",
+      "Nombre",
+      "Equipo",
+      "Part.",
+      "Goles encajados"
+     ],
+     "rows": [
+      {
+       "Posición": 1,
+       "Nombre": "DAVID ALONSO",
+       "Equipo": "MONSINES FC",
+       "Part.": 5,
+       "Goles encajados": 1
+      },
+      {
+       "Posición": 2,
+       "Nombre": "J. FRANCISCO REGODÓN",
+       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
+       "Part.": 3,
+       "Goles encajados": 1
+      },
+      {
+       "Posición": 3,
+       "Nombre": "MIGUEL ANGEL MARTINEZ",
+       "Equipo": "PUB OSCAR F.C.",
+       "Part.": 6,
+       "Goles encajados": 2
+      },
+      {
+       "Posición": 4,
+       "Nombre": "CARLOS MARTIN",
+       "Equipo": "CREATIVE PROJECT",
+       "Part.": 4,
+       "Goles encajados": 3
+      },
+      {
+       "Posición": 5,
+       "Nombre": "ANTONIO JOSÉ SERRANO",
+       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
+       "Part.": 3,
+       "Goles encajados": 3
+      },
+      {
+       "Posición": 6,
+       "Nombre": "JAVIER LOBON",
+       "Equipo": "PUB OSCAR F.C.",
+       "Part.": 4,
+       "Goles encajados": 4
+      },
+      {
+       "Posición": 7,
+       "Nombre": "SERGIO RODRÍGUEZ",
+       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
+       "Part.": 6,
+       "Goles encajados": 5
+      },
+      {
+       "Posición": 8,
+       "Nombre": "MANUEL RAMÓN",
+       "Equipo": "ACHIPERROS FC",
+       "Part.": 3,
+       "Goles encajados": 5
+      },
+      {
+       "Posición": 9,
+       "Nombre": "CARLOS SOLIS",
+       "Equipo": "SANFERDOG",
+       "Part.": 1,
+       "Goles encajados": 5
+      },
+      {
+       "Posición": 10,
+       "Nombre": "ANDRÉS REY",
+       "Equipo": "MONSINES FC",
+       "Part.": 7,
+       "Goles encajados": 6
+      },
+      {
+       "Posición": 11,
+       "Nombre": "LEO PEREZAGUA",
+       "Equipo": "PUB OSCAR F.C.",
+       "Part.": 3,
+       "Goles encajados": 6
+      },
+      {
+       "Posición": 12,
+       "Nombre": "DIEGO MANZANO",
+       "Equipo": "ACHIPERROS FC",
+       "Part.": 4,
+       "Goles encajados": 7
+      },
+      {
+       "Posición": 13,
+       "Nombre": "ADRIAN TIZÓN",
+       "Equipo": "MONSINES FC",
+       "Part.": 4,
+       "Goles encajados": 7
+      },
+      {
+       "Posición": 14,
+       "Nombre": "DIEGO GALLEGO",
+       "Equipo": "ALLIGATORS",
+       "Part.": 6,
+       "Goles encajados": 8
+      },
+      {
+       "Posición": 15,
+       "Nombre": "ÁLVARO CASTILLO",
+       "Equipo": "BETA - PUBLIX CF",
+       "Part.": 1,
+       "Goles encajados": 8
+      },
+      {
+       "Posición": 16,
+       "Nombre": "JUAN CARLOS LORANCA",
+       "Equipo": "ALLIGATORS",
+       "Part.": 4,
+       "Goles encajados": 11
+      },
+      {
+       "Posición": 17,
+       "Nombre": "SANTIAGO PINTO",
+       "Equipo": "SANFERDOG",
+       "Part.": 6,
+       "Goles encajados": 13
+      },
+      {
+       "Posición": 18,
+       "Nombre": "ANTONIO J. CANOVAS",
+       "Equipo": "RECRELEGENS F.C.",
+       "Part.": 7,
+       "Goles encajados": 15
+      },
+      {
+       "Posición": 19,
+       "Nombre": "JUAN ANTONIO MORENO",
+       "Equipo": "ALLIGATORS",
+       "Part.": 5,
+       "Goles encajados": 16
+      },
+      {
+       "Posición": 20,
+       "Nombre": "DAVID HERRANZ",
+       "Equipo": "CREATIVE PROJECT",
+       "Part.": 4,
+       "Goles encajados": 16
+      },
+      {
+       "Posición": 21,
+       "Nombre": "GUILLERMO MARTÍN",
+       "Equipo": "MONSINES FC",
+       "Part.": 3,
+       "Goles encajados": 17
+      },
+      {
+       "Posición": 22,
+       "Nombre": "JHONATAN BENJUMEA",
+       "Equipo": "FONTANERÍA RUBIO",
+       "Part.": 8,
+       "Goles encajados": 21
+      },
+      {
+       "Posición": 23,
+       "Nombre": "DAVID CAMACHO",
+       "Equipo": "POLEMICAS APARTE FC",
+       "Part.": 7,
+       "Goles encajados": 30
+      },
+      {
+       "Posición": 24,
+       "Nombre": "ANTONIO CRUZ",
+       "Equipo": "CDE FORUSIA",
+       "Part.": 7,
+       "Goles encajados": 30
+      },
+      {
+       "Posición": 25,
+       "Nombre": "RUBEN BARRAJON",
+       "Equipo": "BETA - PUBLIX CF",
+       "Part.": 6,
+       "Goles encajados": 31
+      },
+      {
+       "Posición": 26,
+       "Nombre": "MANUEL CAPILLA",
+       "Equipo": "F.C SKBIA-2",
+       "Part.": 7,
+       "Goles encajados": 33
+      },
+      {
+       "Posición": 27,
+       "Nombre": "CARLOS CASTUERA",
+       "Equipo": "BARRIO SÉSAMO",
+       "Part.": 6,
+       "Goles encajados": 54
+      }
+     ]
+    },
+    "mvp": {
+     "columns": [
+      "Posición",
+      "Nombre",
+      "Equipo",
+      "Part.",
+      "MVP"
+     ],
+     "rows": [
+      {
+       "Posición": 1,
+       "Nombre": "JESUS JAVIER RODRÍGUEZ",
+       "Equipo": "POLEMICAS APARTE FC",
+       "Part.": 7,
+       "MVP": 4
+      },
+      {
+       "Posición": 2,
+       "Nombre": "ÁLVARO PASCUAL",
+       "Equipo": "ACHIPERROS FC",
+       "Part.": 6,
+       "MVP": 4
+      },
+      {
+       "Posición": 3,
+       "Nombre": "JOSE LUIS GINÉS",
+       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
+       "Part.": 7,
+       "MVP": 3
+      },
+      {
+       "Posición": 4,
+       "Nombre": "SANTIAGO CORVILLO",
+       "Equipo": "SANFERDOG",
+       "Part.": 6,
+       "MVP": 3
+      },
+      {
+       "Posición": 5,
+       "Nombre": "ERICK CRUZ",
+       "Equipo": "CDE FORUSIA",
+       "Part.": 4,
+       "MVP": 3
+      },
+      {
+       "Posición": 6,
+       "Nombre": "JOSE LUIS FUENTES",
+       "Equipo": "ALLIGATORS",
+       "Part.": 7,
+       "MVP": 2
+      },
+      {
+       "Posición": 7,
+       "Nombre": "MIGUEL ÁNGEL FERNÁNDEZ",
+       "Equipo": "MONSINES FC",
+       "Part.": 6,
+       "MVP": 2
+      },
+      {
+       "Posición": 8,
+       "Nombre": "ANTONIO AGUADO",
+       "Equipo": "F.C SKBIA-2",
+       "Part.": 6,
+       "MVP": 2
+      },
+      {
+       "Posición": 9,
+       "Nombre": "HUGO PEREZ",
+       "Equipo": "PUB OSCAR F.C.",
+       "Part.": 5,
+       "MVP": 2
+      },
+      {
+       "Posición": 10,
+       "Nombre": "FERNANDO VALENZUELA",
+       "Equipo": "CREATIVE PROJECT",
+       "Part.": 5,
+       "MVP": 2
+      },
+      {
+       "Posición": 11,
+       "Nombre": "ANTONIO CASAS",
+       "Equipo": "ALLIGATORS",
+       "Part.": 5,
+       "MVP": 2
+      },
+      {
+       "Posición": 12,
+       "Nombre": "ENMANUEL LOPETE",
+       "Equipo": "CREATIVE PROJECT",
+       "Part.": 4,
+       "MVP": 2
+      },
+      {
+       "Posición": 13,
+       "Nombre": "RODRIGO GÓMEZ",
+       "Equipo": "SANFERDOG",
+       "Part.": 8,
+       "MVP": 1
+      },
+      {
+       "Posición": 14,
+       "Nombre": "JHONATAN BENJUMEA",
+       "Equipo": "FONTANERÍA RUBIO",
+       "Part.": 8,
+       "MVP": 1
+      },
+      {
+       "Posición": 15,
+       "Nombre": "FRANCISCO AGUILERA",
+       "Equipo": "MONSINES FC",
+       "Part.": 8,
+       "MVP": 1
+      },
+      {
+       "Posición": 16,
+       "Nombre": "RAFAEL LOZANO",
+       "Equipo": "RECRELEGENS F.C.",
+       "Part.": 7,
+       "MVP": 1
+      },
+      {
+       "Posición": 17,
+       "Nombre": "ISAAC GUERRERO",
+       "Equipo": "CDE FORUSIA",
+       "Part.": 7,
+       "MVP": 1
+      },
+      {
+       "Posición": 18,
+       "Nombre": "DANIEL BAJO",
+       "Equipo": "ACHIPERROS FC",
+       "Part.": 7,
+       "MVP": 1
+      },
+      {
+       "Posición": 19,
+       "Nombre": "ÁNGEL RUIZ",
+       "Equipo": "FONTANERÍA RUBIO",
+       "Part.": 6,
+       "MVP": 1
+      },
+      {
+       "Posición": 20,
+       "Nombre": "ÁNGEL DE BENITO",
+       "Equipo": "F.C SKBIA-2",
+       "Part.": 6,
+       "MVP": 1
+      },
+      {
+       "Posición": 21,
+       "Nombre": "VÍCTOR HUGO KARASKIEWICZ",
+       "Equipo": "ACHIPERROS FC",
+       "Part.": 6,
+       "MVP": 1
+      },
+      {
+       "Posición": 22,
+       "Nombre": "SANTIAGO PINTO",
+       "Equipo": "SANFERDOG",
+       "Part.": 6,
+       "MVP": 1
+      },
+      {
+       "Posición": 23,
+       "Nombre": "MARIO MENENDEZ",
+       "Equipo": "PUB OSCAR F.C.",
+       "Part.": 6,
+       "MVP": 1
+      },
+      {
+       "Posición": 24,
+       "Nombre": "ISMAEL PACHECO",
+       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
+       "Part.": 6,
+       "MVP": 1
+      },
+      {
+       "Posición": 25,
+       "Nombre": "ALEJANDRO AGRAMONTE",
+       "Equipo": "SANFERDOG",
+       "Part.": 6,
+       "MVP": 1
+      },
+      {
+       "Posición": 26,
+       "Nombre": "DANIEL MARTÍN",
+       "Equipo": "RECRELEGENS F.C.",
+       "Part.": 5,
+       "MVP": 1
+      },
+      {
+       "Posición": 27,
+       "Nombre": "CHAFIK AMRANI",
+       "Equipo": "SANFERDOG",
+       "Part.": 4,
+       "MVP": 1
+      },
+      {
+       "Posición": 28,
+       "Nombre": "MANUEL RAMÓN",
+       "Equipo": "ACHIPERROS FC",
+       "Part.": 3,
+       "MVP": 1
+      },
+      {
+       "Posición": 29,
+       "Nombre": "JOSE BERNARDO PÉREZ",
+       "Equipo": "MONSINES FC",
+       "Part.": 3,
+       "MVP": 1
+      },
+      {
+       "Posición": 30,
+       "Nombre": "ANTONIO JOSÉ SERRANO",
+       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
+       "Part.": 3,
+       "MVP": 1
+      },
+      {
+       "Posición": 31,
+       "Nombre": "ALEJANDRO MARTINEZ",
+       "Equipo": "RECRELEGENS F.C.",
+       "Part.": 2,
+       "MVP": 1
+      }
+     ]
+    },
+    "fairplay": {
+     "columns": [
+      "Posición",
+      "Equipo",
+      "Blanca",
+      "Azul",
+      "Ama.",
+      "Roja",
+      "Faltas",
+      "Pts"
+     ],
+     "rows": [
+      {
+       "Posición": 1,
+       "Equipo": "ACHIPERROS FC",
+       "Blanca": 0,
+       "Azul": 0,
+       "Ama.": 1,
+       "Roja": 0,
+       "Faltas": 0,
+       "Pts": 0
+      },
+      {
+       "Posición": 2,
+       "Equipo": "BARRIO SÉSAMO",
+       "Blanca": 0,
+       "Azul": 0,
+       "Ama.": 1,
+       "Roja": 0,
+       "Faltas": 0,
+       "Pts": 0
+      },
+      {
+       "Posición": 3,
+       "Equipo": "RECRELEGENS F.C.",
+       "Blanca": 0,
+       "Azul": 0,
+       "Ama.": 1,
+       "Roja": 0,
+       "Faltas": 0,
+       "Pts": 0
+      },
+      {
+       "Posición": 4,
+       "Equipo": "F.C SKBIA-2",
+       "Blanca": 0,
+       "Azul": 0,
+       "Ama.": 3,
+       "Roja": 0,
+       "Faltas": 0,
+       "Pts": 0
+      },
+      {
+       "Posición": 5,
+       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
+       "Blanca": 0,
+       "Azul": 0,
+       "Ama.": 5,
+       "Roja": 0,
+       "Faltas": 0,
+       "Pts": 0
+      },
+      {
+       "Posición": 6,
+       "Equipo": "BETA - PUBLIX CF",
+       "Blanca": 0,
+       "Azul": 0,
+       "Ama.": 5,
+       "Roja": 0,
+       "Faltas": 0,
+       "Pts": 0
+      },
+      {
+       "Posición": 7,
+       "Equipo": "POLEMICAS APARTE FC",
+       "Blanca": 0,
+       "Azul": 0,
+       "Ama.": 5,
+       "Roja": 0,
+       "Faltas": 0,
+       "Pts": 0
+      },
+      {
+       "Posición": 8,
+       "Equipo": "PUB OSCAR F.C.",
+       "Blanca": 0,
+       "Azul": 0,
+       "Ama.": 8,
+       "Roja": 0,
+       "Faltas": 0,
+       "Pts": 0
+      },
+      {
+       "Posición": 9,
+       "Equipo": "CREATIVE PROJECT",
+       "Blanca": 0,
+       "Azul": 0,
+       "Ama.": 9,
+       "Roja": 0,
+       "Faltas": 0,
+       "Pts": 0
+      },
+      {
+       "Posición": 10,
+       "Equipo": "MONSINES FC",
+       "Blanca": 0,
+       "Azul": 0,
+       "Ama.": 0,
+       "Roja": 1,
+       "Faltas": 0,
+       "Pts": 0
+      },
+      {
+       "Posición": 11,
+       "Equipo": "ALLIGATORS",
+       "Blanca": 0,
+       "Azul": 0,
+       "Ama.": 4,
+       "Roja": 1,
+       "Faltas": 0,
+       "Pts": 0
+      },
+      {
+       "Posición": 12,
+       "Equipo": "CDE FORUSIA",
+       "Blanca": 0,
+       "Azul": 0,
+       "Ama.": 4,
+       "Roja": 1,
+       "Faltas": 0,
+       "Pts": 0
+      },
+      {
+       "Posición": 13,
+       "Equipo": "SANFERDOG",
+       "Blanca": 0,
+       "Azul": 0,
+       "Ama.": 4,
+       "Roja": 1,
+       "Faltas": 0,
+       "Pts": 0
+      },
+      {
+       "Posición": 14,
+       "Equipo": "FONTANERÍA RUBIO",
+       "Blanca": 0,
+       "Azul": 0,
+       "Ama.": 11,
+       "Roja": 2,
+       "Faltas": 0,
+       "Pts": 0
+      }
+     ]
+    }
+   }
+  },
   {
    "name": "FÚTBOL 7 FINDE 26/27 1ª DIVISIÓN",
    "url": "https://www.competize.com/es/competition/view/409114-futbol-7-finde-2627-1a-division",
@@ -1594,1747 +3319,29 @@
      ]
     }
    }
-  },
-  {
-   "name": "FÚTBOL 7 LABORAL 26/27",
-   "url": "https://www.competize.com/es/competition/view/409666-futbol-7-laboral-2627",
-   "id": "409666",
-   "standings": [
-    {
-     "pos": 1,
-     "phase": "Fase oro",
-     "team": "SANFERDOG",
-     "team_id": "2332120",
-     "j": 8,
-     "g": 6,
-     "e": 1,
-     "p": 1,
-     "gf": 54,
-     "gc": 22,
-     "dg": 32,
-     "pts": 19
-    },
-    {
-     "pos": 2,
-     "phase": "Fase oro",
-     "team": "ACHIPERROS FC",
-     "team_id": "2538202",
-     "j": 6,
-     "g": 6,
-     "e": 0,
-     "p": 0,
-     "gf": 41,
-     "gc": 11,
-     "dg": 30,
-     "pts": 18
-    },
-    {
-     "pos": 3,
-     "phase": "Fase oro",
-     "team": "ALLIGATORS",
-     "team_id": "1871444",
-     "j": 8,
-     "g": 5,
-     "e": 1,
-     "p": 2,
-     "gf": 53,
-     "gc": 38,
-     "dg": 15,
-     "pts": 16
-    },
-    {
-     "pos": 4,
-     "phase": "Fase oro",
-     "team": "PUB OSCAR F.C.",
-     "team_id": "30129",
-     "j": 7,
-     "g": 5,
-     "e": 0,
-     "p": 2,
-     "gf": 46,
-     "gc": 19,
-     "dg": 27,
-     "pts": 15
-    },
-    {
-     "pos": 5,
-     "phase": "Fase plata",
-     "team": "CDE FORUSIA",
-     "team_id": "2806044",
-     "j": 8,
-     "g": 5,
-     "e": 0,
-     "p": 3,
-     "gf": 60,
-     "gc": 40,
-     "dg": 20,
-     "pts": 15
-    },
-    {
-     "pos": 6,
-     "phase": "Fase plata",
-     "team": "CREATIVE PROJECT",
-     "team_id": "2874265",
-     "j": 8,
-     "g": 4,
-     "e": 1,
-     "p": 3,
-     "gf": 68,
-     "gc": 31,
-     "dg": 37,
-     "pts": 13
-    },
-    {
-     "pos": 7,
-     "phase": "Fase plata",
-     "team": "BAR CON PAN Y TODO NAVALCARNERO",
-     "team_id": "1327061",
-     "j": 7,
-     "g": 4,
-     "e": 0,
-     "p": 3,
-     "gf": 45,
-     "gc": 27,
-     "dg": 18,
-     "pts": 12
-    },
-    {
-     "pos": 8,
-     "phase": "Fase plata",
-     "team": "MONSINES FC",
-     "team_id": "1871372",
-     "j": 8,
-     "g": 4,
-     "e": 0,
-     "p": 4,
-     "gf": 38,
-     "gc": 40,
-     "dg": -2,
-     "pts": 12
-    },
-    {
-     "pos": 9,
-     "phase": "",
-     "team": "POLEMICAS APARTE FC",
-     "team_id": "2870356",
-     "j": 7,
-     "g": 4,
-     "e": 0,
-     "p": 3,
-     "gf": 30,
-     "gc": 43,
-     "dg": -13,
-     "pts": 12
-    },
-    {
-     "pos": 10,
-     "phase": "",
-     "team": "F.C SKBIA-2",
-     "team_id": "2739966",
-     "j": 7,
-     "g": 2,
-     "e": 1,
-     "p": 4,
-     "gf": 24,
-     "gc": 39,
-     "dg": -15,
-     "pts": 7
-    },
-    {
-     "pos": 11,
-     "phase": "",
-     "team": "FONTANERÍA RUBIO",
-     "team_id": "2332125",
-     "j": 8,
-     "g": 2,
-     "e": 1,
-     "p": 5,
-     "gf": 24,
-     "gc": 47,
-     "dg": -23,
-     "pts": 7
-    },
-    {
-     "pos": 12,
-     "phase": "",
-     "team": "RECRELEGENS F.C.",
-     "team_id": "2874263",
-     "j": 7,
-     "g": 1,
-     "e": 1,
-     "p": 5,
-     "gf": 19,
-     "gc": 48,
-     "dg": -29,
-     "pts": 4
-    },
-    {
-     "pos": 13,
-     "phase": "",
-     "team": "BETA - PUBLIX CF",
-     "team_id": "30142",
-     "j": 6,
-     "g": 0,
-     "e": 0,
-     "p": 6,
-     "gf": 14,
-     "gc": 39,
-     "dg": -25,
-     "pts": 0
-    },
-    {
-     "pos": 14,
-     "phase": "",
-     "team": "BARRIO SÉSAMO",
-     "team_id": "30160",
-     "j": 7,
-     "g": 0,
-     "e": 0,
-     "p": 7,
-     "gf": 11,
-     "gc": 83,
-     "dg": -72,
-     "pts": 0
-    }
-   ],
-   "sanctions": [
-    {
-     "round": "Jornada 6",
-     "date": "17 Nov 2026",
-     "type": "Sanción",
-     "player": "ANDRES GONZALEZ",
-     "match": "ACHIPERROS FC vs FONTANERÍA RUBIO",
-     "text": "El deportista ANDRES GONZALEZ ha sido sancionado con 1 partido por el siguiente motivo: haber recibido una tarjeta roja en el partido ACHIPERROS FC vs FONTANERÍA RUBIO ."
-    }
-   ],
-   "rankings": {
-    "goleadores": {
-     "columns": [
-      "Posición",
-      "Nombre",
-      "Equipo",
-      "Part.",
-      "Goles"
-     ],
-     "rows": [
-      {
-       "Posición": 1,
-       "Nombre": "JOSE LUIS GINÉS",
-       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
-       "Part.": 7,
-       "Goles": 21
-      },
-      {
-       "Posición": 2,
-       "Nombre": "JOSE LUIS FUENTES",
-       "Equipo": "ALLIGATORS",
-       "Part.": 7,
-       "Goles": 19
-      },
-      {
-       "Posición": 3,
-       "Nombre": "JESUS JAVIER RODRÍGUEZ",
-       "Equipo": "POLEMICAS APARTE FC",
-       "Part.": 7,
-       "Goles": 17
-      },
-      {
-       "Posición": 4,
-       "Nombre": "ISAAC GUERRERO",
-       "Equipo": "CDE FORUSIA",
-       "Part.": 7,
-       "Goles": 14
-      },
-      {
-       "Posición": 5,
-       "Nombre": "FERNANDO VALENZUELA",
-       "Equipo": "CREATIVE PROJECT",
-       "Part.": 5,
-       "Goles": 14
-      },
-      {
-       "Posición": 6,
-       "Nombre": "ENMANUEL LOPETE",
-       "Equipo": "CREATIVE PROJECT",
-       "Part.": 4,
-       "Goles": 14
-      },
-      {
-       "Posición": 7,
-       "Nombre": "SANTIAGO CORVILLO",
-       "Equipo": "SANFERDOG",
-       "Part.": 6,
-       "Goles": 13
-      },
-      {
-       "Posición": 8,
-       "Nombre": "ÁLVARO PASCUAL",
-       "Equipo": "ACHIPERROS FC",
-       "Part.": 5,
-       "Goles": 11
-      },
-      {
-       "Posición": 9,
-       "Nombre": "HUGO PEREZ",
-       "Equipo": "PUB OSCAR F.C.",
-       "Part.": 5,
-       "Goles": 11
-      },
-      {
-       "Posición": 10,
-       "Nombre": "ALEX ALMAGRO",
-       "Equipo": "ALLIGATORS",
-       "Part.": 4,
-       "Goles": 11
-      },
-      {
-       "Posición": 11,
-       "Nombre": "ERICK CRUZ",
-       "Equipo": "CDE FORUSIA",
-       "Part.": 4,
-       "Goles": 10
-      },
-      {
-       "Posición": 12,
-       "Nombre": "DANIEL BAJO",
-       "Equipo": "ACHIPERROS FC",
-       "Part.": 6,
-       "Goles": 9
-      },
-      {
-       "Posición": 13,
-       "Nombre": "BORJA CALVO",
-       "Equipo": "CREATIVE PROJECT",
-       "Part.": 6,
-       "Goles": 9
-      },
-      {
-       "Posición": 14,
-       "Nombre": "ANTONIO AGUADO",
-       "Equipo": "F.C SKBIA-2",
-       "Part.": 6,
-       "Goles": 9
-      },
-      {
-       "Posición": 15,
-       "Nombre": "ALEJANDRO AGRAMONTE",
-       "Equipo": "SANFERDOG",
-       "Part.": 6,
-       "Goles": 9
-      },
-      {
-       "Posición": 16,
-       "Nombre": "LUIS MARTÍNEZ",
-       "Equipo": "SANFERDOG",
-       "Part.": 8,
-       "Goles": 8
-      },
-      {
-       "Posición": 17,
-       "Nombre": "ALVARO SÁNCHEZ",
-       "Equipo": "CDE FORUSIA",
-       "Part.": 8,
-       "Goles": 7
-      },
-      {
-       "Posición": 18,
-       "Nombre": "MIGUEL ÁNGEL ORTEGA",
-       "Equipo": "MONSINES FC",
-       "Part.": 7,
-       "Goles": 7
-      },
-      {
-       "Posición": 19,
-       "Nombre": "JOSE NIETO",
-       "Equipo": "CDE FORUSIA",
-       "Part.": 7,
-       "Goles": 7
-      },
-      {
-       "Posición": 20,
-       "Nombre": "MIGUEL ÁNGEL FERNÁNDEZ",
-       "Equipo": "MONSINES FC",
-       "Part.": 6,
-       "Goles": 7
-      },
-      {
-       "Posición": 21,
-       "Nombre": "MARIO MENENDEZ",
-       "Equipo": "PUB OSCAR F.C.",
-       "Part.": 6,
-       "Goles": 7
-      },
-      {
-       "Posición": 22,
-       "Nombre": "ALEJANDRO CARLOS",
-       "Equipo": "CREATIVE PROJECT",
-       "Part.": 5,
-       "Goles": 7
-      },
-      {
-       "Posición": 23,
-       "Nombre": "CARLOS GUTIERREZ",
-       "Equipo": "CDE FORUSIA",
-       "Part.": 4,
-       "Goles": 7
-      },
-      {
-       "Posición": 24,
-       "Nombre": "MIGUEL RUIZ",
-       "Equipo": "FONTANERÍA RUBIO",
-       "Part.": 8,
-       "Goles": 6
-      },
-      {
-       "Posición": 25,
-       "Nombre": "FRANCISCO DE LA RED",
-       "Equipo": "CREATIVE PROJECT",
-       "Part.": 8,
-       "Goles": 6
-      },
-      {
-       "Posición": 26,
-       "Nombre": "ADRIAN GARCÍA",
-       "Equipo": "CDE FORUSIA",
-       "Part.": 8,
-       "Goles": 6
-      },
-      {
-       "Posición": 27,
-       "Nombre": "LUIS DAVID BLÁZQUEZ",
-       "Equipo": "SANFERDOG",
-       "Part.": 7,
-       "Goles": 6
-      },
-      {
-       "Posición": 28,
-       "Nombre": "DAVID PEREZAGUA",
-       "Equipo": "PUB OSCAR F.C.",
-       "Part.": 7,
-       "Goles": 6
-      },
-      {
-       "Posición": 29,
-       "Nombre": "DAVID REDONDO",
-       "Equipo": "MONSINES FC",
-       "Part.": 6,
-       "Goles": 6
-      },
-      {
-       "Posición": 30,
-       "Nombre": "DANIEL MARTÍN",
-       "Equipo": "RECRELEGENS F.C.",
-       "Part.": 5,
-       "Goles": 6
-      },
-      {
-       "Posición": 31,
-       "Nombre": "CHAFIK AMRANI",
-       "Equipo": "SANFERDOG",
-       "Part.": 4,
-       "Goles": 6
-      },
-      {
-       "Posición": 32,
-       "Nombre": "ADRIAN TIZÓN",
-       "Equipo": "MONSINES FC",
-       "Part.": 4,
-       "Goles": 6
-      },
-      {
-       "Posición": 33,
-       "Nombre": "RODRIGO GÓMEZ",
-       "Equipo": "SANFERDOG",
-       "Part.": 8,
-       "Goles": 5
-      },
-      {
-       "Posición": 34,
-       "Nombre": "RAUL RUIZ",
-       "Equipo": "FONTANERÍA RUBIO",
-       "Part.": 8,
-       "Goles": 5
-      },
-      {
-       "Posición": 35,
-       "Nombre": "DAVID NIETO",
-       "Equipo": "CREATIVE PROJECT",
-       "Part.": 8,
-       "Goles": 5
-      },
-      {
-       "Posición": 36,
-       "Nombre": "SERGIO SARDINA",
-       "Equipo": "PUB OSCAR F.C.",
-       "Part.": 7,
-       "Goles": 5
-      },
-      {
-       "Posición": 37,
-       "Nombre": "ÁNGEL DE BENITO",
-       "Equipo": "F.C SKBIA-2",
-       "Part.": 6,
-       "Goles": 5
-      },
-      {
-       "Posición": 38,
-       "Nombre": "VÍCTOR HUGO KARASKIEWICZ",
-       "Equipo": "ACHIPERROS FC",
-       "Part.": 6,
-       "Goles": 5
-      },
-      {
-       "Posición": 39,
-       "Nombre": "SERGIO RODRÍGUEZ",
-       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
-       "Part.": 6,
-       "Goles": 5
-      },
-      {
-       "Posición": 40,
-       "Nombre": "RODRIGO AGUERA",
-       "Equipo": "RECRELEGENS F.C.",
-       "Part.": 6,
-       "Goles": 5
-      },
-      {
-       "Posición": 41,
-       "Nombre": "ALEJANDRO UCENDO",
-       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
-       "Part.": 6,
-       "Goles": 5
-      },
-      {
-       "Posición": 42,
-       "Nombre": "ANTONIO CASAS",
-       "Equipo": "ALLIGATORS",
-       "Part.": 5,
-       "Goles": 5
-      },
-      {
-       "Posición": 43,
-       "Nombre": "SERGIO CAMACHO",
-       "Equipo": "BARRIO SÉSAMO",
-       "Part.": 7,
-       "Goles": 4
-      },
-      {
-       "Posición": 44,
-       "Nombre": "RAFAEL LOZANO",
-       "Equipo": "RECRELEGENS F.C.",
-       "Part.": 7,
-       "Goles": 4
-      },
-      {
-       "Posición": 45,
-       "Nombre": "JUAN CARLOS AYUSO",
-       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
-       "Part.": 7,
-       "Goles": 4
-      },
-      {
-       "Posición": 46,
-       "Nombre": "RODRIGO ALONSO",
-       "Equipo": "ACHIPERROS FC",
-       "Part.": 6,
-       "Goles": 4
-      },
-      {
-       "Posición": 47,
-       "Nombre": "DIEGO GALLEGO",
-       "Equipo": "ALLIGATORS",
-       "Part.": 6,
-       "Goles": 4
-      },
-      {
-       "Posición": 48,
-       "Nombre": "JOSÉ ANTONIO GARCÍA",
-       "Equipo": "ALLIGATORS",
-       "Part.": 5,
-       "Goles": 4
-      },
-      {
-       "Posición": 49,
-       "Nombre": "DAVID PEREZ",
-       "Equipo": "BETA - PUBLIX CF",
-       "Part.": 5,
-       "Goles": 4
-      },
-      {
-       "Posición": 50,
-       "Nombre": "JESUS PASCUAL",
-       "Equipo": "CREATIVE PROJECT",
-       "Part.": 4,
-       "Goles": 4
-      },
-      {
-       "Posición": 51,
-       "Nombre": "JOSE BERNARDO PÉREZ",
-       "Equipo": "MONSINES FC",
-       "Part.": 3,
-       "Goles": 4
-      },
-      {
-       "Posición": 52,
-       "Nombre": "FRANCISCO AGUILERA",
-       "Equipo": "MONSINES FC",
-       "Part.": 8,
-       "Goles": 3
-      },
-      {
-       "Posición": 53,
-       "Nombre": "DIEGO DOMÍNGUEZ",
-       "Equipo": "FONTANERÍA RUBIO",
-       "Part.": 8,
-       "Goles": 3
-      },
-      {
-       "Posición": 54,
-       "Nombre": "RICARDO ANTÚNEZ",
-       "Equipo": "ALLIGATORS",
-       "Part.": 7,
-       "Goles": 3
-      },
-      {
-       "Posición": 55,
-       "Nombre": "JAVIER VAQUERO",
-       "Equipo": "POLEMICAS APARTE FC",
-       "Part.": 7,
-       "Goles": 3
-      },
-      {
-       "Posición": 56,
-       "Nombre": "ANTONIO DENIS FARCAS",
-       "Equipo": "ALLIGATORS",
-       "Part.": 7,
-       "Goles": 3
-      },
-      {
-       "Posición": 57,
-       "Nombre": "ANGEL RODRIGUEZ",
-       "Equipo": "CREATIVE PROJECT",
-       "Part.": 7,
-       "Goles": 3
-      },
-      {
-       "Posición": 58,
-       "Nombre": "ALEJANDRO BRAVO",
-       "Equipo": "SANFERDOG",
-       "Part.": 7,
-       "Goles": 3
-      },
-      {
-       "Posición": 59,
-       "Nombre": "ÁNGEL RUIZ",
-       "Equipo": "FONTANERÍA RUBIO",
-       "Part.": 6,
-       "Goles": 3
-      },
-      {
-       "Posición": 60,
-       "Nombre": "VÍCTOR CENDRERO",
-       "Equipo": "ACHIPERROS FC",
-       "Part.": 6,
-       "Goles": 3
-      },
-      {
-       "Posición": 61,
-       "Nombre": "VÍCTOR ALCARAZ",
-       "Equipo": "ACHIPERROS FC",
-       "Part.": 6,
-       "Goles": 3
-      },
-      {
-       "Posición": 62,
-       "Nombre": "ISMAEL PACHECO",
-       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
-       "Part.": 6,
-       "Goles": 3
-      },
-      {
-       "Posición": 63,
-       "Nombre": "EKAITZ ECHEVARRIA",
-       "Equipo": "PUB OSCAR F.C.",
-       "Part.": 6,
-       "Goles": 3
-      },
-      {
-       "Posición": 64,
-       "Nombre": "DAVID GONZALEZ NUÑEZ",
-       "Equipo": "PUB OSCAR F.C.",
-       "Part.": 6,
-       "Goles": 3
-      },
-      {
-       "Posición": 65,
-       "Nombre": "MARCO AGUADO",
-       "Equipo": "BETA - PUBLIX CF",
-       "Part.": 5,
-       "Goles": 3
-      },
-      {
-       "Posición": 66,
-       "Nombre": "ÁLVARO ADAME",
-       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
-       "Part.": 4,
-       "Goles": 3
-      },
-      {
-       "Posición": 67,
-       "Nombre": "ROMAN CASTILLO",
-       "Equipo": "POLEMICAS APARTE FC",
-       "Part.": 4,
-       "Goles": 3
-      },
-      {
-       "Posición": 68,
-       "Nombre": "PABLO MORENO",
-       "Equipo": "BARRIO SÉSAMO",
-       "Part.": 3,
-       "Goles": 3
-      },
-      {
-       "Posición": 69,
-       "Nombre": "FRANCESCO CHECHILE",
-       "Equipo": "BARRIO SÉSAMO",
-       "Part.": 2,
-       "Goles": 3
-      },
-      {
-       "Posición": 70,
-       "Nombre": "RODRIGO ÁLVAREZ",
-       "Equipo": "F.C SKBIA-2",
-       "Part.": 7,
-       "Goles": 2
-      },
-      {
-       "Posición": 71,
-       "Nombre": "JULIÁN ÁLVAREZ",
-       "Equipo": "F.C SKBIA-2",
-       "Part.": 7,
-       "Goles": 2
-      },
-      {
-       "Posición": 72,
-       "Nombre": "JONATHAN FORTES",
-       "Equipo": "PUB OSCAR F.C.",
-       "Part.": 7,
-       "Goles": 2
-      },
-      {
-       "Posición": 73,
-       "Nombre": "JAIR AVILA",
-       "Equipo": "F.C SKBIA-2",
-       "Part.": 7,
-       "Goles": 2
-      },
-      {
-       "Posición": 74,
-       "Nombre": "FERMIN DEL BOSQUE",
-       "Equipo": "POLEMICAS APARTE FC",
-       "Part.": 7,
-       "Goles": 2
-      },
-      {
-       "Posición": 75,
-       "Nombre": "CHRISTIAN CASTRO",
-       "Equipo": "F.C SKBIA-2",
-       "Part.": 7,
-       "Goles": 2
-      },
-      {
-       "Posición": 76,
-       "Nombre": "BORJA GARCÍA",
-       "Equipo": "ALLIGATORS",
-       "Part.": 7,
-       "Goles": 2
-      },
-      {
-       "Posición": 77,
-       "Nombre": "SANTIAGO REDOYA",
-       "Equipo": "FONTANERÍA RUBIO",
-       "Part.": 6,
-       "Goles": 2
-      },
-      {
-       "Posición": 78,
-       "Nombre": "JOSE OSCAR VILA",
-       "Equipo": "POLEMICAS APARTE FC",
-       "Part.": 6,
-       "Goles": 2
-      },
-      {
-       "Posición": 79,
-       "Nombre": "ALBERTO GARRIDO",
-       "Equipo": "BETA - PUBLIX CF",
-       "Part.": 6,
-       "Goles": 2
-      },
-      {
-       "Posición": 80,
-       "Nombre": "VÍCTOR LORANCA",
-       "Equipo": "ALLIGATORS",
-       "Part.": 4,
-       "Goles": 2
-      },
-      {
-       "Posición": 81,
-       "Nombre": "JUAN NAVAS",
-       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
-       "Part.": 4,
-       "Goles": 2
-      },
-      {
-       "Posición": 82,
-       "Nombre": "CARLOS JAVIER QUINTANA",
-       "Equipo": "ALLIGATORS",
-       "Part.": 4,
-       "Goles": 2
-      },
-      {
-       "Posición": 83,
-       "Nombre": "JAVIER LÓPEZ",
-       "Equipo": "SANFERDOG",
-       "Part.": 3,
-       "Goles": 2
-      },
-      {
-       "Posición": 84,
-       "Nombre": "ALEJANDRO MARTINEZ",
-       "Equipo": "RECRELEGENS F.C.",
-       "Part.": 2,
-       "Goles": 2
-      },
-      {
-       "Posición": 85,
-       "Nombre": "ADRIAN JIMÉNEZ",
-       "Equipo": "CDE FORUSIA",
-       "Part.": 2,
-       "Goles": 2
-      },
-      {
-       "Posición": 86,
-       "Nombre": "JHONATAN BENJUMEA",
-       "Equipo": "FONTANERÍA RUBIO",
-       "Part.": 8,
-       "Goles": 1
-      },
-      {
-       "Posición": 87,
-       "Nombre": "SERGIO RODRÍGUEZ",
-       "Equipo": "POLEMICAS APARTE FC",
-       "Part.": 7,
-       "Goles": 1
-      },
-      {
-       "Posición": 88,
-       "Nombre": "SERGIO AROCA",
-       "Equipo": "SANFERDOG",
-       "Part.": 7,
-       "Goles": 1
-      },
-      {
-       "Posición": 89,
-       "Nombre": "ROBERTO HIGUERO",
-       "Equipo": "F.C SKBIA-2",
-       "Part.": 7,
-       "Goles": 1
-      },
-      {
-       "Posición": 90,
-       "Nombre": "MANUEL CAPILLA",
-       "Equipo": "F.C SKBIA-2",
-       "Part.": 7,
-       "Goles": 1
-      },
-      {
-       "Posición": 91,
-       "Nombre": "EDWARD LARA",
-       "Equipo": "MONSINES FC",
-       "Part.": 7,
-       "Goles": 1
-      },
-      {
-       "Posición": 92,
-       "Nombre": "DANIEL HERNANDEZ",
-       "Equipo": "CDE FORUSIA",
-       "Part.": 7,
-       "Goles": 1
-      },
-      {
-       "Posición": 93,
-       "Nombre": "ANTONIO J. CANOVAS",
-       "Equipo": "RECRELEGENS F.C.",
-       "Part.": 7,
-       "Goles": 1
-      },
-      {
-       "Posición": 94,
-       "Nombre": "ANDRÉS REY",
-       "Equipo": "MONSINES FC",
-       "Part.": 7,
-       "Goles": 1
-      },
-      {
-       "Posición": 95,
-       "Nombre": "ANDRES GONZALEZ",
-       "Equipo": "FONTANERÍA RUBIO",
-       "Part.": 7,
-       "Goles": 1
-      },
-      {
-       "Posición": 96,
-       "Nombre": "ADRIAN COLMENERO",
-       "Equipo": "PUB OSCAR F.C.",
-       "Part.": 7,
-       "Goles": 1
-      },
-      {
-       "Posición": 97,
-       "Nombre": "AARON NOMBELA",
-       "Equipo": "MONSINES FC",
-       "Part.": 7,
-       "Goles": 1
-      },
-      {
-       "Posición": 98,
-       "Nombre": "ÁLVARO SANZ",
-       "Equipo": "BETA - PUBLIX CF",
-       "Part.": 6,
-       "Goles": 1
-      },
-      {
-       "Posición": 99,
-       "Nombre": "ÁLVARO SANCHEZ",
-       "Equipo": "BETA - PUBLIX CF",
-       "Part.": 6,
-       "Goles": 1
-      },
-      {
-       "Posición": 100,
-       "Nombre": "SEBASTIÁN GALEANO",
-       "Equipo": "ACHIPERROS FC",
-       "Part.": 6,
-       "Goles": 1
-      },
-      {
-       "Posición": 101,
-       "Nombre": "RUBEN GONZÁLEZ",
-       "Equipo": "CDE FORUSIA",
-       "Part.": 6,
-       "Goles": 1
-      },
-      {
-       "Posición": 102,
-       "Nombre": "ROBERTO RIVAS",
-       "Equipo": "ACHIPERROS FC",
-       "Part.": 6,
-       "Goles": 1
-      },
-      {
-       "Posición": 103,
-       "Nombre": "JUAN SANZ",
-       "Equipo": "MONSINES FC",
-       "Part.": 6,
-       "Goles": 1
-      },
-      {
-       "Posición": 104,
-       "Nombre": "JORGE CARRASCO",
-       "Equipo": "BETA - PUBLIX CF",
-       "Part.": 6,
-       "Goles": 1
-      },
-      {
-       "Posición": 105,
-       "Nombre": "FERNANDO GALLARDO",
-       "Equipo": "ACHIPERROS FC",
-       "Part.": 6,
-       "Goles": 1
-      },
-      {
-       "Posición": 106,
-       "Nombre": "ENRIQUE ORTIZ",
-       "Equipo": "BARRIO SÉSAMO",
-       "Part.": 6,
-       "Goles": 1
-      },
-      {
-       "Posición": 107,
-       "Nombre": "CESAR SANZ",
-       "Equipo": "MONSINES FC",
-       "Part.": 6,
-       "Goles": 1
-      },
-      {
-       "Posición": 108,
-       "Nombre": "CARLOS DIAZ",
-       "Equipo": "PUB OSCAR F.C.",
-       "Part.": 6,
-       "Goles": 1
-      },
-      {
-       "Posición": 109,
-       "Nombre": "LUIS ALBERTO PINO",
-       "Equipo": "FONTANERÍA RUBIO",
-       "Part.": 5,
-       "Goles": 1
-      },
-      {
-       "Posición": 110,
-       "Nombre": "JESUS SANTAMARIA",
-       "Equipo": "BETA - PUBLIX CF",
-       "Part.": 5,
-       "Goles": 1
-      },
-      {
-       "Posición": 111,
-       "Nombre": "GILBERTO MOREL",
-       "Equipo": "FONTANERÍA RUBIO",
-       "Part.": 5,
-       "Goles": 1
-      },
-      {
-       "Posición": 112,
-       "Nombre": "ANDRES GARCIA",
-       "Equipo": "CREATIVE PROJECT",
-       "Part.": 5,
-       "Goles": 1
-      },
-      {
-       "Posición": 113,
-       "Nombre": "ALVARO ARANGO",
-       "Equipo": "RECRELEGENS F.C.",
-       "Part.": 5,
-       "Goles": 1
-      },
-      {
-       "Posición": 114,
-       "Nombre": "ADRIÁN SIERRA",
-       "Equipo": "ACHIPERROS FC",
-       "Part.": 5,
-       "Goles": 1
-      },
-      {
-       "Posición": 115,
-       "Nombre": "SERGIO MONSALVE",
-       "Equipo": "CREATIVE PROJECT",
-       "Part.": 4,
-       "Goles": 1
-      },
-      {
-       "Posición": 116,
-       "Nombre": "RUBEN DE MIGUEL",
-       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
-       "Part.": 4,
-       "Goles": 1
-      },
-      {
-       "Posición": 117,
-       "Nombre": "JOSE AITOR VAQUERO",
-       "Equipo": "POLEMICAS APARTE FC",
-       "Part.": 4,
-       "Goles": 1
-      },
-      {
-       "Posición": 118,
-       "Nombre": "ISMAEL PÉREZ",
-       "Equipo": "POLEMICAS APARTE FC",
-       "Part.": 4,
-       "Goles": 1
-      },
-      {
-       "Posición": 119,
-       "Nombre": "FRANCISCO CONTRERAS",
-       "Equipo": "ALLIGATORS",
-       "Part.": 4,
-       "Goles": 1
-      },
-      {
-       "Posición": 120,
-       "Nombre": "BORJA BLANCO",
-       "Equipo": "CDE FORUSIA",
-       "Part.": 4,
-       "Goles": 1
-      },
-      {
-       "Posición": 121,
-       "Nombre": "ADOLFO PALOMARES",
-       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
-       "Part.": 4,
-       "Goles": 1
-      },
-      {
-       "Posición": 122,
-       "Nombre": "WILLIAM DANIEL FIGUEROA",
-       "Equipo": "BETA - PUBLIX CF",
-       "Part.": 3,
-       "Goles": 1
-      },
-      {
-       "Posición": 123,
-       "Nombre": "SERGIO RIVERA",
-       "Equipo": "ACHIPERROS FC",
-       "Part.": 3,
-       "Goles": 1
-      },
-      {
-       "Posición": 124,
-       "Nombre": "OSCAR HERRANZ",
-       "Equipo": "CREATIVE PROJECT",
-       "Part.": 3,
-       "Goles": 1
-      },
-      {
-       "Posición": 125,
-       "Nombre": "ERIC RAJA",
-       "Equipo": "CDE FORUSIA",
-       "Part.": 3,
-       "Goles": 1
-      },
-      {
-       "Posición": 126,
-       "Nombre": "CARLOS RODRÍGUEZ",
-       "Equipo": "SANFERDOG",
-       "Part.": 3,
-       "Goles": 1
-      },
-      {
-       "Posición": 127,
-       "Nombre": "BERNARDO ORTEGA",
-       "Equipo": "CREATIVE PROJECT",
-       "Part.": 3,
-       "Goles": 1
-      },
-      {
-       "Posición": 128,
-       "Nombre": "LUIS DELGADO",
-       "Equipo": "CDE FORUSIA",
-       "Part.": 2,
-       "Goles": 1
-      },
-      {
-       "Posición": 129,
-       "Nombre": "LORENZO JEREZ",
-       "Equipo": "ALLIGATORS",
-       "Part.": 2,
-       "Goles": 1
-      },
-      {
-       "Posición": 130,
-       "Nombre": "JORGE ALBERTO RODRÍGUEZ",
-       "Equipo": "ACHIPERROS FC",
-       "Part.": 1,
-       "Goles": 1
-      }
-     ]
-    },
-    "porteros": {
-     "columns": [
-      "Posición",
-      "Nombre",
-      "Equipo",
-      "Part.",
-      "Goles encajados"
-     ],
-     "rows": [
-      {
-       "Posición": 1,
-       "Nombre": "DAVID ALONSO",
-       "Equipo": "MONSINES FC",
-       "Part.": 5,
-       "Goles encajados": 1
-      },
-      {
-       "Posición": 2,
-       "Nombre": "J. FRANCISCO REGODÓN",
-       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
-       "Part.": 3,
-       "Goles encajados": 1
-      },
-      {
-       "Posición": 3,
-       "Nombre": "MIGUEL ANGEL MARTINEZ",
-       "Equipo": "PUB OSCAR F.C.",
-       "Part.": 6,
-       "Goles encajados": 2
-      },
-      {
-       "Posición": 4,
-       "Nombre": "CARLOS MARTIN",
-       "Equipo": "CREATIVE PROJECT",
-       "Part.": 4,
-       "Goles encajados": 3
-      },
-      {
-       "Posición": 5,
-       "Nombre": "ANTONIO JOSÉ SERRANO",
-       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
-       "Part.": 3,
-       "Goles encajados": 3
-      },
-      {
-       "Posición": 6,
-       "Nombre": "JAVIER LOBON",
-       "Equipo": "PUB OSCAR F.C.",
-       "Part.": 4,
-       "Goles encajados": 4
-      },
-      {
-       "Posición": 7,
-       "Nombre": "SERGIO RODRÍGUEZ",
-       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
-       "Part.": 6,
-       "Goles encajados": 5
-      },
-      {
-       "Posición": 8,
-       "Nombre": "MANUEL RAMÓN",
-       "Equipo": "ACHIPERROS FC",
-       "Part.": 3,
-       "Goles encajados": 5
-      },
-      {
-       "Posición": 9,
-       "Nombre": "CARLOS SOLIS",
-       "Equipo": "SANFERDOG",
-       "Part.": 1,
-       "Goles encajados": 5
-      },
-      {
-       "Posición": 10,
-       "Nombre": "ANDRÉS REY",
-       "Equipo": "MONSINES FC",
-       "Part.": 7,
-       "Goles encajados": 6
-      },
-      {
-       "Posición": 11,
-       "Nombre": "LEO PEREZAGUA",
-       "Equipo": "PUB OSCAR F.C.",
-       "Part.": 3,
-       "Goles encajados": 6
-      },
-      {
-       "Posición": 12,
-       "Nombre": "DIEGO MANZANO",
-       "Equipo": "ACHIPERROS FC",
-       "Part.": 3,
-       "Goles encajados": 6
-      },
-      {
-       "Posición": 13,
-       "Nombre": "ADRIAN TIZÓN",
-       "Equipo": "MONSINES FC",
-       "Part.": 4,
-       "Goles encajados": 7
-      },
-      {
-       "Posición": 14,
-       "Nombre": "DIEGO GALLEGO",
-       "Equipo": "ALLIGATORS",
-       "Part.": 6,
-       "Goles encajados": 8
-      },
-      {
-       "Posición": 15,
-       "Nombre": "ÁLVARO CASTILLO",
-       "Equipo": "BETA - PUBLIX CF",
-       "Part.": 1,
-       "Goles encajados": 8
-      },
-      {
-       "Posición": 16,
-       "Nombre": "JUAN CARLOS LORANCA",
-       "Equipo": "ALLIGATORS",
-       "Part.": 4,
-       "Goles encajados": 11
-      },
-      {
-       "Posición": 17,
-       "Nombre": "SANTIAGO PINTO",
-       "Equipo": "SANFERDOG",
-       "Part.": 6,
-       "Goles encajados": 13
-      },
-      {
-       "Posición": 18,
-       "Nombre": "ANTONIO J. CANOVAS",
-       "Equipo": "RECRELEGENS F.C.",
-       "Part.": 7,
-       "Goles encajados": 15
-      },
-      {
-       "Posición": 19,
-       "Nombre": "JUAN ANTONIO MORENO",
-       "Equipo": "ALLIGATORS",
-       "Part.": 5,
-       "Goles encajados": 16
-      },
-      {
-       "Posición": 20,
-       "Nombre": "DAVID HERRANZ",
-       "Equipo": "CREATIVE PROJECT",
-       "Part.": 4,
-       "Goles encajados": 16
-      },
-      {
-       "Posición": 21,
-       "Nombre": "GUILLERMO MARTÍN",
-       "Equipo": "MONSINES FC",
-       "Part.": 3,
-       "Goles encajados": 17
-      },
-      {
-       "Posición": 22,
-       "Nombre": "JHONATAN BENJUMEA",
-       "Equipo": "FONTANERÍA RUBIO",
-       "Part.": 8,
-       "Goles encajados": 21
-      },
-      {
-       "Posición": 23,
-       "Nombre": "DAVID CAMACHO",
-       "Equipo": "POLEMICAS APARTE FC",
-       "Part.": 7,
-       "Goles encajados": 30
-      },
-      {
-       "Posición": 24,
-       "Nombre": "ANTONIO CRUZ",
-       "Equipo": "CDE FORUSIA",
-       "Part.": 7,
-       "Goles encajados": 30
-      },
-      {
-       "Posición": 25,
-       "Nombre": "RUBEN BARRAJON",
-       "Equipo": "BETA - PUBLIX CF",
-       "Part.": 6,
-       "Goles encajados": 31
-      },
-      {
-       "Posición": 26,
-       "Nombre": "MANUEL CAPILLA",
-       "Equipo": "F.C SKBIA-2",
-       "Part.": 7,
-       "Goles encajados": 33
-      },
-      {
-       "Posición": 27,
-       "Nombre": "CARLOS CASTUERA",
-       "Equipo": "BARRIO SÉSAMO",
-       "Part.": 5,
-       "Goles encajados": 42
-      }
-     ]
-    },
-    "mvp": {
-     "columns": [
-      "Posición",
-      "Nombre",
-      "Equipo",
-      "Part.",
-      "MVP"
-     ],
-     "rows": [
-      {
-       "Posición": 1,
-       "Nombre": "JESUS JAVIER RODRÍGUEZ",
-       "Equipo": "POLEMICAS APARTE FC",
-       "Part.": 7,
-       "MVP": 4
-      },
-      {
-       "Posición": 2,
-       "Nombre": "JOSE LUIS GINÉS",
-       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
-       "Part.": 7,
-       "MVP": 3
-      },
-      {
-       "Posición": 3,
-       "Nombre": "SANTIAGO CORVILLO",
-       "Equipo": "SANFERDOG",
-       "Part.": 6,
-       "MVP": 3
-      },
-      {
-       "Posición": 4,
-       "Nombre": "ÁLVARO PASCUAL",
-       "Equipo": "ACHIPERROS FC",
-       "Part.": 5,
-       "MVP": 3
-      },
-      {
-       "Posición": 5,
-       "Nombre": "ERICK CRUZ",
-       "Equipo": "CDE FORUSIA",
-       "Part.": 4,
-       "MVP": 3
-      },
-      {
-       "Posición": 6,
-       "Nombre": "JOSE LUIS FUENTES",
-       "Equipo": "ALLIGATORS",
-       "Part.": 7,
-       "MVP": 2
-      },
-      {
-       "Posición": 7,
-       "Nombre": "MIGUEL ÁNGEL FERNÁNDEZ",
-       "Equipo": "MONSINES FC",
-       "Part.": 6,
-       "MVP": 2
-      },
-      {
-       "Posición": 8,
-       "Nombre": "ANTONIO AGUADO",
-       "Equipo": "F.C SKBIA-2",
-       "Part.": 6,
-       "MVP": 2
-      },
-      {
-       "Posición": 9,
-       "Nombre": "HUGO PEREZ",
-       "Equipo": "PUB OSCAR F.C.",
-       "Part.": 5,
-       "MVP": 2
-      },
-      {
-       "Posición": 10,
-       "Nombre": "FERNANDO VALENZUELA",
-       "Equipo": "CREATIVE PROJECT",
-       "Part.": 5,
-       "MVP": 2
-      },
-      {
-       "Posición": 11,
-       "Nombre": "ANTONIO CASAS",
-       "Equipo": "ALLIGATORS",
-       "Part.": 5,
-       "MVP": 2
-      },
-      {
-       "Posición": 12,
-       "Nombre": "ENMANUEL LOPETE",
-       "Equipo": "CREATIVE PROJECT",
-       "Part.": 4,
-       "MVP": 2
-      },
-      {
-       "Posición": 13,
-       "Nombre": "RODRIGO GÓMEZ",
-       "Equipo": "SANFERDOG",
-       "Part.": 8,
-       "MVP": 1
-      },
-      {
-       "Posición": 14,
-       "Nombre": "JHONATAN BENJUMEA",
-       "Equipo": "FONTANERÍA RUBIO",
-       "Part.": 8,
-       "MVP": 1
-      },
-      {
-       "Posición": 15,
-       "Nombre": "FRANCISCO AGUILERA",
-       "Equipo": "MONSINES FC",
-       "Part.": 8,
-       "MVP": 1
-      },
-      {
-       "Posición": 16,
-       "Nombre": "RAFAEL LOZANO",
-       "Equipo": "RECRELEGENS F.C.",
-       "Part.": 7,
-       "MVP": 1
-      },
-      {
-       "Posición": 17,
-       "Nombre": "ISAAC GUERRERO",
-       "Equipo": "CDE FORUSIA",
-       "Part.": 7,
-       "MVP": 1
-      },
-      {
-       "Posición": 18,
-       "Nombre": "ÁNGEL RUIZ",
-       "Equipo": "FONTANERÍA RUBIO",
-       "Part.": 6,
-       "MVP": 1
-      },
-      {
-       "Posición": 19,
-       "Nombre": "ÁNGEL DE BENITO",
-       "Equipo": "F.C SKBIA-2",
-       "Part.": 6,
-       "MVP": 1
-      },
-      {
-       "Posición": 20,
-       "Nombre": "VÍCTOR HUGO KARASKIEWICZ",
-       "Equipo": "ACHIPERROS FC",
-       "Part.": 6,
-       "MVP": 1
-      },
-      {
-       "Posición": 21,
-       "Nombre": "SANTIAGO PINTO",
-       "Equipo": "SANFERDOG",
-       "Part.": 6,
-       "MVP": 1
-      },
-      {
-       "Posición": 22,
-       "Nombre": "MARIO MENENDEZ",
-       "Equipo": "PUB OSCAR F.C.",
-       "Part.": 6,
-       "MVP": 1
-      },
-      {
-       "Posición": 23,
-       "Nombre": "ISMAEL PACHECO",
-       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
-       "Part.": 6,
-       "MVP": 1
-      },
-      {
-       "Posición": 24,
-       "Nombre": "DANIEL BAJO",
-       "Equipo": "ACHIPERROS FC",
-       "Part.": 6,
-       "MVP": 1
-      },
-      {
-       "Posición": 25,
-       "Nombre": "ALEJANDRO AGRAMONTE",
-       "Equipo": "SANFERDOG",
-       "Part.": 6,
-       "MVP": 1
-      },
-      {
-       "Posición": 26,
-       "Nombre": "DANIEL MARTÍN",
-       "Equipo": "RECRELEGENS F.C.",
-       "Part.": 5,
-       "MVP": 1
-      },
-      {
-       "Posición": 27,
-       "Nombre": "CHAFIK AMRANI",
-       "Equipo": "SANFERDOG",
-       "Part.": 4,
-       "MVP": 1
-      },
-      {
-       "Posición": 28,
-       "Nombre": "MANUEL RAMÓN",
-       "Equipo": "ACHIPERROS FC",
-       "Part.": 3,
-       "MVP": 1
-      },
-      {
-       "Posición": 29,
-       "Nombre": "JOSE BERNARDO PÉREZ",
-       "Equipo": "MONSINES FC",
-       "Part.": 3,
-       "MVP": 1
-      },
-      {
-       "Posición": 30,
-       "Nombre": "ANTONIO JOSÉ SERRANO",
-       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
-       "Part.": 3,
-       "MVP": 1
-      },
-      {
-       "Posición": 31,
-       "Nombre": "ALEJANDRO MARTINEZ",
-       "Equipo": "RECRELEGENS F.C.",
-       "Part.": 2,
-       "MVP": 1
-      }
-     ]
-    },
-    "fairplay": {
-     "columns": [
-      "Posición",
-      "Equipo",
-      "Blanca",
-      "Azul",
-      "Ama.",
-      "Roja",
-      "Faltas",
-      "Pts"
-     ],
-     "rows": [
-      {
-       "Posición": 1,
-       "Equipo": "ACHIPERROS FC",
-       "Blanca": 0,
-       "Azul": 0,
-       "Ama.": 1,
-       "Roja": 0,
-       "Faltas": 0,
-       "Pts": 0
-      },
-      {
-       "Posición": 2,
-       "Equipo": "BARRIO SÉSAMO",
-       "Blanca": 0,
-       "Azul": 0,
-       "Ama.": 1,
-       "Roja": 0,
-       "Faltas": 0,
-       "Pts": 0
-      },
-      {
-       "Posición": 3,
-       "Equipo": "RECRELEGENS F.C.",
-       "Blanca": 0,
-       "Azul": 0,
-       "Ama.": 1,
-       "Roja": 0,
-       "Faltas": 0,
-       "Pts": 0
-      },
-      {
-       "Posición": 4,
-       "Equipo": "F.C SKBIA-2",
-       "Blanca": 0,
-       "Azul": 0,
-       "Ama.": 3,
-       "Roja": 0,
-       "Faltas": 0,
-       "Pts": 0
-      },
-      {
-       "Posición": 5,
-       "Equipo": "BAR CON PAN Y TODO NAVALCARNERO",
-       "Blanca": 0,
-       "Azul": 0,
-       "Ama.": 5,
-       "Roja": 0,
-       "Faltas": 0,
-       "Pts": 0
-      },
-      {
-       "Posición": 6,
-       "Equipo": "BETA - PUBLIX CF",
-       "Blanca": 0,
-       "Azul": 0,
-       "Ama.": 5,
-       "Roja": 0,
-       "Faltas": 0,
-       "Pts": 0
-      },
-      {
-       "Posición": 7,
-       "Equipo": "POLEMICAS APARTE FC",
-       "Blanca": 0,
-       "Azul": 0,
-       "Ama.": 5,
-       "Roja": 0,
-       "Faltas": 0,
-       "Pts": 0
-      },
-      {
-       "Posición": 8,
-       "Equipo": "PUB OSCAR F.C.",
-       "Blanca": 0,
-       "Azul": 0,
-       "Ama.": 8,
-       "Roja": 0,
-       "Faltas": 0,
-       "Pts": 0
-      },
-      {
-       "Posición": 9,
-       "Equipo": "CREATIVE PROJECT",
-       "Blanca": 0,
-       "Azul": 0,
-       "Ama.": 9,
-       "Roja": 0,
-       "Faltas": 0,
-       "Pts": 0
-      },
-      {
-       "Posición": 10,
-       "Equipo": "MONSINES FC",
-       "Blanca": 0,
-       "Azul": 0,
-       "Ama.": 0,
-       "Roja": 1,
-       "Faltas": 0,
-       "Pts": 0
-      },
-      {
-       "Posición": 11,
-       "Equipo": "ALLIGATORS",
-       "Blanca": 0,
-       "Azul": 0,
-       "Ama.": 4,
-       "Roja": 1,
-       "Faltas": 0,
-       "Pts": 0
-      },
-      {
-       "Posición": 12,
-       "Equipo": "CDE FORUSIA",
-       "Blanca": 0,
-       "Azul": 0,
-       "Ama.": 4,
-       "Roja": 1,
-       "Faltas": 0,
-       "Pts": 0
-      },
-      {
-       "Posición": 13,
-       "Equipo": "SANFERDOG",
-       "Blanca": 0,
-       "Azul": 0,
-       "Ama.": 4,
-       "Roja": 1,
-       "Faltas": 0,
-       "Pts": 0
-      },
-      {
-       "Posición": 14,
-       "Equipo": "FONTANERÍA RUBIO",
-       "Blanca": 0,
-       "Azul": 0,
-       "Ama.": 11,
-       "Roja": 2,
-       "Faltas": 0,
-       "Pts": 0
-      }
-     ]
-    }
-   }
   }
  ],
  "players": [
   {
    "name": "ÁLVARO PASCUAL",
    "num": "18",
-   "pj": 14,
-   "goles": 23,
-   "mvp": 4,
+   "pj": 15,
+   "goles": 27,
+   "mvp": 5,
    "asist": 0,
    "amarillas": 0,
    "rojas": 0,
    "azules": 0,
    "por_competicion": {
-    "FÚTBOL 7 FINDE 26/27 1ª DIVISIÓN": {
-     "pj": 9,
-     "goles": 12,
+    "FÚTBOL 7 LABORAL 26/27": {
+     "pj": 6,
+     "goles": 15,
      "amarillas": 0,
      "rojas": 0
     },
-    "FÚTBOL 7 LABORAL 26/27": {
-     "pj": 5,
-     "goles": 11,
+    "FÚTBOL 7 FINDE 26/27 1ª DIVISIÓN": {
+     "pj": 9,
+     "goles": 12,
      "amarillas": 0,
      "rojas": 0
     }
@@ -3343,24 +3350,24 @@
   {
    "name": "DANIEL BAJO",
    "num": "10",
-   "pj": 15,
-   "goles": 14,
+   "pj": 16,
+   "goles": 17,
    "mvp": 2,
    "asist": 0,
    "amarillas": 1,
    "rojas": 0,
    "azules": 0,
    "por_competicion": {
+    "FÚTBOL 7 LABORAL 26/27": {
+     "pj": 7,
+     "goles": 12,
+     "amarillas": 0,
+     "rojas": 0
+    },
     "FÚTBOL 7 FINDE 26/27 1ª DIVISIÓN": {
      "pj": 9,
      "goles": 5,
      "amarillas": 1,
-     "rojas": 0
-    },
-    "FÚTBOL 7 LABORAL 26/27": {
-     "pj": 6,
-     "goles": 9,
-     "amarillas": 0,
      "rojas": 0
     }
    }
@@ -3393,48 +3400,23 @@
   {
    "name": "RODRIGO ALONSO",
    "num": "9",
-   "pj": 15,
-   "goles": 10,
+   "pj": 16,
+   "goles": 11,
    "mvp": 1,
    "asist": 0,
    "amarillas": 0,
    "rojas": 0,
    "azules": 0,
    "por_competicion": {
+    "FÚTBOL 7 LABORAL 26/27": {
+     "pj": 7,
+     "goles": 5,
+     "amarillas": 0,
+     "rojas": 0
+    },
     "FÚTBOL 7 FINDE 26/27 1ª DIVISIÓN": {
      "pj": 9,
      "goles": 6,
-     "amarillas": 0,
-     "rojas": 0
-    },
-    "FÚTBOL 7 LABORAL 26/27": {
-     "pj": 6,
-     "goles": 4,
-     "amarillas": 0,
-     "rojas": 0
-    }
-   }
-  },
-  {
-   "name": "FERNANDO GALLARDO",
-   "num": "8",
-   "pj": 15,
-   "goles": 5,
-   "mvp": 0,
-   "asist": 0,
-   "amarillas": 0,
-   "rojas": 0,
-   "azules": 0,
-   "por_competicion": {
-    "FÚTBOL 7 FINDE 26/27 1ª DIVISIÓN": {
-     "pj": 9,
-     "goles": 4,
-     "amarillas": 0,
-     "rojas": 0
-    },
-    "FÚTBOL 7 LABORAL 26/27": {
-     "pj": 6,
-     "goles": 1,
      "amarillas": 0,
      "rojas": 0
     }
@@ -3443,7 +3425,32 @@
   {
    "name": "VÍCTOR CENDRERO",
    "num": "89",
-   "pj": 12,
+   "pj": 13,
+   "goles": 7,
+   "mvp": 0,
+   "asist": 0,
+   "amarillas": 0,
+   "rojas": 0,
+   "azules": 0,
+   "por_competicion": {
+    "FÚTBOL 7 LABORAL 26/27": {
+     "pj": 7,
+     "goles": 5,
+     "amarillas": 0,
+     "rojas": 0
+    },
+    "FÚTBOL 7 FINDE 26/27 1ª DIVISIÓN": {
+     "pj": 6,
+     "goles": 2,
+     "amarillas": 0,
+     "rojas": 0
+    }
+   }
+  },
+  {
+   "name": "FERNANDO GALLARDO",
+   "num": "8",
+   "pj": 16,
    "goles": 5,
    "mvp": 0,
    "asist": 0,
@@ -3452,14 +3459,14 @@
    "azules": 0,
    "por_competicion": {
     "FÚTBOL 7 LABORAL 26/27": {
-     "pj": 6,
-     "goles": 3,
+     "pj": 7,
+     "goles": 1,
      "amarillas": 0,
      "rojas": 0
     },
     "FÚTBOL 7 FINDE 26/27 1ª DIVISIÓN": {
-     "pj": 6,
-     "goles": 2,
+     "pj": 9,
+     "goles": 4,
      "amarillas": 0,
      "rojas": 0
     }
@@ -3516,6 +3523,31 @@
    }
   },
   {
+   "name": "SEBASTIÁN GALEANO",
+   "num": "29",
+   "pj": 14,
+   "goles": 4,
+   "mvp": 0,
+   "asist": 0,
+   "amarillas": 0,
+   "rojas": 0,
+   "azules": 0,
+   "por_competicion": {
+    "FÚTBOL 7 LABORAL 26/27": {
+     "pj": 7,
+     "goles": 1,
+     "amarillas": 0,
+     "rojas": 0
+    },
+    "FÚTBOL 7 FINDE 26/27 1ª DIVISIÓN": {
+     "pj": 7,
+     "goles": 3,
+     "amarillas": 0,
+     "rojas": 0
+    }
+   }
+  },
+  {
    "name": "VÍCTOR ALCARAZ",
    "num": "33",
    "pj": 14,
@@ -3541,9 +3573,9 @@
    }
   },
   {
-   "name": "SEBASTIÁN GALEANO",
-   "num": "29",
-   "pj": 13,
+   "name": "SERGIO RIVERA",
+   "num": "7",
+   "pj": 8,
    "goles": 4,
    "mvp": 0,
    "asist": 0,
@@ -3551,40 +3583,15 @@
    "rojas": 0,
    "azules": 0,
    "por_competicion": {
-    "FÚTBOL 7 FINDE 26/27 1ª DIVISIÓN": {
-     "pj": 7,
-     "goles": 3,
-     "amarillas": 0,
-     "rojas": 0
-    },
     "FÚTBOL 7 LABORAL 26/27": {
-     "pj": 6,
-     "goles": 1,
-     "amarillas": 0,
-     "rojas": 0
-    }
-   }
-  },
-  {
-   "name": "SERGIO RIVERA",
-   "num": "7",
-   "pj": 7,
-   "goles": 3,
-   "mvp": 0,
-   "asist": 0,
-   "amarillas": 0,
-   "rojas": 0,
-   "azules": 0,
-   "por_competicion": {
-    "FÚTBOL 7 FINDE 26/27 1ª DIVISIÓN": {
      "pj": 4,
      "goles": 2,
      "amarillas": 0,
      "rojas": 0
     },
-    "FÚTBOL 7 LABORAL 26/27": {
-     "pj": 3,
-     "goles": 1,
+    "FÚTBOL 7 FINDE 26/27 1ª DIVISIÓN": {
+     "pj": 4,
+     "goles": 2,
      "amarillas": 0,
      "rojas": 0
     }
@@ -3593,7 +3600,7 @@
   {
    "name": "ROBERTO RIVAS",
    "num": "22",
-   "pj": 12,
+   "pj": 13,
    "goles": 2,
    "mvp": 1,
    "asist": 0,
@@ -3602,7 +3609,7 @@
    "azules": 0,
    "por_competicion": {
     "FÚTBOL 7 LABORAL 26/27": {
-     "pj": 6,
+     "pj": 7,
      "goles": 1,
      "amarillas": 0,
      "rojas": 0
@@ -3618,7 +3625,7 @@
   {
    "name": "DAWID DARIUSZ CHRUSCIEL",
    "num": "78",
-   "pj": 12,
+   "pj": 13,
    "goles": 2,
    "mvp": 0,
    "asist": 0,
@@ -3626,15 +3633,15 @@
    "rojas": 0,
    "azules": 0,
    "por_competicion": {
-    "FÚTBOL 7 FINDE 26/27 1ª DIVISIÓN": {
-     "pj": 7,
-     "goles": 2,
+    "FÚTBOL 7 LABORAL 26/27": {
+     "pj": 6,
+     "goles": 0,
      "amarillas": 0,
      "rojas": 0
     },
-    "FÚTBOL 7 LABORAL 26/27": {
-     "pj": 5,
-     "goles": 0,
+    "FÚTBOL 7 FINDE 26/27 1ª DIVISIÓN": {
+     "pj": 7,
+     "goles": 2,
      "amarillas": 0,
      "rojas": 0
     }
@@ -3668,7 +3675,7 @@
   {
    "name": "DIEGO MANZANO",
    "num": "1",
-   "pj": 7,
+   "pj": 8,
    "goles": 0,
    "mvp": 0,
    "asist": 0,
@@ -3676,17 +3683,17 @@
    "rojas": 1,
    "azules": 0,
    "por_competicion": {
+    "FÚTBOL 7 LABORAL 26/27": {
+     "pj": 4,
+     "goles": 0,
+     "amarillas": 1,
+     "rojas": 0
+    },
     "FÚTBOL 7 FINDE 26/27 1ª DIVISIÓN": {
      "pj": 4,
      "goles": 0,
      "amarillas": 0,
      "rojas": 1
-    },
-    "FÚTBOL 7 LABORAL 26/27": {
-     "pj": 3,
-     "goles": 0,
-     "amarillas": 1,
-     "rojas": 0
     }
    }
   },

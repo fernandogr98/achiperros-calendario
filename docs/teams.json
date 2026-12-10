@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:01",
+ "updated": "2026-12-10T23:01",
  "competitions": [
   {
    "id": "409114",
@@ -1146,9 +1146,81 @@
    "name": "LABORAL",
    "teams": [
     {
+     "id": "2538202",
+     "name": "ACHIPERROS FC",
+     "pos": 1,
+     "phase": "Fase oro",
+     "pj": 7,
+     "g": 7,
+     "e": 0,
+     "p": 0,
+     "gf": 53,
+     "gc": 12,
+     "dg": 41,
+     "pts": 21,
+     "form": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+     ],
+     "matches": [
+      {
+       "date": "2026-09-30T22:15:00",
+       "home": "ACHIPERROS FC",
+       "away": "F.C SKBIA-2",
+       "score": "11-1",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-06T22:15:00",
+       "home": "CREATIVE PROJECT",
+       "away": "ACHIPERROS FC",
+       "score": "3-8",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-20T21:15:00",
+       "home": "ACHIPERROS FC",
+       "away": "SANFERDOG",
+       "score": "4-2",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-04T21:15:00",
+       "home": "ACHIPERROS FC",
+       "away": "PUB OSCAR F.C.",
+       "score": "4-2",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-17T21:15:00",
+       "home": "ACHIPERROS FC",
+       "away": "FONTANERÍA RUBIO",
+       "score": "9-0",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-23T21:15:00",
+       "home": "BAR CON PAN Y TODO NAVALCARNERO",
+       "away": "ACHIPERROS FC",
+       "score": "3-5",
+       "result": "V"
+      },
+      {
+       "date": "2026-12-09T22:15:00",
+       "home": "BARRIO SÉSAMO",
+       "away": "ACHIPERROS FC",
+       "score": "1-12",
+       "result": "V"
+      }
+     ]
+    },
+    {
      "id": "2332120",
      "name": "SANFERDOG",
-     "pos": 1,
+     "pos": 2,
      "phase": "Fase oro",
      "pj": 8,
      "g": 6,
@@ -1220,71 +1292,6 @@
        "home": "SANFERDOG",
        "away": "RECRELEGENS F.C.",
        "score": "5-0",
-       "result": "V"
-      }
-     ]
-    },
-    {
-     "id": "2538202",
-     "name": "ACHIPERROS FC",
-     "pos": 2,
-     "phase": "Fase oro",
-     "pj": 6,
-     "g": 6,
-     "e": 0,
-     "p": 0,
-     "gf": 41,
-     "gc": 11,
-     "dg": 30,
-     "pts": 18,
-     "form": [
-      "V",
-      "V",
-      "V",
-      "V",
-      "V"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-30T22:15:00",
-       "home": "ACHIPERROS FC",
-       "away": "F.C SKBIA-2",
-       "score": "11-1",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-06T22:15:00",
-       "home": "CREATIVE PROJECT",
-       "away": "ACHIPERROS FC",
-       "score": "3-8",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-20T21:15:00",
-       "home": "ACHIPERROS FC",
-       "away": "SANFERDOG",
-       "score": "4-2",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-04T21:15:00",
-       "home": "ACHIPERROS FC",
-       "away": "PUB OSCAR F.C.",
-       "score": "4-2",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-17T21:15:00",
-       "home": "ACHIPERROS FC",
-       "away": "FONTANERÍA RUBIO",
-       "score": "9-0",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-23T21:15:00",
-       "home": "BAR CON PAN Y TODO NAVALCARNERO",
-       "away": "ACHIPERROS FC",
-       "score": "3-5",
        "result": "V"
       }
      ]
@@ -2114,13 +2121,13 @@
      "name": "BARRIO SÉSAMO",
      "pos": 14,
      "phase": "",
-     "pj": 7,
+     "pj": 8,
      "g": 0,
      "e": 0,
-     "p": 7,
-     "gf": 11,
-     "gc": 83,
-     "dg": -72,
+     "p": 8,
+     "gf": 12,
+     "gc": 95,
+     "dg": -83,
      "pts": 0,
      "form": [
       "D",
@@ -2177,6 +2184,13 @@
        "home": "BARRIO SÉSAMO",
        "away": "FONTANERÍA RUBIO",
        "score": "4-7",
+       "result": "D"
+      },
+      {
+       "date": "2026-12-09T22:15:00",
+       "home": "BARRIO SÉSAMO",
+       "away": "ACHIPERROS FC",
+       "score": "1-12",
        "result": "D"
       }
      ]
