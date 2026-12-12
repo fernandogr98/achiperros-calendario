@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:31+01:00",
+ "updated": "2026-12-12T16:31+01:00",
  "competitions": [
   {
    "name": "FÚTBOL 7 LABORAL 26/27",
@@ -3711,108 +3711,108 @@
   }
  ],
  "next_rival": {
-  "name": "PORRATHINAIKOS",
-  "match_id": "9079585",
-  "competition": "FÚTBOL 7 FINDE 26/27 1ª DIVISIÓN",
-  "date": "2026-12-12T16:00:00",
+  "name": "ALLIGATORS",
+  "match_id": "9087087",
+  "competition": "FÚTBOL 7 LABORAL 26/27",
+  "date": "2026-12-16T22:15:00",
   "venue": "Fútbol 7 Club Deportivo Estoril II",
-  "home": true,
-  "url": "https://www.competize.com/es/matches/view/9079585",
-  "matchday": "Jornada 10",
+  "home": false,
+  "url": "https://www.competize.com/es/matches/view/9087087",
+  "matchday": "Jornada 9",
   "standing": {
-   "pos": 6,
-   "phase": "",
-   "team": "PORRATHINAIKOS",
-   "team_id": "2870362",
+   "pos": 3,
+   "phase": "Fase oro",
+   "team": "ALLIGATORS",
+   "team_id": "1871444",
    "j": 8,
    "g": 5,
    "e": 1,
    "p": 2,
-   "gf": 20,
-   "gc": 15,
-   "dg": 5,
+   "gf": 53,
+   "gc": 38,
+   "dg": 15,
    "pts": 16
   },
-  "rival_id": "2870362",
+  "rival_id": "1871444",
   "top_scorers": [
    {
-    "Posición": 30,
-    "Nombre": "VLAD ANDREI",
-    "Equipo": "PORRATHINAIKOS",
-    "Part.": 6,
-    "Goles": 4
+    "Posición": 2,
+    "Nombre": "JOSE LUIS FUENTES",
+    "Equipo": "ALLIGATORS",
+    "Part.": 7,
+    "Goles": 19
+   },
+   {
+    "Posición": 11,
+    "Nombre": "ALEX ALMAGRO",
+    "Equipo": "ALLIGATORS",
+    "Part.": 4,
+    "Goles": 11
    },
    {
     "Posición": 44,
-    "Nombre": "SIRO IBARGOYEN",
-    "Equipo": "PORRATHINAIKOS",
-    "Part.": 6,
-    "Goles": 3
-   },
-   {
-    "Posición": 74,
-    "Nombre": "ÁLVARO GAGO",
-    "Equipo": "PORRATHINAIKOS",
-    "Part.": 8,
-    "Goles": 1
+    "Nombre": "ANTONIO CASAS",
+    "Equipo": "ALLIGATORS",
+    "Part.": 5,
+    "Goles": 5
    }
   ],
   "sanctions": [],
   "last_results": [
    {
-    "date": "2026-11-22T15:00:00",
-    "home": "PORRATHINAIKOS",
-    "away": "LEGIÓN SUR F.C.",
+    "date": "2026-12-01T21:15:00",
+    "home": "CREATIVE PROJECT",
+    "away": "ALLIGATORS",
     "score": [
-     "3",
-     "0"
+     "7",
+     "8"
     ],
     "result": "V",
-    "url": "https://www.competize.com/es/matches/view/9079572"
+    "url": "https://www.competize.com/es/matches/view/9087080"
    },
    {
-    "date": "2026-11-22T15:00:00",
-    "home": "PORRATHINAIKOS",
-    "away": "LEGIÓN SUR F.C.",
+    "date": "2026-12-01T21:15:00",
+    "home": "CREATIVE PROJECT",
+    "away": "ALLIGATORS",
     "score": [
-     "3",
-     "0"
+     "7",
+     "8"
     ],
     "result": "V",
-    "url": "https://www.competize.com/es/matches/view/9079572"
+    "url": "https://www.competize.com/es/matches/view/9087080"
    },
    {
-    "date": "2026-11-22T15:00:00",
-    "home": "PORRATHINAIKOS",
-    "away": "LEGIÓN SUR F.C.",
+    "date": "2026-12-01T21:15:00",
+    "home": "CREATIVE PROJECT",
+    "away": "ALLIGATORS",
     "score": [
-     "3",
-     "0"
+     "7",
+     "8"
     ],
     "result": "V",
-    "url": "https://www.competize.com/es/matches/view/9079572"
+    "url": "https://www.competize.com/es/matches/view/9087080"
    },
    {
-    "date": "2026-11-22T15:00:00",
-    "home": "PORRATHINAIKOS",
-    "away": "LEGIÓN SUR F.C.",
+    "date": "2026-12-01T21:15:00",
+    "home": "CREATIVE PROJECT",
+    "away": "ALLIGATORS",
     "score": [
-     "3",
-     "0"
+     "7",
+     "8"
     ],
     "result": "V",
-    "url": "https://www.competize.com/es/matches/view/9079572"
+    "url": "https://www.competize.com/es/matches/view/9087080"
    },
    {
-    "date": "2026-11-22T15:00:00",
-    "home": "PORRATHINAIKOS",
-    "away": "LEGIÓN SUR F.C.",
+    "date": "2026-12-01T21:15:00",
+    "home": "CREATIVE PROJECT",
+    "away": "ALLIGATORS",
     "score": [
-     "3",
-     "0"
+     "7",
+     "8"
     ],
     "result": "V",
-    "url": "https://www.competize.com/es/matches/view/9079572"
+    "url": "https://www.competize.com/es/matches/view/9087080"
    }
   ],
   "head_to_head": []
