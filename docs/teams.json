@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:31",
+ "updated": "2026-12-13T20:31",
  "competitions": [
   {
    "id": "409114",
@@ -275,20 +275,20 @@
      "name": "CDE FORUSIA",
      "pos": 4,
      "phase": "",
-     "pj": 8,
+     "pj": 9,
      "g": 6,
-     "e": 0,
+     "e": 1,
      "p": 2,
-     "gf": 35,
-     "gc": 16,
+     "gf": 40,
+     "gc": 21,
      "dg": 19,
-     "pts": 18,
+     "pts": 19,
      "form": [
-      "V",
       "V",
       "D",
       "V",
-      "D"
+      "D",
+      "E"
      ],
      "matches": [
       {
@@ -346,6 +346,13 @@
        "away": "BURDEL KING",
        "score": "0-2",
        "result": "D"
+      },
+      {
+       "date": "2026-12-13T15:00:00",
+       "home": "BARÇA MURAI",
+       "away": "CDE FORUSIA",
+       "score": "5-5",
+       "result": "E"
       }
      ]
     },
@@ -512,20 +519,20 @@
      "name": "BARÇA MURAI",
      "pos": 7,
      "phase": "",
-     "pj": 8,
+     "pj": 9,
      "g": 4,
-     "e": 0,
+     "e": 1,
      "p": 4,
-     "gf": 28,
-     "gc": 23,
+     "gf": 33,
+     "gc": 28,
      "dg": 5,
-     "pts": 12,
+     "pts": 13,
      "form": [
-      "V",
       "D",
       "V",
       "V",
-      "V"
+      "V",
+      "E"
      ],
      "matches": [
       {
@@ -583,13 +590,185 @@
        "away": "BARÇA MURAI",
        "score": "2-7",
        "result": "V"
+      },
+      {
+       "date": "2026-12-13T15:00:00",
+       "home": "BARÇA MURAI",
+       "away": "CDE FORUSIA",
+       "score": "5-5",
+       "result": "E"
+      }
+     ]
+    },
+    {
+     "id": "2538199",
+     "name": "SKUAD DEL GÜEBO",
+     "pos": 8,
+     "phase": "",
+     "pj": 8,
+     "g": 3,
+     "e": 1,
+     "p": 4,
+     "gf": 33,
+     "gc": 29,
+     "dg": 4,
+     "pts": 10,
+     "form": [
+      "V",
+      "V",
+      "V",
+      "D",
+      "E"
+     ],
+     "matches": [
+      {
+       "date": "2026-09-20T21:00:00",
+       "home": "COCA JUNIORS",
+       "away": "SKUAD DEL GÜEBO",
+       "score": "4-3",
+       "result": "D"
+      },
+      {
+       "date": "2026-09-27T12:00:00",
+       "home": "SKUAD DEL GÜEBO",
+       "away": "SEITO DURO FC",
+       "score": "3-7",
+       "result": "D"
+      },
+      {
+       "date": "2026-10-03T21:00:00",
+       "home": "LOS DE SIEMPRE FC",
+       "away": "SKUAD DEL GÜEBO",
+       "score": "5-3",
+       "result": "D"
+      },
+      {
+       "date": "2026-10-18T20:00:00",
+       "home": "SKUAD DEL GÜEBO",
+       "away": "BASTARD MÜNCHEN",
+       "score": "5-4",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-24T22:00:00",
+       "home": "LOS PATXIS FC",
+       "away": "SKUAD DEL GÜEBO",
+       "score": "2-9",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-14T18:00:00",
+       "home": "LEGIÓN SUR F.C.",
+       "away": "SKUAD DEL GÜEBO",
+       "score": "2-8",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-21T17:00:00",
+       "home": "ACHIPERROS FC",
+       "away": "SKUAD DEL GÜEBO",
+       "score": "3-0",
+       "result": "D"
+      },
+      {
+       "date": "2026-12-13T14:00:00",
+       "home": "GALÁCTICOS FC",
+       "away": "SKUAD DEL GÜEBO",
+       "score": "2-2",
+       "result": "E"
+      }
+     ]
+    },
+    {
+     "id": "1899890",
+     "name": "GALÁCTICOS FC",
+     "pos": 9,
+     "phase": "",
+     "pj": 9,
+     "g": 3,
+     "e": 1,
+     "p": 5,
+     "gf": 28,
+     "gc": 32,
+     "dg": -4,
+     "pts": 10,
+     "form": [
+      "D",
+      "D",
+      "V",
+      "D",
+      "E"
+     ],
+     "matches": [
+      {
+       "date": "2026-09-20T19:00:00",
+       "home": "BARÇA MURAI",
+       "away": "GALÁCTICOS FC",
+       "score": "2-4",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-02T21:00:00",
+       "home": "GALÁCTICOS FC",
+       "away": "MANCHESTER PITIS",
+       "score": "3-0",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-03T17:00:00",
+       "home": "COCA JUNIORS",
+       "away": "GALÁCTICOS FC",
+       "score": "3-0",
+       "result": "D"
+      },
+      {
+       "date": "2026-10-18T19:00:00",
+       "home": "GALÁCTICOS FC",
+       "away": "SEITO DURO FC",
+       "score": "4-5",
+       "result": "D"
+      },
+      {
+       "date": "2026-10-24T17:00:00",
+       "home": "LOS DE SIEMPRE FC",
+       "away": "GALÁCTICOS FC",
+       "score": "5-2",
+       "result": "D"
+      },
+      {
+       "date": "2026-11-07T16:00:00",
+       "home": "GALÁCTICOS FC",
+       "away": "BASTARD MÜNCHEN",
+       "score": "0-3",
+       "result": "D"
+      },
+      {
+       "date": "2026-11-14T17:00:00",
+       "home": "LOS PATXIS FC",
+       "away": "GALÁCTICOS FC",
+       "score": "1-8",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-22T12:00:00",
+       "home": "GALÁCTICOS FC",
+       "away": "CDE FORUSIA",
+       "score": "5-11",
+       "result": "D"
+      },
+      {
+       "date": "2026-12-13T14:00:00",
+       "home": "GALÁCTICOS FC",
+       "away": "SKUAD DEL GÜEBO",
+       "score": "2-2",
+       "result": "E"
       }
      ]
     },
     {
      "id": "2723836",
      "name": "LOS DE SIEMPRE FC",
-     "pos": 8,
+     "pos": 10,
      "phase": "",
      "pj": 10,
      "g": 3,
@@ -675,157 +854,6 @@
        "home": "SEITO DURO FC",
        "away": "LOS DE SIEMPRE FC",
        "score": "5-2",
-       "result": "D"
-      }
-     ]
-    },
-    {
-     "id": "2538199",
-     "name": "SKUAD DEL GÜEBO",
-     "pos": 9,
-     "phase": "",
-     "pj": 7,
-     "g": 3,
-     "e": 0,
-     "p": 4,
-     "gf": 31,
-     "gc": 27,
-     "dg": 4,
-     "pts": 9,
-     "form": [
-      "D",
-      "V",
-      "V",
-      "V",
-      "D"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-20T21:00:00",
-       "home": "COCA JUNIORS",
-       "away": "SKUAD DEL GÜEBO",
-       "score": "4-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-09-27T12:00:00",
-       "home": "SKUAD DEL GÜEBO",
-       "away": "SEITO DURO FC",
-       "score": "3-7",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-03T21:00:00",
-       "home": "LOS DE SIEMPRE FC",
-       "away": "SKUAD DEL GÜEBO",
-       "score": "5-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-18T20:00:00",
-       "home": "SKUAD DEL GÜEBO",
-       "away": "BASTARD MÜNCHEN",
-       "score": "5-4",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-24T22:00:00",
-       "home": "LOS PATXIS FC",
-       "away": "SKUAD DEL GÜEBO",
-       "score": "2-9",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-14T18:00:00",
-       "home": "LEGIÓN SUR F.C.",
-       "away": "SKUAD DEL GÜEBO",
-       "score": "2-8",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-21T17:00:00",
-       "home": "ACHIPERROS FC",
-       "away": "SKUAD DEL GÜEBO",
-       "score": "3-0",
-       "result": "D"
-      }
-     ]
-    },
-    {
-     "id": "1899890",
-     "name": "GALÁCTICOS FC",
-     "pos": 10,
-     "phase": "",
-     "pj": 8,
-     "g": 3,
-     "e": 0,
-     "p": 5,
-     "gf": 26,
-     "gc": 30,
-     "dg": -4,
-     "pts": 9,
-     "form": [
-      "D",
-      "D",
-      "D",
-      "V",
-      "D"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-20T19:00:00",
-       "home": "BARÇA MURAI",
-       "away": "GALÁCTICOS FC",
-       "score": "2-4",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-02T21:00:00",
-       "home": "GALÁCTICOS FC",
-       "away": "MANCHESTER PITIS",
-       "score": "3-0",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-03T17:00:00",
-       "home": "COCA JUNIORS",
-       "away": "GALÁCTICOS FC",
-       "score": "3-0",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-18T19:00:00",
-       "home": "GALÁCTICOS FC",
-       "away": "SEITO DURO FC",
-       "score": "4-5",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-24T17:00:00",
-       "home": "LOS DE SIEMPRE FC",
-       "away": "GALÁCTICOS FC",
-       "score": "5-2",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-07T16:00:00",
-       "home": "GALÁCTICOS FC",
-       "away": "BASTARD MÜNCHEN",
-       "score": "0-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-14T17:00:00",
-       "home": "LOS PATXIS FC",
-       "away": "GALÁCTICOS FC",
-       "score": "1-8",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-22T12:00:00",
-       "home": "GALÁCTICOS FC",
-       "away": "CDE FORUSIA",
-       "score": "5-11",
        "result": "D"
       }
      ]
