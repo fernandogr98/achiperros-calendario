@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:30+01:00",
+ "updated": "2026-12-14T08:00+01:00",
  "competitions": [
   {
    "name": "FÚTBOL 7 LABORAL 26/27",
@@ -2810,38 +2810,38 @@
       },
       {
        "Posición": 3,
+       "Nombre": "VÍCTOR DOMINGO",
+       "Equipo": "GALÁCTICOS FC",
+       "Part.": 7,
+       "Goles encajados": 2
+      },
+      {
+       "Posición": 4,
        "Nombre": "MIGUEL ANGEL RAMOS",
        "Equipo": "SEITO DURO FC",
        "Part.": 4,
        "Goles encajados": 2
       },
       {
-       "Posición": 4,
+       "Posición": 5,
        "Nombre": "JOSÉ BERNARDO PÉREZ",
        "Equipo": "COCA JUNIORS",
        "Part.": 8,
        "Goles encajados": 3
       },
       {
-       "Posición": 5,
+       "Posición": 6,
        "Nombre": "DANIEL MIGUEL",
        "Equipo": "BURDEL KING",
        "Part.": 8,
        "Goles encajados": 3
       },
       {
-       "Posición": 6,
+       "Posición": 7,
        "Nombre": "VICTOR DOMINGO",
        "Equipo": "COCA JUNIORS",
        "Part.": 2,
        "Goles encajados": 3
-      },
-      {
-       "Posición": 7,
-       "Nombre": "MIGUEL FRANCISCO FERRER",
-       "Equipo": "SKUAD DEL GÜEBO",
-       "Part.": 8,
-       "Goles encajados": 4
       },
       {
        "Posición": 8,
@@ -2880,41 +2880,48 @@
       },
       {
        "Posición": 13,
+       "Nombre": "MIGUEL FRANCISCO FERRER",
+       "Equipo": "SKUAD DEL GÜEBO",
+       "Part.": 8,
+       "Goles encajados": 6
+      },
+      {
+       "Posición": 14,
        "Nombre": "GUILLERMO MARCOS",
        "Equipo": "LOS PATXIS FC",
        "Part.": 8,
        "Goles encajados": 7
       },
       {
-       "Posición": 14,
+       "Posición": 15,
        "Nombre": "ALEX ANTOLINEZ",
        "Equipo": "LOS PATXIS FC",
        "Part.": 9,
        "Goles encajados": 8
       },
       {
-       "Posición": 15,
+       "Posición": 16,
        "Nombre": "MARCOS MUÑOZ",
        "Equipo": "BASTARD MÜNCHEN",
        "Part.": 8,
        "Goles encajados": 8
       },
       {
-       "Posición": 16,
+       "Posición": 17,
        "Nombre": "MANUEL RAMÓN",
        "Equipo": "ACHIPERROS FC",
        "Part.": 7,
        "Goles encajados": 10
       },
       {
-       "Posición": 17,
+       "Posición": 18,
        "Nombre": "MARCOS PEREZ",
        "Equipo": "MANCHESTER PITIS",
        "Part.": 1,
        "Goles encajados": 10
       },
       {
-       "Posición": 18,
+       "Posición": 19,
        "Nombre": "RUBEN MORENO",
        "Equipo": "LOS DE SIEMPRE FC",
        "Part.": 8,
