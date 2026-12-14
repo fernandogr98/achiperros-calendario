@@ -1,14 +1,107 @@
 {
- "updated": "2026-12-14T08:01",
+ "updated": "2026-12-14T23:01",
  "competitions": [
   {
    "id": "409114",
    "name": "FINDE",
    "teams": [
     {
+     "id": "2332139",
+     "name": "BURDEL KING",
+     "pos": 1,
+     "phase": "",
+     "pj": 10,
+     "g": 9,
+     "e": 0,
+     "p": 1,
+     "gf": 59,
+     "gc": 13,
+     "dg": 46,
+     "pts": 27,
+     "form": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+     ],
+     "matches": [
+      {
+       "date": "2026-09-20T20:00:00",
+       "home": "BURDEL KING",
+       "away": "ACHIPERROS FC",
+       "score": "3-7",
+       "result": "D"
+      },
+      {
+       "date": "2026-10-04T12:00:00",
+       "home": "MANCHESTER PITIS",
+       "away": "BURDEL KING",
+       "score": "0-3",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-10T18:00:00",
+       "home": "BURDEL KING",
+       "away": "BARÇA MURAI",
+       "score": "4-0",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-17T19:00:00",
+       "home": "BURDEL KING",
+       "away": "COCA JUNIORS",
+       "score": "8-3",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-24T16:00:00",
+       "home": "SEITO DURO FC",
+       "away": "BURDEL KING",
+       "score": "2-3",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-07T18:00:00",
+       "home": "BURDEL KING",
+       "away": "LOS DE SIEMPRE FC",
+       "score": "9-1",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-14T19:00:00",
+       "home": "BASTARD MÜNCHEN",
+       "away": "BURDEL KING",
+       "score": "0-6",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-21T19:00:00",
+       "home": "BURDEL KING",
+       "away": "LOS PATXIS FC",
+       "score": "8-0",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-28T20:00:00",
+       "home": "CDE FORUSIA",
+       "away": "BURDEL KING",
+       "score": "0-2",
+       "result": "V"
+      },
+      {
+       "date": "2026-12-12T19:00:00",
+       "home": "BURDEL KING",
+       "away": "LEGIÓN SUR F.C.",
+       "score": "13-0",
+       "result": "V"
+      }
+     ]
+    },
+    {
      "id": "2724454",
      "name": "SEITO DURO FC",
-     "pos": 1,
+     "pos": 2,
      "phase": "",
      "pj": 10,
      "g": 9,
@@ -99,110 +192,24 @@
      ]
     },
     {
-     "id": "2332139",
-     "name": "BURDEL KING",
-     "pos": 2,
-     "phase": "",
-     "pj": 9,
-     "g": 8,
-     "e": 0,
-     "p": 1,
-     "gf": 46,
-     "gc": 13,
-     "dg": 33,
-     "pts": 24,
-     "form": [
-      "V",
-      "V",
-      "V",
-      "V",
-      "V"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-20T20:00:00",
-       "home": "BURDEL KING",
-       "away": "ACHIPERROS FC",
-       "score": "3-7",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-04T12:00:00",
-       "home": "MANCHESTER PITIS",
-       "away": "BURDEL KING",
-       "score": "0-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-10T18:00:00",
-       "home": "BURDEL KING",
-       "away": "BARÇA MURAI",
-       "score": "4-0",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-17T19:00:00",
-       "home": "BURDEL KING",
-       "away": "COCA JUNIORS",
-       "score": "8-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-24T16:00:00",
-       "home": "SEITO DURO FC",
-       "away": "BURDEL KING",
-       "score": "2-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-07T18:00:00",
-       "home": "BURDEL KING",
-       "away": "LOS DE SIEMPRE FC",
-       "score": "9-1",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-14T19:00:00",
-       "home": "BASTARD MÜNCHEN",
-       "away": "BURDEL KING",
-       "score": "0-6",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-21T19:00:00",
-       "home": "BURDEL KING",
-       "away": "LOS PATXIS FC",
-       "score": "8-0",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-28T20:00:00",
-       "home": "CDE FORUSIA",
-       "away": "BURDEL KING",
-       "score": "0-2",
-       "result": "V"
-      }
-     ]
-    },
-    {
      "id": "2538202",
      "name": "ACHIPERROS FC",
      "pos": 3,
      "phase": "",
-     "pj": 9,
-     "g": 6,
+     "pj": 10,
+     "g": 7,
      "e": 1,
      "p": 2,
-     "gf": 46,
-     "gc": 24,
-     "dg": 22,
-     "pts": 19,
+     "gf": 49,
+     "gc": 25,
+     "dg": 24,
+     "pts": 22,
      "form": [
-      "V",
       "V",
       "E",
       "V",
-      "D"
+      "D",
+      "V"
      ],
      "matches": [
       {
@@ -267,6 +274,13 @@
        "away": "ACHIPERROS FC",
        "score": "10-1",
        "result": "D"
+      },
+      {
+       "date": "2026-12-12T16:00:00",
+       "home": "ACHIPERROS FC",
+       "away": "PORRATHINAIKOS",
+       "score": "3-1",
+       "result": "V"
       }
      ]
     },
@@ -440,20 +454,20 @@
      "name": "PORRATHINAIKOS",
      "pos": 6,
      "phase": "",
-     "pj": 8,
+     "pj": 9,
      "g": 5,
      "e": 1,
-     "p": 2,
-     "gf": 20,
-     "gc": 15,
-     "dg": 5,
+     "p": 3,
+     "gf": 21,
+     "gc": 18,
+     "dg": 3,
      "pts": 16,
      "form": [
-      "E",
       "V",
       "V",
       "V",
-      "V"
+      "V",
+      "D"
      ],
      "matches": [
       {
@@ -511,6 +525,13 @@
        "away": "LEGIÓN SUR F.C.",
        "score": "3-0",
        "result": "V"
+      },
+      {
+       "date": "2026-12-12T16:00:00",
+       "home": "ACHIPERROS FC",
+       "away": "PORRATHINAIKOS",
+       "score": "3-1",
+       "result": "D"
       }
      ]
     },
@@ -863,16 +884,16 @@
      "name": "LEGIÓN SUR F.C.",
      "pos": 11,
      "phase": "",
-     "pj": 8,
+     "pj": 9,
      "g": 3,
      "e": 0,
-     "p": 5,
+     "p": 6,
      "gf": 27,
-     "gc": 36,
-     "dg": -9,
+     "gc": 49,
+     "dg": -22,
      "pts": 9,
      "form": [
-      "V",
+      "D",
       "D",
       "D",
       "D",
@@ -933,6 +954,13 @@
        "home": "PORRATHINAIKOS",
        "away": "LEGIÓN SUR F.C.",
        "score": "3-0",
+       "result": "D"
+      },
+      {
+       "date": "2026-12-12T19:00:00",
+       "home": "BURDEL KING",
+       "away": "LEGIÓN SUR F.C.",
+       "score": "13-0",
        "result": "D"
       }
      ]
@@ -1028,20 +1056,20 @@
      "name": "LOS PATXIS FC",
      "pos": 13,
      "phase": "",
-     "pj": 9,
-     "g": 0,
+     "pj": 10,
+     "g": 1,
      "e": 1,
      "p": 8,
-     "gf": 13,
+     "gf": 16,
      "gc": 70,
-     "dg": -57,
-     "pts": 1,
+     "dg": -54,
+     "pts": 4,
      "form": [
       "D",
       "D",
       "D",
       "D",
-      "D"
+      "V"
      ],
      "matches": [
       {
@@ -1106,6 +1134,13 @@
        "away": "BARÇA MURAI",
        "score": "2-7",
        "result": "D"
+      },
+      {
+       "date": "2026-12-12T15:00:00",
+       "home": "MANCHESTER PITIS",
+       "away": "LOS PATXIS FC",
+       "score": "0-3",
+       "result": "V"
       }
      ]
     },
@@ -1114,13 +1149,13 @@
      "name": "MANCHESTER PITIS",
      "pos": 14,
      "phase": "",
-     "pj": 9,
+     "pj": 10,
      "g": 0,
      "e": 0,
-     "p": 9,
+     "p": 10,
      "gf": 1,
-     "gc": 34,
-     "dg": -33,
+     "gc": 37,
+     "dg": -36,
      "pts": 0,
      "form": [
       "D",
@@ -1191,6 +1226,13 @@
        "home": "BASTARD MÜNCHEN",
        "away": "MANCHESTER PITIS",
        "score": "10-1",
+       "result": "D"
+      },
+      {
+       "date": "2026-12-12T15:00:00",
+       "home": "MANCHESTER PITIS",
+       "away": "LOS PATXIS FC",
+       "score": "0-3",
        "result": "D"
       }
      ]

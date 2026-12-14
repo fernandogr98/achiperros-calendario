@@ -1243,6 +1243,127 @@
   "referee": "Jaime Ibañez Martínez",
   "report": ""
  },
+ "9079585": {
+  "away": [
+   {
+    "name": "AITOR RAMIREZ",
+    "num": "5",
+    "stats": {}
+   },
+   {
+    "name": "CARLOS PEREZ",
+    "num": "8",
+    "stats": {}
+   },
+   {
+    "name": "TIJANI SANTILLANA",
+    "num": "10",
+    "stats": {}
+   },
+   {
+    "name": "ADRIAN DE LA CRUZ",
+    "num": "14",
+    "stats": {}
+   },
+   {
+    "name": "RAUL MORAN",
+    "num": "15",
+    "stats": {}
+   },
+   {
+    "name": "ÁLVARO GAGO",
+    "num": "19",
+    "stats": {}
+   },
+   {
+    "name": "EDUARDO REY",
+    "num": "22",
+    "stats": {}
+   },
+   {
+    "name": "FRANCISCO JAVIER VELAZQUEZ",
+    "num": "33",
+    "stats": {}
+   },
+   {
+    "name": "MIGUEL MUÑOZ",
+    "num": "41",
+    "stats": {
+     "Gol": 1
+    }
+   },
+   {
+    "name": "GUILLERMO DOMINGUEZ",
+    "num": "",
+    "stats": {}
+   },
+   {
+    "name": "MARCOS MANSO",
+    "num": "",
+    "stats": {}
+   }
+  ],
+  "fetched": "2026-12-14",
+  "home": [
+   {
+    "name": "FERNANDO GALLARDO",
+    "num": "8",
+    "stats": {}
+   },
+   {
+    "name": "RODRIGO ALONSO",
+    "num": "9",
+    "stats": {}
+   },
+   {
+    "name": "VÍCTOR HUGO KARASKIEWICZ",
+    "num": "11",
+    "stats": {}
+   },
+   {
+    "name": "ÁLVARO PASCUAL",
+    "num": "18",
+    "stats": {
+     "Gol": 2,
+     "MVP": 1
+    }
+   },
+   {
+    "name": "ROBERTO RIVAS",
+    "num": "22",
+    "stats": {}
+   },
+   {
+    "name": "JORGE ALBERTO RODRÍGUEZ",
+    "num": "24",
+    "stats": {
+     "Gol": 1
+    }
+   },
+   {
+    "name": "SEBASTIÁN GALEANO",
+    "num": "29",
+    "stats": {}
+   },
+   {
+    "name": "VÍCTOR ALCARAZ",
+    "num": "33",
+    "stats": {}
+   },
+   {
+    "name": "MANUEL RAMÓN",
+    "num": "73",
+    "stats": {}
+   },
+   {
+    "name": "DAWID DARIUSZ CHRUSCIEL",
+    "num": "78",
+    "stats": {}
+   }
+  ],
+  "referee": "Andrés Cujia",
+  "report": ""
+ },
  "9084232": {
   "away": [
    {
