@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:01",
+ "updated": "2026-12-15T00:31",
  "competitions": [
   {
    "id": "409114",
@@ -1395,9 +1395,95 @@
      ]
     },
     {
+     "id": "2806044",
+     "name": "CDE FORUSIA",
+     "pos": 3,
+     "phase": "Fase oro",
+     "pj": 9,
+     "g": 6,
+     "e": 0,
+     "p": 3,
+     "gf": 69,
+     "gc": 45,
+     "dg": 24,
+     "pts": 18,
+     "form": [
+      "V",
+      "D",
+      "V",
+      "V",
+      "V"
+     ],
+     "matches": [
+      {
+       "date": "2026-09-29T21:15:00",
+       "home": "FONTANERÍA RUBIO",
+       "away": "CDE FORUSIA",
+       "score": "4-3",
+       "result": "D"
+      },
+      {
+       "date": "2026-10-07T22:15:00",
+       "home": "CDE FORUSIA",
+       "away": "BAR CON PAN Y TODO NAVALCARNERO",
+       "score": "7-6",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-20T22:15:00",
+       "home": "POLEMICAS APARTE FC",
+       "away": "CDE FORUSIA",
+       "score": "6-5",
+       "result": "D"
+      },
+      {
+       "date": "2026-11-05T21:15:00",
+       "home": "CDE FORUSIA",
+       "away": "ALLIGATORS",
+       "score": "8-6",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-11T21:15:00",
+       "home": "BETA - PUBLIX CF",
+       "away": "CDE FORUSIA",
+       "score": "4-9",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-16T22:15:00",
+       "home": "SANFERDOG",
+       "away": "CDE FORUSIA",
+       "score": "6-5",
+       "result": "D"
+      },
+      {
+       "date": "2026-11-24T21:15:00",
+       "home": "CDE FORUSIA",
+       "away": "RECRELEGENS F.C.",
+       "score": "10-6",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-30T21:15:00",
+       "home": "MONSINES FC",
+       "away": "CDE FORUSIA",
+       "score": "2-13",
+       "result": "V"
+      },
+      {
+       "date": "2026-12-14T21:15:00",
+       "home": "CDE FORUSIA",
+       "away": "F.C SKBIA-2",
+       "score": "9-5",
+       "result": "V"
+      }
+     ]
+    },
+    {
      "id": "1871444",
      "name": "ALLIGATORS",
-     "pos": 3,
+     "pos": 4,
      "phase": "Fase oro",
      "pj": 8,
      "g": 5,
@@ -1476,8 +1562,8 @@
     {
      "id": "30129",
      "name": "PUB OSCAR F.C.",
-     "pos": 4,
-     "phase": "Fase oro",
+     "pos": 5,
+     "phase": "Fase plata",
      "pj": 7,
      "g": 5,
      "e": 0,
@@ -1541,85 +1627,6 @@
        "home": "FONTANERÍA RUBIO",
        "away": "PUB OSCAR F.C.",
        "score": "0-3",
-       "result": "V"
-      }
-     ]
-    },
-    {
-     "id": "2806044",
-     "name": "CDE FORUSIA",
-     "pos": 5,
-     "phase": "Fase plata",
-     "pj": 8,
-     "g": 5,
-     "e": 0,
-     "p": 3,
-     "gf": 60,
-     "gc": 40,
-     "dg": 20,
-     "pts": 15,
-     "form": [
-      "V",
-      "V",
-      "D",
-      "V",
-      "V"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-29T21:15:00",
-       "home": "FONTANERÍA RUBIO",
-       "away": "CDE FORUSIA",
-       "score": "4-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-07T22:15:00",
-       "home": "CDE FORUSIA",
-       "away": "BAR CON PAN Y TODO NAVALCARNERO",
-       "score": "7-6",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-20T22:15:00",
-       "home": "POLEMICAS APARTE FC",
-       "away": "CDE FORUSIA",
-       "score": "6-5",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-05T21:15:00",
-       "home": "CDE FORUSIA",
-       "away": "ALLIGATORS",
-       "score": "8-6",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-11T21:15:00",
-       "home": "BETA - PUBLIX CF",
-       "away": "CDE FORUSIA",
-       "score": "4-9",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-16T22:15:00",
-       "home": "SANFERDOG",
-       "away": "CDE FORUSIA",
-       "score": "6-5",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-24T21:15:00",
-       "home": "CDE FORUSIA",
-       "away": "RECRELEGENS F.C.",
-       "score": "10-6",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-30T21:15:00",
-       "home": "MONSINES FC",
-       "away": "CDE FORUSIA",
-       "score": "2-13",
        "result": "V"
       }
      ]
@@ -1931,20 +1938,20 @@
      "name": "F.C SKBIA-2",
      "pos": 10,
      "phase": "",
-     "pj": 7,
+     "pj": 8,
      "g": 2,
      "e": 1,
-     "p": 4,
-     "gf": 24,
-     "gc": 39,
-     "dg": -15,
+     "p": 5,
+     "gf": 29,
+     "gc": 48,
+     "dg": -19,
      "pts": 7,
      "form": [
       "V",
-      "V",
       "D",
       "D",
-      "E"
+      "E",
+      "D"
      ],
      "matches": [
       {
@@ -1995,6 +2002,13 @@
        "away": "F.C SKBIA-2",
        "score": "5-5",
        "result": "E"
+      },
+      {
+       "date": "2026-12-14T21:15:00",
+       "home": "CDE FORUSIA",
+       "away": "F.C SKBIA-2",
+       "score": "9-5",
+       "result": "D"
       }
      ]
     },
