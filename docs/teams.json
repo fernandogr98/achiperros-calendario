@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:01",
+ "updated": "2026-12-16T00:01",
  "competitions": [
   {
    "id": "409114",
@@ -1244,9 +1244,95 @@
    "name": "LABORAL",
    "teams": [
     {
+     "id": "2332120",
+     "name": "SANFERDOG",
+     "pos": 1,
+     "phase": "Fase oro",
+     "pj": 9,
+     "g": 7,
+     "e": 1,
+     "p": 1,
+     "gf": 58,
+     "gc": 23,
+     "dg": 35,
+     "pts": 22,
+     "form": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+     ],
+     "matches": [
+      {
+       "date": "2026-10-01T21:15:00",
+       "home": "CREATIVE PROJECT",
+       "away": "SANFERDOG",
+       "score": "2-2",
+       "result": "E"
+      },
+      {
+       "date": "2026-10-05T21:15:00",
+       "home": "SANFERDOG",
+       "away": "ALLIGATORS",
+       "score": "11-4",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-20T21:15:00",
+       "home": "ACHIPERROS FC",
+       "away": "SANFERDOG",
+       "score": "4-2",
+       "result": "D"
+      },
+      {
+       "date": "2026-10-26T21:15:00",
+       "home": "SANFERDOG",
+       "away": "BETA - PUBLIX CF",
+       "score": "4-3",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-10T21:15:00",
+       "home": "PUB OSCAR F.C.",
+       "away": "SANFERDOG",
+       "score": "4-7",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-16T22:15:00",
+       "home": "SANFERDOG",
+       "away": "CDE FORUSIA",
+       "score": "6-5",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-25T21:15:00",
+       "home": "BARRIO SÉSAMO",
+       "away": "SANFERDOG",
+       "score": "0-17",
+       "result": "V"
+      },
+      {
+       "date": "2026-12-02T21:15:00",
+       "home": "SANFERDOG",
+       "away": "RECRELEGENS F.C.",
+       "score": "5-0",
+       "result": "V"
+      },
+      {
+       "date": "2026-12-15T22:15:00",
+       "home": "FONTANERÍA RUBIO",
+       "away": "SANFERDOG",
+       "score": "1-4",
+       "result": "V"
+      }
+     ]
+    },
+    {
      "id": "2538202",
      "name": "ACHIPERROS FC",
-     "pos": 1,
+     "pos": 2,
      "phase": "Fase oro",
      "pj": 7,
      "g": 7,
@@ -1311,85 +1397,6 @@
        "home": "BARRIO SÉSAMO",
        "away": "ACHIPERROS FC",
        "score": "1-12",
-       "result": "V"
-      }
-     ]
-    },
-    {
-     "id": "2332120",
-     "name": "SANFERDOG",
-     "pos": 2,
-     "phase": "Fase oro",
-     "pj": 8,
-     "g": 6,
-     "e": 1,
-     "p": 1,
-     "gf": 54,
-     "gc": 22,
-     "dg": 32,
-     "pts": 19,
-     "form": [
-      "V",
-      "V",
-      "V",
-      "V",
-      "V"
-     ],
-     "matches": [
-      {
-       "date": "2026-10-01T21:15:00",
-       "home": "CREATIVE PROJECT",
-       "away": "SANFERDOG",
-       "score": "2-2",
-       "result": "E"
-      },
-      {
-       "date": "2026-10-05T21:15:00",
-       "home": "SANFERDOG",
-       "away": "ALLIGATORS",
-       "score": "11-4",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-20T21:15:00",
-       "home": "ACHIPERROS FC",
-       "away": "SANFERDOG",
-       "score": "4-2",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-26T21:15:00",
-       "home": "SANFERDOG",
-       "away": "BETA - PUBLIX CF",
-       "score": "4-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-10T21:15:00",
-       "home": "PUB OSCAR F.C.",
-       "away": "SANFERDOG",
-       "score": "4-7",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-16T22:15:00",
-       "home": "SANFERDOG",
-       "away": "CDE FORUSIA",
-       "score": "6-5",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-25T21:15:00",
-       "home": "BARRIO SÉSAMO",
-       "away": "SANFERDOG",
-       "score": "0-17",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-02T21:15:00",
-       "home": "SANFERDOG",
-       "away": "RECRELEGENS F.C.",
-       "score": "5-0",
        "result": "V"
       }
      ]
@@ -2024,19 +2031,19 @@
      "name": "FONTANERÍA RUBIO",
      "pos": 11,
      "phase": "",
-     "pj": 8,
+     "pj": 9,
      "g": 2,
      "e": 1,
-     "p": 5,
-     "gf": 24,
-     "gc": 47,
-     "dg": -23,
+     "p": 6,
+     "gf": 25,
+     "gc": 51,
+     "dg": -26,
      "pts": 7,
      "form": [
       "D",
       "D",
-      "D",
       "V",
+      "D",
       "D"
      ],
      "matches": [
@@ -2094,6 +2101,13 @@
        "home": "FONTANERÍA RUBIO",
        "away": "PUB OSCAR F.C.",
        "score": "0-3",
+       "result": "D"
+      },
+      {
+       "date": "2026-12-15T22:15:00",
+       "home": "FONTANERÍA RUBIO",
+       "away": "SANFERDOG",
+       "score": "1-4",
        "result": "D"
       }
      ]
