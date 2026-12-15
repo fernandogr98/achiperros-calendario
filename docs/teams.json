@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:31",
+ "updated": "2026-12-15T01:01",
  "competitions": [
   {
    "id": "409114",
@@ -1632,9 +1632,88 @@
      ]
     },
     {
+     "id": "1327061",
+     "name": "BAR CON PAN Y TODO NAVALCARNERO",
+     "pos": 6,
+     "phase": "Fase plata",
+     "pj": 8,
+     "g": 5,
+     "e": 0,
+     "p": 3,
+     "gf": 53,
+     "gc": 30,
+     "dg": 23,
+     "pts": 15,
+     "form": [
+      "V",
+      "V",
+      "D",
+      "D",
+      "V"
+     ],
+     "matches": [
+      {
+       "date": "2026-09-28T22:15:00",
+       "home": "BAR CON PAN Y TODO NAVALCARNERO",
+       "away": "BETA - PUBLIX CF",
+       "score": "9-3",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-07T22:15:00",
+       "home": "CDE FORUSIA",
+       "away": "BAR CON PAN Y TODO NAVALCARNERO",
+       "score": "7-6",
+       "result": "D"
+      },
+      {
+       "date": "2026-10-22T22:15:00",
+       "home": "BAR CON PAN Y TODO NAVALCARNERO",
+       "away": "RECRELEGENS F.C.",
+       "score": "11-1",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-28T22:15:00",
+       "home": "MONSINES FC",
+       "away": "BAR CON PAN Y TODO NAVALCARNERO",
+       "score": "1-6",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-09T21:15:00",
+       "home": "BAR CON PAN Y TODO NAVALCARNERO",
+       "away": "F.C SKBIA-2",
+       "score": "6-1",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-18T22:15:00",
+       "home": "CREATIVE PROJECT",
+       "away": "BAR CON PAN Y TODO NAVALCARNERO",
+       "score": "9-4",
+       "result": "D"
+      },
+      {
+       "date": "2026-11-23T21:15:00",
+       "home": "BAR CON PAN Y TODO NAVALCARNERO",
+       "away": "ACHIPERROS FC",
+       "score": "3-5",
+       "result": "D"
+      },
+      {
+       "date": "2026-12-14T22:15:00",
+       "home": "BAR CON PAN Y TODO NAVALCARNERO",
+       "away": "BARRIO SÉSAMO",
+       "score": "8-3",
+       "result": "V"
+      }
+     ]
+    },
+    {
      "id": "2874265",
      "name": "CREATIVE PROJECT",
-     "pos": 6,
+     "pos": 7,
      "phase": "Fase plata",
      "pj": 8,
      "g": 4,
@@ -1706,78 +1785,6 @@
        "home": "CREATIVE PROJECT",
        "away": "ALLIGATORS",
        "score": "7-8",
-       "result": "D"
-      }
-     ]
-    },
-    {
-     "id": "1327061",
-     "name": "BAR CON PAN Y TODO NAVALCARNERO",
-     "pos": 7,
-     "phase": "Fase plata",
-     "pj": 7,
-     "g": 4,
-     "e": 0,
-     "p": 3,
-     "gf": 45,
-     "gc": 27,
-     "dg": 18,
-     "pts": 12,
-     "form": [
-      "V",
-      "V",
-      "V",
-      "D",
-      "D"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-28T22:15:00",
-       "home": "BAR CON PAN Y TODO NAVALCARNERO",
-       "away": "BETA - PUBLIX CF",
-       "score": "9-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-07T22:15:00",
-       "home": "CDE FORUSIA",
-       "away": "BAR CON PAN Y TODO NAVALCARNERO",
-       "score": "7-6",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-22T22:15:00",
-       "home": "BAR CON PAN Y TODO NAVALCARNERO",
-       "away": "RECRELEGENS F.C.",
-       "score": "11-1",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-28T22:15:00",
-       "home": "MONSINES FC",
-       "away": "BAR CON PAN Y TODO NAVALCARNERO",
-       "score": "1-6",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-09T21:15:00",
-       "home": "BAR CON PAN Y TODO NAVALCARNERO",
-       "away": "F.C SKBIA-2",
-       "score": "6-1",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-18T22:15:00",
-       "home": "CREATIVE PROJECT",
-       "away": "BAR CON PAN Y TODO NAVALCARNERO",
-       "score": "9-4",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-23T21:15:00",
-       "home": "BAR CON PAN Y TODO NAVALCARNERO",
-       "away": "ACHIPERROS FC",
-       "score": "3-5",
        "result": "D"
       }
      ]
@@ -2233,13 +2240,13 @@
      "name": "BARRIO SÉSAMO",
      "pos": 14,
      "phase": "",
-     "pj": 8,
+     "pj": 9,
      "g": 0,
      "e": 0,
-     "p": 8,
-     "gf": 12,
-     "gc": 95,
-     "dg": -83,
+     "p": 9,
+     "gf": 15,
+     "gc": 103,
+     "dg": -88,
      "pts": 0,
      "form": [
       "D",
@@ -2303,6 +2310,13 @@
        "home": "BARRIO SÉSAMO",
        "away": "ACHIPERROS FC",
        "score": "1-12",
+       "result": "D"
+      },
+      {
+       "date": "2026-12-14T22:15:00",
+       "home": "BAR CON PAN Y TODO NAVALCARNERO",
+       "away": "BARRIO SÉSAMO",
+       "score": "8-3",
        "result": "D"
       }
      ]
