@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:00+01:00",
+ "updated": "2026-12-17T00:00+01:00",
  "competitions": [
   {
    "name": "FÚTBOL 7 FINDE 26/27 1ª DIVISIÓN",
@@ -3788,110 +3788,133 @@
   }
  ],
  "next_rival": {
-  "name": "ALLIGATORS",
-  "match_id": "9087087",
-  "competition": "FÚTBOL 7 LABORAL 26/27",
-  "date": "2026-12-16T22:15:00",
+  "name": "LOS DE SIEMPRE FC",
+  "match_id": "9079592",
+  "competition": "FÚTBOL 7 FINDE 26/27 1ª DIVISIÓN",
+  "date": "2026-12-19T14:00:00",
   "venue": "Fútbol 7 Club Deportivo Estoril II",
   "home": false,
-  "url": "https://www.competize.com/es/matches/view/9087087",
-  "matchday": "Jornada 9",
+  "url": "https://www.competize.com/es/matches/view/9079592",
+  "matchday": "Jornada 11",
   "standing": {
-   "pos": 4,
-   "phase": "Fase oro",
-   "team": "ALLIGATORS",
-   "team_id": "1871444",
-   "j": 8,
-   "g": 5,
+   "pos": 10,
+   "phase": "",
+   "team": "LOS DE SIEMPRE FC",
+   "team_id": "2723836",
+   "j": 10,
+   "g": 3,
    "e": 1,
-   "p": 2,
-   "gf": 53,
-   "gc": 38,
-   "dg": 15,
-   "pts": 16
+   "p": 6,
+   "gf": 26,
+   "gc": 39,
+   "dg": -13,
+   "pts": 10
   },
-  "rival_id": "1871444",
+  "rival_id": "2723836",
   "top_scorers": [
    {
-    "Posición": 2,
-    "Nombre": "JOSE LUIS FUENTES",
-    "Equipo": "ALLIGATORS",
-    "Part.": 7,
-    "Goles": 19
+    "Posición": 10,
+    "Nombre": "MARCOS CAMBÓN",
+    "Equipo": "LOS DE SIEMPRE FC",
+    "Part.": 9,
+    "Goles": 7
    },
    {
-    "Posición": 14,
-    "Nombre": "ALEX ALMAGRO",
-    "Equipo": "ALLIGATORS",
-    "Part.": 4,
-    "Goles": 11
+    "Posición": 15,
+    "Nombre": "RUBEN FONTANEZ",
+    "Equipo": "LOS DE SIEMPRE FC",
+    "Part.": 9,
+    "Goles": 6
    },
    {
-    "Posición": 45,
-    "Nombre": "ANTONIO CASAS",
-    "Equipo": "ALLIGATORS",
-    "Part.": 5,
+    "Posición": 19,
+    "Nombre": "IVAN DÍAZ",
+    "Equipo": "LOS DE SIEMPRE FC",
+    "Part.": 9,
     "Goles": 5
    }
   ],
   "sanctions": [],
   "last_results": [
    {
-    "date": "2026-12-01T21:15:00",
-    "home": "CREATIVE PROJECT",
-    "away": "ALLIGATORS",
+    "date": "2026-12-12T20:00:00",
+    "home": "SEITO DURO FC",
+    "away": "LOS DE SIEMPRE FC",
     "score": [
-     "7",
-     "8"
+     "5",
+     "2"
     ],
-    "result": "V",
-    "url": "https://www.competize.com/es/matches/view/9087080"
+    "result": "D",
+    "url": "https://www.competize.com/es/matches/view/9079591"
    },
    {
-    "date": "2026-12-01T21:15:00",
-    "home": "CREATIVE PROJECT",
-    "away": "ALLIGATORS",
+    "date": "2026-12-11T21:15:00",
+    "home": "LOS DE SIEMPRE FC",
+    "away": "COCA JUNIORS",
     "score": [
-     "7",
-     "8"
+     "3",
+     "4"
     ],
-    "result": "V",
-    "url": "https://www.competize.com/es/matches/view/9087080"
+    "result": "D",
+    "url": "https://www.competize.com/es/matches/view/9079579"
    },
    {
-    "date": "2026-12-01T21:15:00",
-    "home": "CREATIVE PROJECT",
-    "away": "ALLIGATORS",
+    "date": "2026-11-22T19:00:00",
+    "home": "MANCHESTER PITIS",
+    "away": "LOS DE SIEMPRE FC",
     "score": [
-     "7",
-     "8"
+     "0",
+     "3"
     ],
     "result": "V",
-    "url": "https://www.competize.com/es/matches/view/9087080"
+    "url": "https://www.competize.com/es/matches/view/9079576"
    },
    {
-    "date": "2026-12-01T21:15:00",
-    "home": "CREATIVE PROJECT",
-    "away": "ALLIGATORS",
+    "date": "2026-11-15T20:00:00",
+    "home": "LOS DE SIEMPRE FC",
+    "away": "BARÇA MURAI",
     "score": [
-     "7",
-     "8"
+     "3",
+     "5"
     ],
-    "result": "V",
-    "url": "https://www.competize.com/es/matches/view/9087080"
+    "result": "D",
+    "url": "https://www.competize.com/es/matches/view/9079566"
    },
    {
-    "date": "2026-12-01T21:15:00",
-    "home": "CREATIVE PROJECT",
-    "away": "ALLIGATORS",
+    "date": "2026-11-07T18:00:00",
+    "home": "BURDEL KING",
+    "away": "LOS DE SIEMPRE FC",
     "score": [
-     "7",
-     "8"
+     "9",
+     "1"
     ],
-    "result": "V",
-    "url": "https://www.competize.com/es/matches/view/9087080"
+    "result": "D",
+    "url": "https://www.competize.com/es/matches/view/9079561"
    }
   ],
-  "head_to_head": []
+  "head_to_head": [
+   {
+    "date": "2026-02-15T12:00:00",
+    "home": "ACHIPERROS FC",
+    "away": "LOS DE SIEMPRE FC",
+    "score": [
+     "3",
+     "4"
+    ],
+    "result": "D",
+    "url": "https://www.competize.com/es/matches/view/8689467"
+   },
+   {
+    "date": "2025-10-31T21:00:00",
+    "home": "LOS DE SIEMPRE FC",
+    "away": "ACHIPERROS FC",
+    "score": [
+     "3",
+     "6"
+    ],
+    "result": "V",
+    "url": "https://www.competize.com/es/matches/view/8689417"
+   }
+  ]
  }
 }
