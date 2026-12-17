@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:01",
+ "updated": "2026-12-17T01:01",
  "competitions": [
   {
    "id": "409114",
@@ -1334,20 +1334,20 @@
      "name": "ACHIPERROS FC",
      "pos": 2,
      "phase": "Fase oro",
-     "pj": 7,
+     "pj": 8,
      "g": 7,
      "e": 0,
-     "p": 0,
-     "gf": 53,
-     "gc": 12,
-     "dg": 41,
+     "p": 1,
+     "gf": 55,
+     "gc": 18,
+     "dg": 37,
      "pts": 21,
      "form": [
       "V",
       "V",
       "V",
       "V",
-      "V"
+      "D"
      ],
      "matches": [
       {
@@ -1398,13 +1398,106 @@
        "away": "ACHIPERROS FC",
        "score": "1-12",
        "result": "V"
+      },
+      {
+       "date": "2026-12-16T22:15:00",
+       "home": "ALLIGATORS",
+       "away": "ACHIPERROS FC",
+       "score": "6-2",
+       "result": "D"
+      }
+     ]
+    },
+    {
+     "id": "1871444",
+     "name": "ALLIGATORS",
+     "pos": 3,
+     "phase": "Fase oro",
+     "pj": 9,
+     "g": 6,
+     "e": 1,
+     "p": 2,
+     "gf": 59,
+     "gc": 40,
+     "dg": 19,
+     "pts": 19,
+     "form": [
+      "V",
+      "V",
+      "E",
+      "V",
+      "V"
+     ],
+     "matches": [
+      {
+       "date": "2026-09-28T21:15:00",
+       "home": "POLEMICAS APARTE FC",
+       "away": "ALLIGATORS",
+       "score": "2-6",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-05T21:15:00",
+       "home": "SANFERDOG",
+       "away": "ALLIGATORS",
+       "score": "11-4",
+       "result": "D"
+      },
+      {
+       "date": "2026-10-19T21:15:00",
+       "home": "ALLIGATORS",
+       "away": "BETA - PUBLIX CF",
+       "score": "8-2",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-05T21:15:00",
+       "home": "CDE FORUSIA",
+       "away": "ALLIGATORS",
+       "score": "8-6",
+       "result": "D"
+      },
+      {
+       "date": "2026-11-09T22:15:00",
+       "home": "ALLIGATORS",
+       "away": "RECRELEGENS F.C.",
+       "score": "12-1",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-19T21:15:00",
+       "home": "MONSINES FC",
+       "away": "ALLIGATORS",
+       "score": "2-4",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-23T22:15:00",
+       "home": "ALLIGATORS",
+       "away": "F.C SKBIA-2",
+       "score": "5-5",
+       "result": "E"
+      },
+      {
+       "date": "2026-12-01T21:15:00",
+       "home": "CREATIVE PROJECT",
+       "away": "ALLIGATORS",
+       "score": "7-8",
+       "result": "V"
+      },
+      {
+       "date": "2026-12-16T22:15:00",
+       "home": "ALLIGATORS",
+       "away": "ACHIPERROS FC",
+       "score": "6-2",
+       "result": "V"
       }
      ]
     },
     {
      "id": "2806044",
      "name": "CDE FORUSIA",
-     "pos": 3,
+     "pos": 4,
      "phase": "Fase oro",
      "pj": 9,
      "g": 6,
@@ -1483,85 +1576,6 @@
        "home": "CDE FORUSIA",
        "away": "F.C SKBIA-2",
        "score": "9-5",
-       "result": "V"
-      }
-     ]
-    },
-    {
-     "id": "1871444",
-     "name": "ALLIGATORS",
-     "pos": 4,
-     "phase": "Fase oro",
-     "pj": 8,
-     "g": 5,
-     "e": 1,
-     "p": 2,
-     "gf": 53,
-     "gc": 38,
-     "dg": 15,
-     "pts": 16,
-     "form": [
-      "D",
-      "V",
-      "V",
-      "E",
-      "V"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-28T21:15:00",
-       "home": "POLEMICAS APARTE FC",
-       "away": "ALLIGATORS",
-       "score": "2-6",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-05T21:15:00",
-       "home": "SANFERDOG",
-       "away": "ALLIGATORS",
-       "score": "11-4",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-19T21:15:00",
-       "home": "ALLIGATORS",
-       "away": "BETA - PUBLIX CF",
-       "score": "8-2",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-05T21:15:00",
-       "home": "CDE FORUSIA",
-       "away": "ALLIGATORS",
-       "score": "8-6",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-09T22:15:00",
-       "home": "ALLIGATORS",
-       "away": "RECRELEGENS F.C.",
-       "score": "12-1",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-19T21:15:00",
-       "home": "MONSINES FC",
-       "away": "ALLIGATORS",
-       "score": "2-4",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-23T22:15:00",
-       "home": "ALLIGATORS",
-       "away": "F.C SKBIA-2",
-       "score": "5-5",
-       "result": "E"
-      },
-      {
-       "date": "2026-12-01T21:15:00",
-       "home": "CREATIVE PROJECT",
-       "away": "ALLIGATORS",
-       "score": "7-8",
        "result": "V"
       }
      ]

@@ -2337,5 +2337,194 @@
   ],
   "referee": "Sergio De la iglesia de la iglesia",
   "report": ""
+ },
+ "9087087": {
+  "away": [
+   {
+    "name": "DIEGO MANZANO",
+    "num": "1",
+    "stats": {
+     "Tarjeta Amarilla": 1
+    }
+   },
+   {
+    "name": "JUAN MANUEL MOLINA",
+    "num": "3",
+    "stats": {}
+   },
+   {
+    "name": "SERGIO RIVERA",
+    "num": "7",
+    "stats": {}
+   },
+   {
+    "name": "FERNANDO GALLARDO",
+    "num": "8",
+    "stats": {}
+   },
+   {
+    "name": "RODRIGO ALONSO",
+    "num": "9",
+    "stats": {}
+   },
+   {
+    "name": "DANIEL BAJO",
+    "num": "10",
+    "stats": {}
+   },
+   {
+    "name": "VÍCTOR HUGO KARASKIEWICZ",
+    "num": "11",
+    "stats": {
+     "Gol": 1
+    }
+   },
+   {
+    "name": "ÁLVARO PASCUAL",
+    "num": "18",
+    "stats": {
+     "Gol": 1,
+     "Tarjeta Amarilla": 1
+    }
+   },
+   {
+    "name": "ADRIÁN SIERRA",
+    "num": "19",
+    "stats": {}
+   },
+   {
+    "name": "ROBERTO RIVAS",
+    "num": "22",
+    "stats": {}
+   },
+   {
+    "name": "JORGE ALBERTO RODRÍGUEZ",
+    "num": "24",
+    "stats": {
+     "Tarjeta Amarilla": 1
+    }
+   },
+   {
+    "name": "SEBASTIÁN GALEANO",
+    "num": "29",
+    "stats": {}
+   },
+   {
+    "name": "VÍCTOR ALCARAZ",
+    "num": "33",
+    "stats": {}
+   },
+   {
+    "name": "MANUEL RAMÓN",
+    "num": "73",
+    "stats": {}
+   },
+   {
+    "name": "DAWID DARIUSZ CHRUSCIEL",
+    "num": "78",
+    "stats": {}
+   },
+   {
+    "name": "VÍCTOR CENDRERO",
+    "num": "89",
+    "stats": {}
+   }
+  ],
+  "fetched": "2026-12-17",
+  "home": [
+   {
+    "name": "JUAN ANTONIO MORENO",
+    "num": "1",
+    "stats": {}
+   },
+   {
+    "name": "CARLOS JAVIER QUINTANA",
+    "num": "4",
+    "stats": {
+     "Gol": 1
+    }
+   },
+   {
+    "name": "JUAN CARLOS LORANCA",
+    "num": "6",
+    "stats": {}
+   },
+   {
+    "name": "ALEX ALMAGRO",
+    "num": "7",
+    "stats": {}
+   },
+   {
+    "name": "RICARDO ANTÚNEZ",
+    "num": "8",
+    "stats": {}
+   },
+   {
+    "name": "JOSÉ ANTONIO FERNÁNDEZ",
+    "num": "9",
+    "stats": {}
+   },
+   {
+    "name": "DIEGO GALLEGO",
+    "num": "10",
+    "stats": {
+     "Tarjeta Amarilla": 1
+    }
+   },
+   {
+    "name": "JOSÉ ANTONIO GARCÍA",
+    "num": "11",
+    "stats": {}
+   },
+   {
+    "name": "ANTONIO CASAS",
+    "num": "14",
+    "stats": {
+     "Gol": 1
+    }
+   },
+   {
+    "name": "DAVID SANCHEZ",
+    "num": "15",
+    "stats": {}
+   },
+   {
+    "name": "LORENZO JEREZ",
+    "num": "19",
+    "stats": {}
+   },
+   {
+    "name": "BORJA GARCÍA",
+    "num": "21",
+    "stats": {}
+   },
+   {
+    "name": "ANTONIO DENIS FARCAS",
+    "num": "30",
+    "stats": {
+     "Tarjeta Amarilla": 1
+    }
+   },
+   {
+    "name": "VÍCTOR LORANCA",
+    "num": "69",
+    "stats": {}
+   },
+   {
+    "name": "JOSE LUIS FUENTES",
+    "num": "80",
+    "stats": {
+     "Gol": 4,
+     "MVP": 1
+    }
+   },
+   {
+    "name": "FRANCISCO CONTRERAS",
+    "num": "99",
+    "stats": {}
+   }
+  ],
+  "referee": "",
+  "report": ""
  }
 }
