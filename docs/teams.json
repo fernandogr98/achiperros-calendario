@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:01",
+ "updated": "2026-12-19T23:31",
  "competitions": [
   {
    "id": "409114",
@@ -192,9 +192,102 @@
      ]
     },
     {
+     "id": "2538194",
+     "name": "CDE FORUSIA",
+     "pos": 3,
+     "phase": "",
+     "pj": 10,
+     "g": 7,
+     "e": 1,
+     "p": 2,
+     "gf": 49,
+     "gc": 23,
+     "dg": 26,
+     "pts": 22,
+     "form": [
+      "D",
+      "V",
+      "D",
+      "E",
+      "V"
+     ],
+     "matches": [
+      {
+       "date": "2026-09-19T19:00:00",
+       "home": "LOS DE SIEMPRE FC",
+       "away": "CDE FORUSIA",
+       "score": "0-4",
+       "result": "V"
+      },
+      {
+       "date": "2026-09-27T19:00:00",
+       "home": "CDE FORUSIA",
+       "away": "BASTARD MÜNCHEN",
+       "score": "6-2",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-04T16:00:00",
+       "home": "LOS PATXIS FC",
+       "away": "CDE FORUSIA",
+       "score": "1-5",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-17T20:00:00",
+       "home": "ACHIPERROS FC",
+       "away": "CDE FORUSIA",
+       "score": "1-4",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-24T21:00:00",
+       "home": "CDE FORUSIA",
+       "away": "LEGIÓN SUR F.C.",
+       "score": "5-2",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-15T15:00:00",
+       "home": "CDE FORUSIA",
+       "away": "PORRATHINAIKOS",
+       "score": "0-3",
+       "result": "D"
+      },
+      {
+       "date": "2026-11-22T12:00:00",
+       "home": "GALÁCTICOS FC",
+       "away": "CDE FORUSIA",
+       "score": "5-11",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-28T20:00:00",
+       "home": "CDE FORUSIA",
+       "away": "BURDEL KING",
+       "score": "0-2",
+       "result": "D"
+      },
+      {
+       "date": "2026-12-13T15:00:00",
+       "home": "BARÇA MURAI",
+       "away": "CDE FORUSIA",
+       "score": "5-5",
+       "result": "E"
+      },
+      {
+       "date": "2026-12-19T16:00:00",
+       "home": "CDE FORUSIA",
+       "away": "MANCHESTER PITIS",
+       "score": "9-2",
+       "result": "V"
+      }
+     ]
+    },
+    {
      "id": "2538202",
      "name": "ACHIPERROS FC",
-     "pos": 3,
+     "pos": 4,
      "phase": "",
      "pj": 10,
      "g": 7,
@@ -281,92 +374,6 @@
        "away": "PORRATHINAIKOS",
        "score": "3-1",
        "result": "V"
-      }
-     ]
-    },
-    {
-     "id": "2538194",
-     "name": "CDE FORUSIA",
-     "pos": 4,
-     "phase": "",
-     "pj": 9,
-     "g": 6,
-     "e": 1,
-     "p": 2,
-     "gf": 40,
-     "gc": 21,
-     "dg": 19,
-     "pts": 19,
-     "form": [
-      "V",
-      "D",
-      "V",
-      "D",
-      "E"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-19T19:00:00",
-       "home": "LOS DE SIEMPRE FC",
-       "away": "CDE FORUSIA",
-       "score": "0-4",
-       "result": "V"
-      },
-      {
-       "date": "2026-09-27T19:00:00",
-       "home": "CDE FORUSIA",
-       "away": "BASTARD MÜNCHEN",
-       "score": "6-2",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-04T16:00:00",
-       "home": "LOS PATXIS FC",
-       "away": "CDE FORUSIA",
-       "score": "1-5",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-17T20:00:00",
-       "home": "ACHIPERROS FC",
-       "away": "CDE FORUSIA",
-       "score": "1-4",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-24T21:00:00",
-       "home": "CDE FORUSIA",
-       "away": "LEGIÓN SUR F.C.",
-       "score": "5-2",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-15T15:00:00",
-       "home": "CDE FORUSIA",
-       "away": "PORRATHINAIKOS",
-       "score": "0-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-22T12:00:00",
-       "home": "GALÁCTICOS FC",
-       "away": "CDE FORUSIA",
-       "score": "5-11",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-28T20:00:00",
-       "home": "CDE FORUSIA",
-       "away": "BURDEL KING",
-       "score": "0-2",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-13T15:00:00",
-       "home": "BARÇA MURAI",
-       "away": "CDE FORUSIA",
-       "score": "5-5",
-       "result": "E"
       }
      ]
     },
@@ -1149,13 +1156,13 @@
      "name": "MANCHESTER PITIS",
      "pos": 14,
      "phase": "",
-     "pj": 10,
+     "pj": 11,
      "g": 0,
      "e": 0,
-     "p": 10,
-     "gf": 1,
-     "gc": 37,
-     "dg": -36,
+     "p": 11,
+     "gf": 3,
+     "gc": 46,
+     "dg": -43,
      "pts": 0,
      "form": [
       "D",
@@ -1233,6 +1240,13 @@
        "home": "MANCHESTER PITIS",
        "away": "LOS PATXIS FC",
        "score": "0-3",
+       "result": "D"
+      },
+      {
+       "date": "2026-12-19T16:00:00",
+       "home": "CDE FORUSIA",
+       "away": "MANCHESTER PITIS",
+       "score": "9-2",
        "result": "D"
       }
      ]
