@@ -73,6 +73,7 @@ def fetch_fixtures(session: requests.Session, team_id: int | str = TEAM_ID) -> s
         raise RuntimeError("No se encontró la cookie CSRF de Competize")
 
     pages: list[str] = []
+    seen_hrefs: set[str] = set()
     for page in range(1, 11):  # límite de seguridad: máx 10 páginas
         r = session.post(
             f"{BASE}/team/ajaxFilterMatchesTab",
@@ -83,8 +84,13 @@ def fetch_fixtures(session: requests.Session, team_id: int | str = TEAM_ID) -> s
             timeout=30,
         )
         r.raise_for_status()
-        if not BeautifulSoup(r.text, "html.parser").select(".match-round"):
+        soup = BeautifulSoup(r.text, "html.parser")
+        if not soup.select(".match-round"):
             break  # página sin partidos: fin de la paginación
+        hrefs = {a["href"] for a in soup.select("a.link-encapsulated") if a.has_attr("href")}
+        if hrefs and hrefs <= seen_hrefs:
+            break  # la página no aporta partidos nuevos (paginación agotada o rota)
+        seen_hrefs |= hrefs
         pages.append(r.text)
 
     if not pages:
@@ -104,6 +110,7 @@ def fetch_fixtures(session: requests.Session, team_id: int | str = TEAM_ID) -> s
 def parse_matches(html: str) -> list[dict]:
     soup = BeautifulSoup(html, "html.parser")
     matches = []
+    seen: set[str] = set()
     for rnd in soup.select(".matches-round"):
         title = rnd.select_one(".matches-round-title")
         matchday = title.get_text(strip=True) if title else ""
@@ -112,6 +119,13 @@ def parse_matches(html: str) -> list[dict]:
             date_el = card.select_one(".info-date")
             if not link or not date_el:
                 continue
+            m = re.search(r"/(\d+)$", link["href"])
+            if not m:
+                continue
+            mid = m.group(1)
+            if mid in seen:
+                continue  # dedupe: Competize puede repetir el listado completo en cada página
+            seen.add(mid)
             start = parse_date(date_el.get_text())
             if not start:
                 continue
@@ -126,7 +140,7 @@ def parse_matches(html: str) -> list[dict]:
             group = card.select_one(".info-group")
             venue = card.select_one(".match-round-venue")
             matches.append({
-                "id": re.search(r"/(\d+)$", link["href"]).group(1),
+                "id": mid,
                 "url": link["href"],
                 "start": start,
                 "matchday": matchday,
