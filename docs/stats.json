@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:30+01:00",
+ "updated": "2026-12-19T23:44+01:00",
  "competitions": [
   {
    "name": "FÚTBOL 7 LABORAL 26/27",
@@ -3869,48 +3869,48 @@
     "url": "https://www.competize.com/es/matches/view/9087073"
    },
    {
-    "date": "2026-11-26T21:15:00",
-    "home": "POLEMICAS APARTE FC",
-    "away": "CREATIVE PROJECT",
+    "date": "2026-11-17T22:15:00",
+    "home": "F.C SKBIA-2",
+    "away": "POLEMICAS APARTE FC",
     "score": [
-     "1",
-     "16"
+     "2",
+     "5"
     ],
-    "result": "D",
-    "url": "https://www.competize.com/es/matches/view/9087073"
+    "result": "V",
+    "url": "https://www.competize.com/es/matches/view/9087066"
    },
    {
-    "date": "2026-11-26T21:15:00",
+    "date": "2026-11-10T22:15:00",
     "home": "POLEMICAS APARTE FC",
-    "away": "CREATIVE PROJECT",
+    "away": "MONSINES FC",
     "score": [
-     "1",
-     "16"
+     "5",
+     "10"
     ],
     "result": "D",
-    "url": "https://www.competize.com/es/matches/view/9087073"
+    "url": "https://www.competize.com/es/matches/view/9087060"
    },
    {
-    "date": "2026-11-26T21:15:00",
-    "home": "POLEMICAS APARTE FC",
-    "away": "CREATIVE PROJECT",
+    "date": "2026-10-27T21:15:00",
+    "home": "RECRELEGENS F.C.",
+    "away": "POLEMICAS APARTE FC",
     "score": [
-     "1",
-     "16"
+     "3",
+     "4"
     ],
-    "result": "D",
-    "url": "https://www.competize.com/es/matches/view/9087073"
+    "result": "V",
+    "url": "https://www.competize.com/es/matches/view/9087051"
    },
    {
-    "date": "2026-11-26T21:15:00",
+    "date": "2026-10-20T22:15:00",
     "home": "POLEMICAS APARTE FC",
-    "away": "CREATIVE PROJECT",
+    "away": "CDE FORUSIA",
     "score": [
-     "1",
-     "16"
+     "6",
+     "5"
     ],
-    "result": "D",
-    "url": "https://www.competize.com/es/matches/view/9087073"
+    "result": "V",
+    "url": "https://www.competize.com/es/matches/view/9087047"
    }
   ],
   "head_to_head": []
