@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:30+01:00",
+ "updated": "2026-12-19T15:30+01:00",
  "competitions": [
   {
    "name": "FÚTBOL 7 LABORAL 26/27",
@@ -3788,133 +3788,110 @@
   }
  ],
  "next_rival": {
-  "name": "LOS DE SIEMPRE FC",
-  "match_id": "9079592",
-  "competition": "FÚTBOL 7 FINDE 26/27 1ª DIVISIÓN",
-  "date": "2026-12-19T14:00:00",
+  "name": "POLEMICAS APARTE FC",
+  "match_id": "9087081",
+  "competition": "FÚTBOL 7 LABORAL 26/27",
+  "date": "2026-12-22T21:15:00",
   "venue": "Fútbol 7 Club Deportivo Estoril II",
-  "home": false,
-  "url": "https://www.competize.com/es/matches/view/9079592",
-  "matchday": "Jornada 11",
+  "home": true,
+  "url": "https://www.competize.com/es/matches/view/9087081",
+  "matchday": "Jornada 8",
   "standing": {
-   "pos": 10,
+   "pos": 9,
    "phase": "",
-   "team": "LOS DE SIEMPRE FC",
-   "team_id": "2723836",
-   "j": 10,
-   "g": 3,
-   "e": 1,
-   "p": 6,
-   "gf": 26,
-   "gc": 39,
+   "team": "POLEMICAS APARTE FC",
+   "team_id": "2870356",
+   "j": 7,
+   "g": 4,
+   "e": 0,
+   "p": 3,
+   "gf": 30,
+   "gc": 43,
    "dg": -13,
-   "pts": 10
+   "pts": 12
   },
-  "rival_id": "2723836",
+  "rival_id": "2870356",
   "top_scorers": [
    {
-    "Posición": 10,
-    "Nombre": "MARCOS CAMBÓN",
-    "Equipo": "LOS DE SIEMPRE FC",
-    "Part.": 9,
-    "Goles": 7
+    "Posición": 3,
+    "Nombre": "JESUS JAVIER RODRÍGUEZ",
+    "Equipo": "POLEMICAS APARTE FC",
+    "Part.": 7,
+    "Goles": 17
    },
    {
-    "Posición": 15,
-    "Nombre": "RUBEN FONTANEZ",
-    "Equipo": "LOS DE SIEMPRE FC",
-    "Part.": 9,
-    "Goles": 6
+    "Posición": 64,
+    "Nombre": "JAVIER VAQUERO",
+    "Equipo": "POLEMICAS APARTE FC",
+    "Part.": 7,
+    "Goles": 3
    },
    {
-    "Posición": 19,
-    "Nombre": "IVAN DÍAZ",
-    "Equipo": "LOS DE SIEMPRE FC",
-    "Part.": 9,
-    "Goles": 5
+    "Posición": 70,
+    "Nombre": "ROMAN CASTILLO",
+    "Equipo": "POLEMICAS APARTE FC",
+    "Part.": 4,
+    "Goles": 3
    }
   ],
   "sanctions": [],
   "last_results": [
    {
-    "date": "2026-12-12T20:00:00",
-    "home": "SEITO DURO FC",
-    "away": "LOS DE SIEMPRE FC",
+    "date": "2026-11-26T21:15:00",
+    "home": "POLEMICAS APARTE FC",
+    "away": "CREATIVE PROJECT",
     "score": [
-     "5",
-     "2"
+     "1",
+     "16"
     ],
     "result": "D",
-    "url": "https://www.competize.com/es/matches/view/9079591"
+    "url": "https://www.competize.com/es/matches/view/9087073"
    },
    {
-    "date": "2026-12-11T21:15:00",
-    "home": "LOS DE SIEMPRE FC",
-    "away": "COCA JUNIORS",
+    "date": "2026-11-26T21:15:00",
+    "home": "POLEMICAS APARTE FC",
+    "away": "CREATIVE PROJECT",
     "score": [
-     "3",
-     "4"
+     "1",
+     "16"
     ],
     "result": "D",
-    "url": "https://www.competize.com/es/matches/view/9079579"
+    "url": "https://www.competize.com/es/matches/view/9087073"
    },
    {
-    "date": "2026-11-22T19:00:00",
-    "home": "MANCHESTER PITIS",
-    "away": "LOS DE SIEMPRE FC",
+    "date": "2026-11-26T21:15:00",
+    "home": "POLEMICAS APARTE FC",
+    "away": "CREATIVE PROJECT",
     "score": [
-     "0",
-     "3"
-    ],
-    "result": "V",
-    "url": "https://www.competize.com/es/matches/view/9079576"
-   },
-   {
-    "date": "2026-11-15T20:00:00",
-    "home": "LOS DE SIEMPRE FC",
-    "away": "BARÇA MURAI",
-    "score": [
-     "3",
-     "5"
+     "1",
+     "16"
     ],
     "result": "D",
-    "url": "https://www.competize.com/es/matches/view/9079566"
+    "url": "https://www.competize.com/es/matches/view/9087073"
    },
    {
-    "date": "2026-11-07T18:00:00",
-    "home": "BURDEL KING",
-    "away": "LOS DE SIEMPRE FC",
+    "date": "2026-11-26T21:15:00",
+    "home": "POLEMICAS APARTE FC",
+    "away": "CREATIVE PROJECT",
     "score": [
-     "9",
-     "1"
+     "1",
+     "16"
     ],
     "result": "D",
-    "url": "https://www.competize.com/es/matches/view/9079561"
+    "url": "https://www.competize.com/es/matches/view/9087073"
+   },
+   {
+    "date": "2026-11-26T21:15:00",
+    "home": "POLEMICAS APARTE FC",
+    "away": "CREATIVE PROJECT",
+    "score": [
+     "1",
+     "16"
+    ],
+    "result": "D",
+    "url": "https://www.competize.com/es/matches/view/9087073"
    }
   ],
-  "head_to_head": [
-   {
-    "date": "2026-02-15T12:00:00",
-    "home": "ACHIPERROS FC",
-    "away": "LOS DE SIEMPRE FC",
-    "score": [
-     "3",
-     "4"
-    ],
-    "result": "D",
-    "url": "https://www.competize.com/es/matches/view/8689467"
-   },
-   {
-    "date": "2025-10-31T21:00:00",
-    "home": "LOS DE SIEMPRE FC",
-    "away": "ACHIPERROS FC",
-    "score": [
-     "3",
-     "6"
-    ],
-    "result": "V",
-    "url": "https://www.competize.com/es/matches/view/8689417"
-   }
-  ]
+  "head_to_head": []
  }
 }
