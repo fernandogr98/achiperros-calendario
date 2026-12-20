@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:00",
+ "updated": "2026-12-20T11:01",
  "competitions": [
   {
    "id": "409114",
@@ -192,9 +192,109 @@
      ]
     },
     {
+     "id": "2538202",
+     "name": "ACHIPERROS FC",
+     "pos": 3,
+     "phase": "",
+     "pj": 11,
+     "g": 8,
+     "e": 1,
+     "p": 2,
+     "gf": 56,
+     "gc": 31,
+     "dg": 25,
+     "pts": 25,
+     "form": [
+      "E",
+      "V",
+      "D",
+      "V",
+      "V"
+     ],
+     "matches": [
+      {
+       "date": "2026-09-20T20:00:00",
+       "home": "BURDEL KING",
+       "away": "ACHIPERROS FC",
+       "score": "3-7",
+       "result": "V"
+      },
+      {
+       "date": "2026-09-26T16:00:00",
+       "home": "ACHIPERROS FC",
+       "away": "LOS PATXIS FC",
+       "score": "14-2",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-04T19:00:00",
+       "home": "BARÇA MURAI",
+       "away": "ACHIPERROS FC",
+       "score": "3-6",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-17T20:00:00",
+       "home": "ACHIPERROS FC",
+       "away": "CDE FORUSIA",
+       "score": "1-4",
+       "result": "D"
+      },
+      {
+       "date": "2026-10-25T13:00:00",
+       "home": "MANCHESTER PITIS",
+       "away": "ACHIPERROS FC",
+       "score": "0-3",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-08T16:00:00",
+       "home": "ACHIPERROS FC",
+       "away": "LEGIÓN SUR F.C.",
+       "score": "9-0",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-13T22:15:00",
+       "home": "COCA JUNIORS",
+       "away": "ACHIPERROS FC",
+       "score": "2-2",
+       "result": "E"
+      },
+      {
+       "date": "2026-11-21T17:00:00",
+       "home": "ACHIPERROS FC",
+       "away": "SKUAD DEL GÜEBO",
+       "score": "3-0",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-29T13:00:00",
+       "home": "SEITO DURO FC",
+       "away": "ACHIPERROS FC",
+       "score": "10-1",
+       "result": "D"
+      },
+      {
+       "date": "2026-12-12T16:00:00",
+       "home": "ACHIPERROS FC",
+       "away": "PORRATHINAIKOS",
+       "score": "3-1",
+       "result": "V"
+      },
+      {
+       "date": "2026-12-19T14:00:00",
+       "home": "LOS DE SIEMPRE FC",
+       "away": "ACHIPERROS FC",
+       "score": "6-7",
+       "result": "V"
+      }
+     ]
+    },
+    {
      "id": "2538194",
      "name": "CDE FORUSIA",
-     "pos": 3,
+     "pos": 4,
      "phase": "",
      "pj": 10,
      "g": 7,
@@ -285,94 +385,94 @@
      ]
     },
     {
-     "id": "2538202",
-     "name": "ACHIPERROS FC",
-     "pos": 4,
+     "id": "2870267",
+     "name": "BARÇA MURAI",
+     "pos": 5,
      "phase": "",
      "pj": 10,
-     "g": 7,
+     "g": 5,
      "e": 1,
-     "p": 2,
-     "gf": 49,
-     "gc": 25,
-     "dg": 24,
-     "pts": 22,
+     "p": 4,
+     "gf": 40,
+     "gc": 31,
+     "dg": 9,
+     "pts": 16,
      "form": [
       "V",
-      "E",
       "V",
-      "D",
+      "V",
+      "E",
       "V"
      ],
      "matches": [
       {
-       "date": "2026-09-20T20:00:00",
-       "home": "BURDEL KING",
-       "away": "ACHIPERROS FC",
-       "score": "3-7",
-       "result": "V"
-      },
-      {
-       "date": "2026-09-26T16:00:00",
-       "home": "ACHIPERROS FC",
-       "away": "LOS PATXIS FC",
-       "score": "14-2",
-       "result": "V"
+       "date": "2026-09-20T19:00:00",
+       "home": "BARÇA MURAI",
+       "away": "GALÁCTICOS FC",
+       "score": "2-4",
+       "result": "D"
       },
       {
        "date": "2026-10-04T19:00:00",
        "home": "BARÇA MURAI",
        "away": "ACHIPERROS FC",
        "score": "3-6",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-17T20:00:00",
-       "home": "ACHIPERROS FC",
-       "away": "CDE FORUSIA",
-       "score": "1-4",
        "result": "D"
       },
       {
-       "date": "2026-10-25T13:00:00",
-       "home": "MANCHESTER PITIS",
-       "away": "ACHIPERROS FC",
-       "score": "0-3",
-       "result": "V"
+       "date": "2026-10-10T18:00:00",
+       "home": "BURDEL KING",
+       "away": "BARÇA MURAI",
+       "score": "4-0",
+       "result": "D"
       },
       {
-       "date": "2026-11-08T16:00:00",
-       "home": "ACHIPERROS FC",
-       "away": "LEGIÓN SUR F.C.",
-       "score": "9-0",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-13T22:15:00",
-       "home": "COCA JUNIORS",
-       "away": "ACHIPERROS FC",
-       "score": "2-2",
-       "result": "E"
-      },
-      {
-       "date": "2026-11-21T17:00:00",
-       "home": "ACHIPERROS FC",
-       "away": "SKUAD DEL GÜEBO",
+       "date": "2026-11-06T21:00:00",
+       "home": "BARÇA MURAI",
+       "away": "MANCHESTER PITIS",
        "score": "3-0",
        "result": "V"
       },
       {
-       "date": "2026-11-29T13:00:00",
-       "home": "SEITO DURO FC",
-       "away": "ACHIPERROS FC",
-       "score": "10-1",
+       "date": "2026-11-07T17:00:00",
+       "home": "BARÇA MURAI",
+       "away": "SEITO DURO FC",
+       "score": "1-2",
        "result": "D"
       },
       {
-       "date": "2026-12-12T16:00:00",
-       "home": "ACHIPERROS FC",
-       "away": "PORRATHINAIKOS",
-       "score": "3-1",
+       "date": "2026-11-15T20:00:00",
+       "home": "LOS DE SIEMPRE FC",
+       "away": "BARÇA MURAI",
+       "score": "3-5",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-21T20:00:00",
+       "home": "BARÇA MURAI",
+       "away": "BASTARD MÜNCHEN",
+       "score": "7-2",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-28T18:00:00",
+       "home": "LOS PATXIS FC",
+       "away": "BARÇA MURAI",
+       "score": "2-7",
+       "result": "V"
+      },
+      {
+       "date": "2026-12-13T15:00:00",
+       "home": "BARÇA MURAI",
+       "away": "CDE FORUSIA",
+       "score": "5-5",
+       "result": "E"
+      },
+      {
+       "date": "2026-12-19T15:00:00",
+       "home": "LEGIÓN SUR F.C.",
+       "away": "BARÇA MURAI",
+       "score": "3-7",
        "result": "V"
       }
      ]
@@ -380,7 +480,7 @@
     {
      "id": "1875645",
      "name": "COCA JUNIORS",
-     "pos": 5,
+     "pos": 6,
      "phase": "",
      "pj": 8,
      "g": 5,
@@ -459,7 +559,7 @@
     {
      "id": "2870362",
      "name": "PORRATHINAIKOS",
-     "pos": 6,
+     "pos": 7,
      "phase": "",
      "pj": 9,
      "g": 5,
@@ -539,92 +639,6 @@
        "away": "PORRATHINAIKOS",
        "score": "3-1",
        "result": "D"
-      }
-     ]
-    },
-    {
-     "id": "2870267",
-     "name": "BARÇA MURAI",
-     "pos": 7,
-     "phase": "",
-     "pj": 9,
-     "g": 4,
-     "e": 1,
-     "p": 4,
-     "gf": 33,
-     "gc": 28,
-     "dg": 5,
-     "pts": 13,
-     "form": [
-      "D",
-      "V",
-      "V",
-      "V",
-      "E"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-20T19:00:00",
-       "home": "BARÇA MURAI",
-       "away": "GALÁCTICOS FC",
-       "score": "2-4",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-04T19:00:00",
-       "home": "BARÇA MURAI",
-       "away": "ACHIPERROS FC",
-       "score": "3-6",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-10T18:00:00",
-       "home": "BURDEL KING",
-       "away": "BARÇA MURAI",
-       "score": "4-0",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-06T21:00:00",
-       "home": "BARÇA MURAI",
-       "away": "MANCHESTER PITIS",
-       "score": "3-0",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-07T17:00:00",
-       "home": "BARÇA MURAI",
-       "away": "SEITO DURO FC",
-       "score": "1-2",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-15T20:00:00",
-       "home": "LOS DE SIEMPRE FC",
-       "away": "BARÇA MURAI",
-       "score": "3-5",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-21T20:00:00",
-       "home": "BARÇA MURAI",
-       "away": "BASTARD MÜNCHEN",
-       "score": "7-2",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-28T18:00:00",
-       "home": "LOS PATXIS FC",
-       "away": "BARÇA MURAI",
-       "score": "2-7",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-13T15:00:00",
-       "home": "BARÇA MURAI",
-       "away": "CDE FORUSIA",
-       "score": "5-5",
-       "result": "E"
       }
      ]
     },
@@ -798,18 +812,18 @@
      "name": "LOS DE SIEMPRE FC",
      "pos": 10,
      "phase": "",
-     "pj": 10,
+     "pj": 11,
      "g": 3,
      "e": 1,
-     "p": 6,
-     "gf": 26,
-     "gc": 39,
-     "dg": -13,
+     "p": 7,
+     "gf": 32,
+     "gc": 46,
+     "dg": -14,
      "pts": 10,
      "form": [
       "D",
-      "D",
       "V",
+      "D",
       "D",
       "D"
      ],
@@ -883,6 +897,13 @@
        "away": "LOS DE SIEMPRE FC",
        "score": "5-2",
        "result": "D"
+      },
+      {
+       "date": "2026-12-19T14:00:00",
+       "home": "LOS DE SIEMPRE FC",
+       "away": "ACHIPERROS FC",
+       "score": "6-7",
+       "result": "D"
       }
      ]
     },
@@ -891,13 +912,13 @@
      "name": "LEGIÓN SUR F.C.",
      "pos": 11,
      "phase": "",
-     "pj": 9,
+     "pj": 10,
      "g": 3,
      "e": 0,
-     "p": 6,
-     "gf": 27,
-     "gc": 49,
-     "dg": -22,
+     "p": 7,
+     "gf": 30,
+     "gc": 56,
+     "dg": -26,
      "pts": 9,
      "form": [
       "D",
@@ -968,6 +989,13 @@
        "home": "BURDEL KING",
        "away": "LEGIÓN SUR F.C.",
        "score": "13-0",
+       "result": "D"
+      },
+      {
+       "date": "2026-12-19T15:00:00",
+       "home": "LEGIÓN SUR F.C.",
+       "away": "BARÇA MURAI",
+       "score": "3-7",
        "result": "D"
       }
      ]

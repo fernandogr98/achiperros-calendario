@@ -1364,6 +1364,168 @@
   "referee": "Andrés Cujia",
   "report": ""
  },
+ "9079592": {
+  "away": [
+   {
+    "name": "DIEGO MANZANO",
+    "num": "1",
+    "stats": {}
+   },
+   {
+    "name": "JUAN MANUEL MOLINA",
+    "num": "3",
+    "stats": {}
+   },
+   {
+    "name": "SERGIO RIVERA",
+    "num": "7",
+    "stats": {}
+   },
+   {
+    "name": "FERNANDO GALLARDO",
+    "num": "8",
+    "stats": {
+     "Gol": 2
+    }
+   },
+   {
+    "name": "RODRIGO ALONSO",
+    "num": "9",
+    "stats": {}
+   },
+   {
+    "name": "DANIEL BAJO",
+    "num": "10",
+    "stats": {
+     "Gol": 2
+    }
+   },
+   {
+    "name": "VÍCTOR HUGO KARASKIEWICZ",
+    "num": "11",
+    "stats": {
+     "Gol": 1
+    }
+   },
+   {
+    "name": "ÁLVARO PASCUAL",
+    "num": "18",
+    "stats": {
+     "Gol": 2
+    }
+   },
+   {
+    "name": "ADRIÁN SIERRA",
+    "num": "19",
+    "stats": {}
+   },
+   {
+    "name": "ROBERTO RIVAS",
+    "num": "22",
+    "stats": {}
+   },
+   {
+    "name": "JORGE ALBERTO RODRÍGUEZ",
+    "num": "24",
+    "stats": {}
+   },
+   {
+    "name": "SEBASTIÁN GALEANO",
+    "num": "29",
+    "stats": {}
+   },
+   {
+    "name": "VÍCTOR ALCARAZ",
+    "num": "33",
+    "stats": {}
+   },
+   {
+    "name": "MANUEL RAMÓN",
+    "num": "73",
+    "stats": {}
+   },
+   {
+    "name": "DAWID DARIUSZ CHRUSCIEL",
+    "num": "78",
+    "stats": {}
+   },
+   {
+    "name": "VÍCTOR CENDRERO",
+    "num": "89",
+    "stats": {}
+   }
+  ],
+  "fetched": "2026-12-20",
+  "home": [
+   {
+    "name": "IVAN DÍAZ",
+    "num": "2",
+    "stats": {}
+   },
+   {
+    "name": "ALEJANDRO ROMÁN",
+    "num": "5",
+    "stats": {
+     "Gol": 1
+    }
+   },
+   {
+    "name": "AITOR LEO",
+    "num": "6",
+    "stats": {}
+   },
+   {
+    "name": "VÍCTOR CALADO",
+    "num": "8",
+    "stats": {
+     "Gol": 1
+    }
+   },
+   {
+    "name": "PABLO QUINTANA",
+    "num": "9",
+    "stats": {
+     "Gol": 2
+    }
+   },
+   {
+    "name": "MARCOS CAMBÓN",
+    "num": "10",
+    "stats": {}
+   },
+   {
+    "name": "RUBEN MORENO",
+    "num": "13",
+    "stats": {
+     "Gol": 1
+    }
+   },
+   {
+    "name": "DIEGO PLAZA",
+    "num": "14",
+    "stats": {}
+   },
+   {
+    "name": "DANIEL IBÁÑEZ",
+    "num": "19",
+    "stats": {}
+   },
+   {
+    "name": "RUBEN FONTANEZ",
+    "num": "23",
+    "stats": {
+     "Gol": 1
+    }
+   },
+   {
+    "name": "CARLOS COLLADO",
+    "num": "44",
+    "stats": {}
+   }
+  ],
+  "referee": "",
+  "report": ""
+ },
  "9084232": {
   "away": [
    {
