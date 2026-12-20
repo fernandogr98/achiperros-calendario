@@ -1,14 +1,114 @@
 {
- "updated": "2026-12-20T11:01",
+ "updated": "2026-12-20T17:31",
  "competitions": [
   {
    "id": "409114",
    "name": "FINDE",
    "teams": [
     {
+     "id": "2724454",
+     "name": "SEITO DURO FC",
+     "pos": 1,
+     "phase": "",
+     "pj": 11,
+     "g": 10,
+     "e": 0,
+     "p": 1,
+     "gf": 52,
+     "gc": 20,
+     "dg": 32,
+     "pts": 30,
+     "form": [
+      "V",
+      "V",
+      "V",
+      "V",
+      "V"
+     ],
+     "matches": [
+      {
+       "date": "2026-09-25T22:00:00",
+       "home": "SEITO DURO FC",
+       "away": "LEGIÓN SUR F.C.",
+       "score": "5-2",
+       "result": "V"
+      },
+      {
+       "date": "2026-09-27T12:00:00",
+       "home": "SKUAD DEL GÜEBO",
+       "away": "SEITO DURO FC",
+       "score": "3-7",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-03T20:00:00",
+       "home": "SEITO DURO FC",
+       "away": "PORRATHINAIKOS",
+       "score": "3-1",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-18T19:00:00",
+       "home": "GALÁCTICOS FC",
+       "away": "SEITO DURO FC",
+       "score": "4-5",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-24T16:00:00",
+       "home": "SEITO DURO FC",
+       "away": "BURDEL KING",
+       "score": "2-3",
+       "result": "D"
+      },
+      {
+       "date": "2026-11-07T17:00:00",
+       "home": "BARÇA MURAI",
+       "away": "SEITO DURO FC",
+       "score": "1-2",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-15T14:00:00",
+       "home": "SEITO DURO FC",
+       "away": "MANCHESTER PITIS",
+       "score": "3-0",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-22T20:00:00",
+       "home": "COCA JUNIORS",
+       "away": "SEITO DURO FC",
+       "score": "2-5",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-29T13:00:00",
+       "home": "SEITO DURO FC",
+       "away": "ACHIPERROS FC",
+       "score": "10-1",
+       "result": "V"
+      },
+      {
+       "date": "2026-12-12T20:00:00",
+       "home": "SEITO DURO FC",
+       "away": "LOS DE SIEMPRE FC",
+       "score": "5-2",
+       "result": "V"
+      },
+      {
+       "date": "2026-12-20T15:00:00",
+       "home": "BASTARD MÜNCHEN",
+       "away": "SEITO DURO FC",
+       "score": "1-5",
+       "result": "V"
+      }
+     ]
+    },
+    {
      "id": "2332139",
      "name": "BURDEL KING",
-     "pos": 1,
+     "pos": 2,
      "phase": "",
      "pj": 10,
      "g": 9,
@@ -94,99 +194,6 @@
        "home": "BURDEL KING",
        "away": "LEGIÓN SUR F.C.",
        "score": "13-0",
-       "result": "V"
-      }
-     ]
-    },
-    {
-     "id": "2724454",
-     "name": "SEITO DURO FC",
-     "pos": 2,
-     "phase": "",
-     "pj": 10,
-     "g": 9,
-     "e": 0,
-     "p": 1,
-     "gf": 47,
-     "gc": 19,
-     "dg": 28,
-     "pts": 27,
-     "form": [
-      "V",
-      "V",
-      "V",
-      "V",
-      "V"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-25T22:00:00",
-       "home": "SEITO DURO FC",
-       "away": "LEGIÓN SUR F.C.",
-       "score": "5-2",
-       "result": "V"
-      },
-      {
-       "date": "2026-09-27T12:00:00",
-       "home": "SKUAD DEL GÜEBO",
-       "away": "SEITO DURO FC",
-       "score": "3-7",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-03T20:00:00",
-       "home": "SEITO DURO FC",
-       "away": "PORRATHINAIKOS",
-       "score": "3-1",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-18T19:00:00",
-       "home": "GALÁCTICOS FC",
-       "away": "SEITO DURO FC",
-       "score": "4-5",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-24T16:00:00",
-       "home": "SEITO DURO FC",
-       "away": "BURDEL KING",
-       "score": "2-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-07T17:00:00",
-       "home": "BARÇA MURAI",
-       "away": "SEITO DURO FC",
-       "score": "1-2",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-15T14:00:00",
-       "home": "SEITO DURO FC",
-       "away": "MANCHESTER PITIS",
-       "score": "3-0",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-22T20:00:00",
-       "home": "COCA JUNIORS",
-       "away": "SEITO DURO FC",
-       "score": "2-5",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-29T13:00:00",
-       "home": "SEITO DURO FC",
-       "away": "ACHIPERROS FC",
-       "score": "10-1",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-12T20:00:00",
-       "home": "SEITO DURO FC",
-       "away": "LOS DE SIEMPRE FC",
-       "score": "5-2",
        "result": "V"
       }
      ]
@@ -1005,20 +1012,20 @@
      "name": "BASTARD MÜNCHEN",
      "pos": 12,
      "phase": "",
-     "pj": 9,
+     "pj": 10,
      "g": 2,
      "e": 1,
-     "p": 6,
-     "gf": 23,
-     "gc": 29,
-     "dg": -6,
+     "p": 7,
+     "gf": 24,
+     "gc": 34,
+     "dg": -10,
      "pts": 7,
      "form": [
-      "D",
       "V",
       "D",
       "D",
-      "V"
+      "V",
+      "D"
      ],
      "matches": [
       {
@@ -1083,6 +1090,13 @@
        "away": "MANCHESTER PITIS",
        "score": "10-1",
        "result": "V"
+      },
+      {
+       "date": "2026-12-20T15:00:00",
+       "home": "BASTARD MÜNCHEN",
+       "away": "SEITO DURO FC",
+       "score": "1-5",
+       "result": "D"
       }
      ]
     },
