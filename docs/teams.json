@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:01",
+ "updated": "2026-12-21T11:01",
  "competitions": [
   {
    "id": "409114",
@@ -392,9 +392,95 @@
      ]
     },
     {
+     "id": "1875645",
+     "name": "COCA JUNIORS",
+     "pos": 5,
+     "phase": "",
+     "pj": 9,
+     "g": 6,
+     "e": 1,
+     "p": 2,
+     "gf": 38,
+     "gc": 26,
+     "dg": 12,
+     "pts": 19,
+     "form": [
+      "V",
+      "E",
+      "D",
+      "V",
+      "V"
+     ],
+     "matches": [
+      {
+       "date": "2026-09-20T21:00:00",
+       "home": "COCA JUNIORS",
+       "away": "SKUAD DEL GÜEBO",
+       "score": "4-3",
+       "result": "V"
+      },
+      {
+       "date": "2026-09-26T18:00:00",
+       "home": "PORRATHINAIKOS",
+       "away": "COCA JUNIORS",
+       "score": "1-7",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-03T17:00:00",
+       "home": "COCA JUNIORS",
+       "away": "GALÁCTICOS FC",
+       "score": "3-0",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-17T19:00:00",
+       "home": "BURDEL KING",
+       "away": "COCA JUNIORS",
+       "score": "8-3",
+       "result": "D"
+      },
+      {
+       "date": "2026-11-08T13:00:00",
+       "home": "MANCHESTER PITIS",
+       "away": "COCA JUNIORS",
+       "score": "0-3",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-13T22:15:00",
+       "home": "COCA JUNIORS",
+       "away": "ACHIPERROS FC",
+       "score": "2-2",
+       "result": "E"
+      },
+      {
+       "date": "2026-11-22T20:00:00",
+       "home": "COCA JUNIORS",
+       "away": "SEITO DURO FC",
+       "score": "2-5",
+       "result": "D"
+      },
+      {
+       "date": "2026-12-11T21:15:00",
+       "home": "LOS DE SIEMPRE FC",
+       "away": "COCA JUNIORS",
+       "score": "3-4",
+       "result": "V"
+      },
+      {
+       "date": "2026-12-20T19:00:00",
+       "home": "LOS PATXIS FC",
+       "away": "COCA JUNIORS",
+       "score": "4-10",
+       "result": "V"
+      }
+     ]
+    },
+    {
      "id": "2870267",
      "name": "BARÇA MURAI",
-     "pos": 5,
+     "pos": 6,
      "phase": "",
      "pj": 10,
      "g": 5,
@@ -480,85 +566,6 @@
        "home": "LEGIÓN SUR F.C.",
        "away": "BARÇA MURAI",
        "score": "3-7",
-       "result": "V"
-      }
-     ]
-    },
-    {
-     "id": "1875645",
-     "name": "COCA JUNIORS",
-     "pos": 6,
-     "phase": "",
-     "pj": 8,
-     "g": 5,
-     "e": 1,
-     "p": 2,
-     "gf": 28,
-     "gc": 22,
-     "dg": 6,
-     "pts": 16,
-     "form": [
-      "D",
-      "V",
-      "E",
-      "D",
-      "V"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-20T21:00:00",
-       "home": "COCA JUNIORS",
-       "away": "SKUAD DEL GÜEBO",
-       "score": "4-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-09-26T18:00:00",
-       "home": "PORRATHINAIKOS",
-       "away": "COCA JUNIORS",
-       "score": "1-7",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-03T17:00:00",
-       "home": "COCA JUNIORS",
-       "away": "GALÁCTICOS FC",
-       "score": "3-0",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-17T19:00:00",
-       "home": "BURDEL KING",
-       "away": "COCA JUNIORS",
-       "score": "8-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-08T13:00:00",
-       "home": "MANCHESTER PITIS",
-       "away": "COCA JUNIORS",
-       "score": "0-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-13T22:15:00",
-       "home": "COCA JUNIORS",
-       "away": "ACHIPERROS FC",
-       "score": "2-2",
-       "result": "E"
-      },
-      {
-       "date": "2026-11-22T20:00:00",
-       "home": "COCA JUNIORS",
-       "away": "SEITO DURO FC",
-       "score": "2-5",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-11T21:15:00",
-       "home": "LOS DE SIEMPRE FC",
-       "away": "COCA JUNIORS",
-       "score": "3-4",
        "result": "V"
       }
      ]
@@ -1105,20 +1112,20 @@
      "name": "LOS PATXIS FC",
      "pos": 13,
      "phase": "",
-     "pj": 10,
+     "pj": 11,
      "g": 1,
      "e": 1,
-     "p": 8,
-     "gf": 16,
-     "gc": 70,
-     "dg": -54,
+     "p": 9,
+     "gf": 20,
+     "gc": 80,
+     "dg": -60,
      "pts": 4,
      "form": [
       "D",
       "D",
       "D",
-      "D",
-      "V"
+      "V",
+      "D"
      ],
      "matches": [
       {
@@ -1190,6 +1197,13 @@
        "away": "LOS PATXIS FC",
        "score": "0-3",
        "result": "V"
+      },
+      {
+       "date": "2026-12-20T19:00:00",
+       "home": "LOS PATXIS FC",
+       "away": "COCA JUNIORS",
+       "score": "4-10",
+       "result": "D"
       }
      ]
     },
