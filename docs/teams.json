@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:01",
+ "updated": "2026-12-22T23:30",
  "competitions": [
   {
    "id": "409114",
@@ -1658,9 +1658,95 @@
      ]
     },
     {
+     "id": "2874265",
+     "name": "CREATIVE PROJECT",
+     "pos": 5,
+     "phase": "Fase plata",
+     "pj": 9,
+     "g": 5,
+     "e": 1,
+     "p": 3,
+     "gf": 80,
+     "gc": 32,
+     "dg": 48,
+     "pts": 16,
+     "form": [
+      "V",
+      "V",
+      "V",
+      "D",
+      "V"
+     ],
+     "matches": [
+      {
+       "date": "2026-10-01T21:15:00",
+       "home": "CREATIVE PROJECT",
+       "away": "SANFERDOG",
+       "score": "2-2",
+       "result": "E"
+      },
+      {
+       "date": "2026-10-06T22:15:00",
+       "home": "CREATIVE PROJECT",
+       "away": "ACHIPERROS FC",
+       "score": "3-8",
+       "result": "D"
+      },
+      {
+       "date": "2026-10-22T21:15:00",
+       "home": "PUB OSCAR F.C.",
+       "away": "CREATIVE PROJECT",
+       "score": "3-0",
+       "result": "D"
+      },
+      {
+       "date": "2026-10-27T22:15:00",
+       "home": "CREATIVE PROJECT",
+       "away": "BARRIO SÉSAMO",
+       "score": "15-1",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-12T21:15:00",
+       "home": "FONTANERÍA RUBIO",
+       "away": "CREATIVE PROJECT",
+       "score": "4-16",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-18T22:15:00",
+       "home": "CREATIVE PROJECT",
+       "away": "BAR CON PAN Y TODO NAVALCARNERO",
+       "score": "9-4",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-26T21:15:00",
+       "home": "POLEMICAS APARTE FC",
+       "away": "CREATIVE PROJECT",
+       "score": "1-16",
+       "result": "V"
+      },
+      {
+       "date": "2026-12-01T21:15:00",
+       "home": "CREATIVE PROJECT",
+       "away": "ALLIGATORS",
+       "score": "7-8",
+       "result": "D"
+      },
+      {
+       "date": "2026-12-17T21:15:00",
+       "home": "BETA - PUBLIX CF",
+       "away": "CREATIVE PROJECT",
+       "score": "1-12",
+       "result": "V"
+      }
+     ]
+    },
+    {
      "id": "30129",
      "name": "PUB OSCAR F.C.",
-     "pos": 5,
+     "pos": 6,
      "phase": "Fase plata",
      "pj": 7,
      "g": 5,
@@ -1732,7 +1818,7 @@
     {
      "id": "1327061",
      "name": "BAR CON PAN Y TODO NAVALCARNERO",
-     "pos": 6,
+     "pos": 7,
      "phase": "Fase plata",
      "pj": 8,
      "g": 5,
@@ -1805,85 +1891,6 @@
        "away": "BARRIO SÉSAMO",
        "score": "8-3",
        "result": "V"
-      }
-     ]
-    },
-    {
-     "id": "2874265",
-     "name": "CREATIVE PROJECT",
-     "pos": 7,
-     "phase": "Fase plata",
-     "pj": 8,
-     "g": 4,
-     "e": 1,
-     "p": 3,
-     "gf": 68,
-     "gc": 31,
-     "dg": 37,
-     "pts": 13,
-     "form": [
-      "V",
-      "V",
-      "V",
-      "V",
-      "D"
-     ],
-     "matches": [
-      {
-       "date": "2026-10-01T21:15:00",
-       "home": "CREATIVE PROJECT",
-       "away": "SANFERDOG",
-       "score": "2-2",
-       "result": "E"
-      },
-      {
-       "date": "2026-10-06T22:15:00",
-       "home": "CREATIVE PROJECT",
-       "away": "ACHIPERROS FC",
-       "score": "3-8",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-22T21:15:00",
-       "home": "PUB OSCAR F.C.",
-       "away": "CREATIVE PROJECT",
-       "score": "3-0",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-27T22:15:00",
-       "home": "CREATIVE PROJECT",
-       "away": "BARRIO SÉSAMO",
-       "score": "15-1",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-12T21:15:00",
-       "home": "FONTANERÍA RUBIO",
-       "away": "CREATIVE PROJECT",
-       "score": "4-16",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-18T22:15:00",
-       "home": "CREATIVE PROJECT",
-       "away": "BAR CON PAN Y TODO NAVALCARNERO",
-       "score": "9-4",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-26T21:15:00",
-       "home": "POLEMICAS APARTE FC",
-       "away": "CREATIVE PROJECT",
-       "score": "1-16",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-01T21:15:00",
-       "home": "CREATIVE PROJECT",
-       "away": "ALLIGATORS",
-       "score": "7-8",
-       "result": "D"
       }
      ]
     },
@@ -2050,19 +2057,19 @@
      "name": "F.C SKBIA-2",
      "pos": 10,
      "phase": "",
-     "pj": 8,
+     "pj": 9,
      "g": 2,
      "e": 1,
-     "p": 5,
-     "gf": 29,
-     "gc": 48,
-     "dg": -19,
+     "p": 6,
+     "gf": 34,
+     "gc": 55,
+     "dg": -21,
      "pts": 7,
      "form": [
-      "V",
       "D",
       "D",
       "E",
+      "D",
       "D"
      ],
      "matches": [
@@ -2120,6 +2127,13 @@
        "home": "CDE FORUSIA",
        "away": "F.C SKBIA-2",
        "score": "9-5",
+       "result": "D"
+      },
+      {
+       "date": "2026-12-22T21:15:00",
+       "home": "F.C SKBIA-2",
+       "away": "BETA - PUBLIX CF",
+       "score": "5-7",
        "result": "D"
       }
      ]
@@ -2287,20 +2301,20 @@
      "name": "BETA - PUBLIX CF",
      "pos": 13,
      "phase": "",
-     "pj": 6,
-     "g": 0,
+     "pj": 8,
+     "g": 1,
      "e": 0,
-     "p": 6,
-     "gf": 14,
-     "gc": 39,
-     "dg": -25,
-     "pts": 0,
+     "p": 7,
+     "gf": 22,
+     "gc": 56,
+     "dg": -34,
+     "pts": 3,
      "form": [
       "D",
       "D",
       "D",
       "D",
-      "D"
+      "V"
      ],
      "matches": [
       {
@@ -2344,6 +2358,20 @@
        "away": "MONSINES FC",
        "score": "1-2",
        "result": "D"
+      },
+      {
+       "date": "2026-12-17T21:15:00",
+       "home": "BETA - PUBLIX CF",
+       "away": "CREATIVE PROJECT",
+       "score": "1-12",
+       "result": "D"
+      },
+      {
+       "date": "2026-12-22T21:15:00",
+       "home": "F.C SKBIA-2",
+       "away": "BETA - PUBLIX CF",
+       "score": "5-7",
+       "result": "V"
       }
      ]
     },
