@@ -1455,7 +1455,7 @@
     "stats": {}
    }
   ],
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-22",
   "home": [
    {
     "name": "IVAN DÍAZ",
@@ -2498,6 +2498,165 @@
    }
   ],
   "referee": "Sergio De la iglesia de la iglesia",
+  "report": ""
+ },
+ "9087081": {
+  "away": [
+   {
+    "name": "DAVID CAMACHO",
+    "num": "1",
+    "stats": {}
+   },
+   {
+    "name": "JOSE IVAN MAQUEDA",
+    "num": "2",
+    "stats": {}
+   },
+   {
+    "name": "SERGIO RODRÍGUEZ",
+    "num": "3",
+    "stats": {}
+   },
+   {
+    "name": "FERMIN DEL BOSQUE",
+    "num": "4",
+    "stats": {}
+   },
+   {
+    "name": "ISMAEL PÉREZ",
+    "num": "5",
+    "stats": {}
+   },
+   {
+    "name": "JESUS JAVIER RODRÍGUEZ",
+    "num": "6",
+    "stats": {}
+   },
+   {
+    "name": "ANTONIO RODRÍGUEZ",
+    "num": "7",
+    "stats": {}
+   },
+   {
+    "name": "JAVIER VAQUERO",
+    "num": "8",
+    "stats": {}
+   },
+   {
+    "name": "JOSE OSCAR VILA",
+    "num": "9",
+    "stats": {}
+   },
+   {
+    "name": "JUAN LUIS FERNÁNDEZ",
+    "num": "10",
+    "stats": {}
+   },
+   {
+    "name": "JOSE AITOR VAQUERO",
+    "num": "11",
+    "stats": {}
+   },
+   {
+    "name": "ROMAN CASTILLO",
+    "num": "15",
+    "stats": {}
+   },
+   {
+    "name": "MARCOS DIAZ",
+    "num": "17",
+    "stats": {}
+   },
+   {
+    "name": "LUCAS CORDON",
+    "num": "99",
+    "stats": {}
+   }
+  ],
+  "fetched": "2026-12-22",
+  "home": [
+   {
+    "name": "DIEGO MANZANO",
+    "num": "1",
+    "stats": {}
+   },
+   {
+    "name": "JUAN MANUEL MOLINA",
+    "num": "3",
+    "stats": {}
+   },
+   {
+    "name": "SERGIO RIVERA",
+    "num": "7",
+    "stats": {}
+   },
+   {
+    "name": "FERNANDO GALLARDO",
+    "num": "8",
+    "stats": {}
+   },
+   {
+    "name": "RODRIGO ALONSO",
+    "num": "9",
+    "stats": {}
+   },
+   {
+    "name": "DANIEL BAJO",
+    "num": "10",
+    "stats": {}
+   },
+   {
+    "name": "VÍCTOR HUGO KARASKIEWICZ",
+    "num": "11",
+    "stats": {}
+   },
+   {
+    "name": "ÁLVARO PASCUAL",
+    "num": "18",
+    "stats": {}
+   },
+   {
+    "name": "ADRIÁN SIERRA",
+    "num": "19",
+    "stats": {}
+   },
+   {
+    "name": "ROBERTO RIVAS",
+    "num": "22",
+    "stats": {}
+   },
+   {
+    "name": "JORGE ALBERTO RODRÍGUEZ",
+    "num": "24",
+    "stats": {}
+   },
+   {
+    "name": "SEBASTIÁN GALEANO",
+    "num": "29",
+    "stats": {}
+   },
+   {
+    "name": "VÍCTOR ALCARAZ",
+    "num": "33",
+    "stats": {}
+   },
+   {
+    "name": "MANUEL RAMÓN",
+    "num": "73",
+    "stats": {}
+   },
+   {
+    "name": "DAWID DARIUSZ CHRUSCIEL",
+    "num": "78",
+    "stats": {}
+   },
+   {
+    "name": "VÍCTOR CENDRERO",
+    "num": "89",
+    "stats": {}
+   }
+  ],
+  "referee": "",
   "report": ""
  },
  "9087087": {
