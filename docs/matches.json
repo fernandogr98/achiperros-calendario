@@ -1377,11 +1377,6 @@
     "stats": {}
    },
    {
-    "name": "SERGIO RIVERA",
-    "num": "7",
-    "stats": {}
-   },
-   {
     "name": "FERNANDO GALLARDO",
     "num": "8",
     "stats": {
@@ -1415,33 +1410,13 @@
     }
    },
    {
-    "name": "ADRIÁN SIERRA",
-    "num": "19",
-    "stats": {}
-   },
-   {
-    "name": "ROBERTO RIVAS",
-    "num": "22",
-    "stats": {}
-   },
-   {
     "name": "JORGE ALBERTO RODRÍGUEZ",
     "num": "24",
     "stats": {}
    },
    {
-    "name": "SEBASTIÁN GALEANO",
-    "num": "29",
-    "stats": {}
-   },
-   {
     "name": "VÍCTOR ALCARAZ",
     "num": "33",
-    "stats": {}
-   },
-   {
-    "name": "MANUEL RAMÓN",
-    "num": "73",
     "stats": {}
    },
    {
@@ -1455,7 +1430,7 @@
     "stats": {}
    }
   ],
-  "fetched": "2026-12-22",
+  "fetched": "2026-12-23",
   "home": [
    {
     "name": "IVAN DÍAZ",
@@ -1489,11 +1464,6 @@
     }
    },
    {
-    "name": "MARCOS CAMBÓN",
-    "num": "10",
-    "stats": {}
-   },
-   {
     "name": "RUBEN MORENO",
     "num": "13",
     "stats": {
@@ -1501,29 +1471,14 @@
     }
    },
    {
-    "name": "DIEGO PLAZA",
-    "num": "14",
-    "stats": {}
-   },
-   {
-    "name": "DANIEL IBÁÑEZ",
-    "num": "19",
-    "stats": {}
-   },
-   {
     "name": "RUBEN FONTANEZ",
     "num": "23",
     "stats": {
      "Gol": 1
     }
-   },
-   {
-    "name": "CARLOS COLLADO",
-    "num": "44",
-    "stats": {}
    }
   ],
-  "referee": "",
+  "referee": "Adrian Patricio Moreno",
   "report": ""
  },
  "9084232": {
@@ -2573,7 +2528,7 @@
     "stats": {}
    }
   ],
-  "fetched": "2026-12-22",
+  "fetched": "2026-12-23",
   "home": [
    {
     "name": "DIEGO MANZANO",
