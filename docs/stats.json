@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:00+01:00",
+ "updated": "2026-12-26T20:00+01:00",
  "competitions": [
   {
    "name": "FÚTBOL 7 LABORAL 26/27",
@@ -1839,6 +1839,20 @@
     {
      "pos": 6,
      "phase": "",
+     "team": "PORRATHINAIKOS",
+     "team_id": "2870362",
+     "j": 10,
+     "g": 6,
+     "e": 1,
+     "p": 3,
+     "gf": 26,
+     "gc": 21,
+     "dg": 5,
+     "pts": 19
+    },
+    {
+     "pos": 7,
+     "phase": "",
      "team": "BARÇA MURAI",
      "team_id": "2870267",
      "j": 10,
@@ -1851,31 +1865,17 @@
      "pts": 16
     },
     {
-     "pos": 7,
-     "phase": "",
-     "team": "PORRATHINAIKOS",
-     "team_id": "2870362",
-     "j": 9,
-     "g": 5,
-     "e": 1,
-     "p": 3,
-     "gf": 21,
-     "gc": 18,
-     "dg": 3,
-     "pts": 16
-    },
-    {
      "pos": 8,
      "phase": "",
      "team": "SKUAD DEL GÜEBO",
      "team_id": "2538199",
-     "j": 8,
+     "j": 9,
      "g": 3,
      "e": 1,
-     "p": 4,
-     "gf": 33,
-     "gc": 29,
-     "dg": 4,
+     "p": 5,
+     "gf": 36,
+     "gc": 34,
+     "dg": 2,
      "pts": 10
     },
     {
@@ -2017,7 +2017,7 @@
        "Posición": 3,
        "Nombre": "AITOR LECHÓN",
        "Equipo": "SKUAD DEL GÜEBO",
-       "Part.": 7,
+       "Part.": 8,
        "Goles": 13
       },
       {
@@ -2246,37 +2246,37 @@
       },
       {
        "Posición": 36,
+       "Nombre": "VLAD ANDREI",
+       "Equipo": "PORRATHINAIKOS",
+       "Part.": 7,
+       "Goles": 4
+      },
+      {
+       "Posición": 37,
        "Nombre": "STEFAN ROBERTO JOULIEN",
        "Equipo": "COCA JUNIORS",
        "Part.": 7,
        "Goles": 4
       },
       {
-       "Posición": 37,
+       "Posición": 38,
        "Nombre": "SERGIO RODRIGO",
        "Equipo": "SKUAD DEL GÜEBO",
        "Part.": 7,
        "Goles": 4
       },
       {
-       "Posición": 38,
-       "Nombre": "VLAD ANDREI",
-       "Equipo": "PORRATHINAIKOS",
-       "Part.": 6,
-       "Goles": 4
-      },
-      {
        "Posición": 39,
        "Nombre": "MIGUEL ÁNGEL INIESTO",
        "Equipo": "SKUAD DEL GÜEBO",
-       "Part.": 6,
+       "Part.": 7,
        "Goles": 4
       },
       {
        "Posición": 40,
        "Nombre": "IVAN LEÓN",
        "Equipo": "SKUAD DEL GÜEBO",
-       "Part.": 6,
+       "Part.": 7,
        "Goles": 4
       },
       {
@@ -2372,23 +2372,23 @@
       },
       {
        "Posición": 54,
+       "Nombre": "SIRO IBARGOYEN",
+       "Equipo": "PORRATHINAIKOS",
+       "Part.": 7,
+       "Goles": 3
+      },
+      {
+       "Posición": 55,
        "Nombre": "SERGIO MUÑOZ",
        "Equipo": "SEITO DURO FC",
        "Part.": 7,
        "Goles": 3
       },
       {
-       "Posición": 55,
+       "Posición": 56,
        "Nombre": "MIGUEL MELO",
        "Equipo": "SEITO DURO FC",
        "Part.": 7,
-       "Goles": 3
-      },
-      {
-       "Posición": 56,
-       "Nombre": "SIRO IBARGOYEN",
-       "Equipo": "PORRATHINAIKOS",
-       "Part.": 6,
        "Goles": 3
       },
       {
@@ -2463,29 +2463,29 @@
       },
       {
        "Posición": 67,
+       "Nombre": "MIGUEL MUÑOZ",
+       "Equipo": "PORRATHINAIKOS",
+       "Part.": 10,
+       "Goles": 2
+      },
+      {
+       "Posición": 68,
        "Nombre": "MARCOS ZAMBRANO",
        "Equipo": "LEGIÓN SUR F.C.",
        "Part.": 10,
        "Goles": 2
       },
       {
-       "Posición": 68,
+       "Posición": 69,
        "Nombre": "DANIEL MOLINA",
        "Equipo": "LOS PATXIS FC",
        "Part.": 10,
        "Goles": 2
       },
       {
-       "Posición": 69,
+       "Posición": 70,
        "Nombre": "RUBEN GONZÁLEZ",
        "Equipo": "CDE FORUSIA",
-       "Part.": 9,
-       "Goles": 2
-      },
-      {
-       "Posición": 70,
-       "Nombre": "MIGUEL MUÑOZ",
-       "Equipo": "PORRATHINAIKOS",
        "Part.": 9,
        "Goles": 2
       },
@@ -2554,15 +2554,15 @@
       },
       {
        "Posición": 80,
-       "Nombre": "SERGIO RIVERA",
-       "Equipo": "ACHIPERROS FC",
-       "Part.": 4,
+       "Nombre": "HUGO JIMÉNEZ",
+       "Equipo": "SKUAD DEL GÜEBO",
+       "Part.": 5,
        "Goles": 2
       },
       {
        "Posición": 81,
-       "Nombre": "HUGO JIMÉNEZ",
-       "Equipo": "SKUAD DEL GÜEBO",
+       "Nombre": "SERGIO RIVERA",
+       "Equipo": "ACHIPERROS FC",
        "Part.": 4,
        "Goles": 2
       },
@@ -2631,177 +2631,177 @@
       },
       {
        "Posición": 91,
+       "Nombre": "FRANCISCO JAVIER VELAZQUEZ",
+       "Equipo": "PORRATHINAIKOS",
+       "Part.": 10,
+       "Goles": 1
+      },
+      {
+       "Posición": 92,
        "Nombre": "ALEJANDRO ROMÁN",
        "Equipo": "LOS DE SIEMPRE FC",
        "Part.": 10,
        "Goles": 1
       },
       {
-       "Posición": 92,
+       "Posición": 93,
        "Nombre": "ÁLVARO GAGO",
        "Equipo": "PORRATHINAIKOS",
        "Part.": 9,
        "Goles": 1
       },
       {
-       "Posición": 93,
+       "Posición": 94,
+       "Nombre": "MARCO CABALLERO",
+       "Equipo": "SKUAD DEL GÜEBO",
+       "Part.": 9,
+       "Goles": 1
+      },
+      {
+       "Posición": 95,
        "Nombre": "JORGE ACEDO",
        "Equipo": "LEGIÓN SUR F.C.",
        "Part.": 9,
        "Goles": 1
       },
       {
-       "Posición": 94,
-       "Nombre": "FRANCISCO JAVIER VELAZQUEZ",
-       "Equipo": "PORRATHINAIKOS",
-       "Part.": 9,
-       "Goles": 1
-      },
-      {
-       "Posición": 95,
+       "Posición": 96,
        "Nombre": "DAWID DARIUSZ CHRUSCIEL",
        "Equipo": "ACHIPERROS FC",
        "Part.": 9,
        "Goles": 1
       },
       {
-       "Posición": 96,
+       "Posición": 97,
        "Nombre": "BORJA GARCÍA",
        "Equipo": "BASTARD MÜNCHEN",
        "Part.": 9,
        "Goles": 1
       },
       {
-       "Posición": 97,
+       "Posición": 98,
+       "Nombre": "AITOR RAMIREZ",
+       "Equipo": "PORRATHINAIKOS",
+       "Part.": 9,
+       "Goles": 1
+      },
+      {
+       "Posición": 99,
        "Nombre": "ADRIAN GONZALEZ",
        "Equipo": "LEGIÓN SUR F.C.",
        "Part.": 9,
        "Goles": 1
       },
       {
-       "Posición": 98,
+       "Posición": 100,
        "Nombre": "VÍCTOR CALADO",
        "Equipo": "LOS DE SIEMPRE FC",
        "Part.": 8,
        "Goles": 1
       },
       {
-       "Posición": 99,
+       "Posición": 101,
        "Nombre": "VICTOR MIGUEL",
        "Equipo": "BARÇA MURAI",
        "Part.": 8,
        "Goles": 1
       },
       {
-       "Posición": 100,
+       "Posición": 102,
        "Nombre": "SERGIO VALLEJO",
        "Equipo": "GALÁCTICOS FC",
        "Part.": 8,
        "Goles": 1
       },
       {
-       "Posición": 101,
+       "Posición": 103,
        "Nombre": "RUBEN MORENO",
        "Equipo": "LOS DE SIEMPRE FC",
        "Part.": 8,
        "Goles": 1
       },
       {
-       "Posición": 102,
-       "Nombre": "MARCO CABALLERO",
-       "Equipo": "SKUAD DEL GÜEBO",
-       "Part.": 8,
-       "Goles": 1
-      },
-      {
-       "Posición": 103,
+       "Posición": 104,
        "Nombre": "MANUEL RAMÓN",
        "Equipo": "ACHIPERROS FC",
        "Part.": 8,
        "Goles": 1
       },
       {
-       "Posición": 104,
+       "Posición": 105,
+       "Nombre": "JOSÉ LUIS SEVILLA",
+       "Equipo": "SKUAD DEL GÜEBO",
+       "Part.": 8,
+       "Goles": 1
+      },
+      {
+       "Posición": 106,
        "Nombre": "JORGE RAMOS",
        "Equipo": "BURDEL KING",
        "Part.": 8,
        "Goles": 1
       },
       {
-       "Posición": 105,
+       "Posición": 107,
        "Nombre": "DIEGO CABALLERO",
        "Equipo": "BARÇA MURAI",
        "Part.": 8,
        "Goles": 1
       },
       {
-       "Posición": 106,
+       "Posición": 108,
        "Nombre": "DANIEL IBÁÑEZ",
        "Equipo": "LOS DE SIEMPRE FC",
        "Part.": 8,
        "Goles": 1
       },
       {
-       "Posición": 107,
+       "Posición": 109,
        "Nombre": "ALEJANDRO SÁNCHEZ",
        "Equipo": "COCA JUNIORS",
        "Part.": 8,
        "Goles": 1
       },
       {
-       "Posición": 108,
-       "Nombre": "AITOR RAMIREZ",
-       "Equipo": "PORRATHINAIKOS",
-       "Part.": 8,
-       "Goles": 1
-      },
-      {
-       "Posición": 109,
+       "Posición": 110,
        "Nombre": "ROBERTO RIVAS",
        "Equipo": "ACHIPERROS FC",
        "Part.": 7,
        "Goles": 1
       },
       {
-       "Posición": 110,
+       "Posición": 111,
+       "Nombre": "PABLO JIMÉNEZ",
+       "Equipo": "SKUAD DEL GÜEBO",
+       "Part.": 7,
+       "Goles": 1
+      },
+      {
+       "Posición": 112,
        "Nombre": "MIGUEL ALEJANDRO FRÍAS",
        "Equipo": "BASTARD MÜNCHEN",
        "Part.": 7,
        "Goles": 1
       },
       {
-       "Posición": 111,
+       "Posición": 113,
        "Nombre": "JOSÉ MIGUEL MOLINA",
        "Equipo": "BASTARD MÜNCHEN",
        "Part.": 7,
        "Goles": 1
       },
       {
-       "Posición": 112,
-       "Nombre": "JOSÉ LUIS SEVILLA",
-       "Equipo": "SKUAD DEL GÜEBO",
-       "Part.": 7,
-       "Goles": 1
-      },
-      {
-       "Posición": 113,
+       "Posición": 114,
        "Nombre": "IKER PARDO",
        "Equipo": "BASTARD MÜNCHEN",
        "Part.": 7,
        "Goles": 1
       },
       {
-       "Posición": 114,
+       "Posición": 115,
        "Nombre": "ADRIAN GARCÍA",
        "Equipo": "CDE FORUSIA",
        "Part.": 7,
-       "Goles": 1
-      },
-      {
-       "Posición": 115,
-       "Nombre": "PABLO JIMÉNEZ",
-       "Equipo": "SKUAD DEL GÜEBO",
-       "Part.": 6,
        "Goles": 1
       },
       {
@@ -2952,7 +2952,7 @@
        "Posición": 8,
        "Nombre": "FRANCISCO JAVIER VELAZQUEZ",
        "Equipo": "PORRATHINAIKOS",
-       "Part.": 9,
+       "Part.": 10,
        "Goles encajados": 4
       },
       {
@@ -2987,7 +2987,7 @@
        "Posición": 13,
        "Nombre": "MIGUEL FRANCISCO FERRER",
        "Equipo": "SKUAD DEL GÜEBO",
-       "Part.": 8,
+       "Part.": 9,
        "Goles encajados": 6
       },
       {
@@ -3061,7 +3061,7 @@
        "Posición": 2,
        "Nombre": "AITOR LECHÓN",
        "Equipo": "SKUAD DEL GÜEBO",
-       "Part.": 7,
+       "Part.": 8,
        "MVP": 3
       },
       {
@@ -3122,16 +3122,16 @@
       },
       {
        "Posición": 11,
-       "Nombre": "DANIEL MIRANDA",
-       "Equipo": "BARÇA MURAI",
+       "Nombre": "VLAD ANDREI",
+       "Equipo": "PORRATHINAIKOS",
        "Part.": 7,
        "MVP": 2
       },
       {
        "Posición": 12,
-       "Nombre": "VLAD ANDREI",
-       "Equipo": "PORRATHINAIKOS",
-       "Part.": 6,
+       "Nombre": "DANIEL MIRANDA",
+       "Equipo": "BARÇA MURAI",
+       "Part.": 7,
        "MVP": 2
       },
       {
@@ -3243,7 +3243,7 @@
        "Posición": 28,
        "Nombre": "IVAN LEÓN",
        "Equipo": "SKUAD DEL GÜEBO",
-       "Part.": 6,
+       "Part.": 7,
        "MVP": 1
       },
       {
@@ -3255,36 +3255,36 @@
       },
       {
        "Posición": 30,
+       "Nombre": "DANIEL CARABANCHEL",
+       "Equipo": "PORRATHINAIKOS",
+       "Part.": 6,
+       "MVP": 1
+      },
+      {
+       "Posición": 31,
        "Nombre": "ALONSO DIAZ",
        "Equipo": "CDE FORUSIA",
        "Part.": 6,
        "MVP": 1
       },
       {
-       "Posición": 31,
+       "Posición": 32,
        "Nombre": "AARON GUTIERREZ",
        "Equipo": "COCA JUNIORS",
        "Part.": 6,
        "MVP": 1
       },
       {
-       "Posición": 32,
+       "Posición": 33,
        "Nombre": "IVAN RUIZ",
        "Equipo": "CDE FORUSIA",
        "Part.": 5,
        "MVP": 1
       },
       {
-       "Posición": 33,
+       "Posición": 34,
        "Nombre": "IVAN GUTIERREZ",
        "Equipo": "COCA JUNIORS",
-       "Part.": 5,
-       "MVP": 1
-      },
-      {
-       "Posición": 34,
-       "Nombre": "DANIEL CARABANCHEL",
-       "Equipo": "PORRATHINAIKOS",
        "Part.": 5,
        "MVP": 1
       },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:01",
+ "updated": "2026-12-26T20:01",
  "competitions": [
   {
    "id": "409114",
@@ -478,9 +478,102 @@
      ]
     },
     {
+     "id": "2870362",
+     "name": "PORRATHINAIKOS",
+     "pos": 6,
+     "phase": "",
+     "pj": 10,
+     "g": 6,
+     "e": 1,
+     "p": 3,
+     "gf": 26,
+     "gc": 21,
+     "dg": 5,
+     "pts": 19,
+     "form": [
+      "V",
+      "V",
+      "V",
+      "D",
+      "V"
+     ],
+     "matches": [
+      {
+       "date": "2026-09-19T16:00:00",
+       "home": "MANCHESTER PITIS",
+       "away": "PORRATHINAIKOS",
+       "score": "0-3",
+       "result": "V"
+      },
+      {
+       "date": "2026-09-26T18:00:00",
+       "home": "PORRATHINAIKOS",
+       "away": "COCA JUNIORS",
+       "score": "1-7",
+       "result": "D"
+      },
+      {
+       "date": "2026-10-03T20:00:00",
+       "home": "SEITO DURO FC",
+       "away": "PORRATHINAIKOS",
+       "score": "3-1",
+       "result": "D"
+      },
+      {
+       "date": "2026-10-16T21:00:00",
+       "home": "PORRATHINAIKOS",
+       "away": "LOS DE SIEMPRE FC",
+       "score": "1-1",
+       "result": "E"
+      },
+      {
+       "date": "2026-10-25T16:00:00",
+       "home": "BASTARD MÜNCHEN",
+       "away": "PORRATHINAIKOS",
+       "score": "0-1",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-07T15:00:00",
+       "home": "PORRATHINAIKOS",
+       "away": "LOS PATXIS FC",
+       "score": "7-4",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-15T15:00:00",
+       "home": "CDE FORUSIA",
+       "away": "PORRATHINAIKOS",
+       "score": "0-3",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-22T15:00:00",
+       "home": "PORRATHINAIKOS",
+       "away": "LEGIÓN SUR F.C.",
+       "score": "3-0",
+       "result": "V"
+      },
+      {
+       "date": "2026-12-12T16:00:00",
+       "home": "ACHIPERROS FC",
+       "away": "PORRATHINAIKOS",
+       "score": "3-1",
+       "result": "D"
+      },
+      {
+       "date": "2026-12-26T17:00:00",
+       "home": "SKUAD DEL GÜEBO",
+       "away": "PORRATHINAIKOS",
+       "score": "3-5",
+       "result": "V"
+      }
+     ]
+    },
+    {
      "id": "2870267",
      "name": "BARÇA MURAI",
-     "pos": 6,
+     "pos": 7,
      "phase": "",
      "pj": 10,
      "g": 5,
@@ -571,110 +664,24 @@
      ]
     },
     {
-     "id": "2870362",
-     "name": "PORRATHINAIKOS",
-     "pos": 7,
-     "phase": "",
-     "pj": 9,
-     "g": 5,
-     "e": 1,
-     "p": 3,
-     "gf": 21,
-     "gc": 18,
-     "dg": 3,
-     "pts": 16,
-     "form": [
-      "V",
-      "V",
-      "V",
-      "V",
-      "D"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-19T16:00:00",
-       "home": "MANCHESTER PITIS",
-       "away": "PORRATHINAIKOS",
-       "score": "0-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-09-26T18:00:00",
-       "home": "PORRATHINAIKOS",
-       "away": "COCA JUNIORS",
-       "score": "1-7",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-03T20:00:00",
-       "home": "SEITO DURO FC",
-       "away": "PORRATHINAIKOS",
-       "score": "3-1",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-16T21:00:00",
-       "home": "PORRATHINAIKOS",
-       "away": "LOS DE SIEMPRE FC",
-       "score": "1-1",
-       "result": "E"
-      },
-      {
-       "date": "2026-10-25T16:00:00",
-       "home": "BASTARD MÜNCHEN",
-       "away": "PORRATHINAIKOS",
-       "score": "0-1",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-07T15:00:00",
-       "home": "PORRATHINAIKOS",
-       "away": "LOS PATXIS FC",
-       "score": "7-4",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-15T15:00:00",
-       "home": "CDE FORUSIA",
-       "away": "PORRATHINAIKOS",
-       "score": "0-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-22T15:00:00",
-       "home": "PORRATHINAIKOS",
-       "away": "LEGIÓN SUR F.C.",
-       "score": "3-0",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-12T16:00:00",
-       "home": "ACHIPERROS FC",
-       "away": "PORRATHINAIKOS",
-       "score": "3-1",
-       "result": "D"
-      }
-     ]
-    },
-    {
      "id": "2538199",
      "name": "SKUAD DEL GÜEBO",
      "pos": 8,
      "phase": "",
-     "pj": 8,
+     "pj": 9,
      "g": 3,
      "e": 1,
-     "p": 4,
-     "gf": 33,
-     "gc": 29,
-     "dg": 4,
+     "p": 5,
+     "gf": 36,
+     "gc": 34,
+     "dg": 2,
      "pts": 10,
      "form": [
       "V",
       "V",
-      "V",
       "D",
-      "E"
+      "E",
+      "D"
      ],
      "matches": [
       {
@@ -732,6 +739,13 @@
        "away": "SKUAD DEL GÜEBO",
        "score": "2-2",
        "result": "E"
+      },
+      {
+       "date": "2026-12-26T17:00:00",
+       "home": "SKUAD DEL GÜEBO",
+       "away": "PORRATHINAIKOS",
+       "score": "3-5",
+       "result": "D"
       }
      ]
     },
