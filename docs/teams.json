@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:01",
+ "updated": "2026-12-27T22:31",
  "competitions": [
   {
    "id": "409114",
@@ -199,9 +199,109 @@
      ]
     },
     {
+     "id": "2538194",
+     "name": "CDE FORUSIA",
+     "pos": 3,
+     "phase": "",
+     "pj": 11,
+     "g": 8,
+     "e": 1,
+     "p": 2,
+     "gf": 52,
+     "gc": 25,
+     "dg": 27,
+     "pts": 25,
+     "form": [
+      "V",
+      "D",
+      "E",
+      "V",
+      "V"
+     ],
+     "matches": [
+      {
+       "date": "2026-09-19T19:00:00",
+       "home": "LOS DE SIEMPRE FC",
+       "away": "CDE FORUSIA",
+       "score": "0-4",
+       "result": "V"
+      },
+      {
+       "date": "2026-09-27T19:00:00",
+       "home": "CDE FORUSIA",
+       "away": "BASTARD MÜNCHEN",
+       "score": "6-2",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-04T16:00:00",
+       "home": "LOS PATXIS FC",
+       "away": "CDE FORUSIA",
+       "score": "1-5",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-17T20:00:00",
+       "home": "ACHIPERROS FC",
+       "away": "CDE FORUSIA",
+       "score": "1-4",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-24T21:00:00",
+       "home": "CDE FORUSIA",
+       "away": "LEGIÓN SUR F.C.",
+       "score": "5-2",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-15T15:00:00",
+       "home": "CDE FORUSIA",
+       "away": "PORRATHINAIKOS",
+       "score": "0-3",
+       "result": "D"
+      },
+      {
+       "date": "2026-11-22T12:00:00",
+       "home": "GALÁCTICOS FC",
+       "away": "CDE FORUSIA",
+       "score": "5-11",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-28T20:00:00",
+       "home": "CDE FORUSIA",
+       "away": "BURDEL KING",
+       "score": "0-2",
+       "result": "D"
+      },
+      {
+       "date": "2026-12-13T15:00:00",
+       "home": "BARÇA MURAI",
+       "away": "CDE FORUSIA",
+       "score": "5-5",
+       "result": "E"
+      },
+      {
+       "date": "2026-12-19T16:00:00",
+       "home": "CDE FORUSIA",
+       "away": "MANCHESTER PITIS",
+       "score": "9-2",
+       "result": "V"
+      },
+      {
+       "date": "2026-12-27T17:00:00",
+       "home": "SKUAD DEL GÜEBO",
+       "away": "CDE FORUSIA",
+       "score": "2-3",
+       "result": "V"
+      }
+     ]
+    },
+    {
      "id": "2538202",
      "name": "ACHIPERROS FC",
-     "pos": 3,
+     "pos": 4,
      "phase": "",
      "pj": 11,
      "g": 8,
@@ -299,81 +399,81 @@
      ]
     },
     {
-     "id": "2538194",
-     "name": "CDE FORUSIA",
-     "pos": 4,
+     "id": "2870267",
+     "name": "BARÇA MURAI",
+     "pos": 5,
      "phase": "",
-     "pj": 10,
-     "g": 7,
+     "pj": 11,
+     "g": 6,
      "e": 1,
-     "p": 2,
-     "gf": 49,
-     "gc": 23,
-     "dg": 26,
-     "pts": 22,
+     "p": 4,
+     "gf": 52,
+     "gc": 34,
+     "dg": 18,
+     "pts": 19,
      "form": [
-      "D",
       "V",
-      "D",
+      "V",
       "E",
+      "V",
       "V"
      ],
      "matches": [
       {
-       "date": "2026-09-19T19:00:00",
+       "date": "2026-09-20T19:00:00",
+       "home": "BARÇA MURAI",
+       "away": "GALÁCTICOS FC",
+       "score": "2-4",
+       "result": "D"
+      },
+      {
+       "date": "2026-10-04T19:00:00",
+       "home": "BARÇA MURAI",
+       "away": "ACHIPERROS FC",
+       "score": "3-6",
+       "result": "D"
+      },
+      {
+       "date": "2026-10-10T18:00:00",
+       "home": "BURDEL KING",
+       "away": "BARÇA MURAI",
+       "score": "4-0",
+       "result": "D"
+      },
+      {
+       "date": "2026-11-06T21:00:00",
+       "home": "BARÇA MURAI",
+       "away": "MANCHESTER PITIS",
+       "score": "3-0",
+       "result": "V"
+      },
+      {
+       "date": "2026-11-07T17:00:00",
+       "home": "BARÇA MURAI",
+       "away": "SEITO DURO FC",
+       "score": "1-2",
+       "result": "D"
+      },
+      {
+       "date": "2026-11-15T20:00:00",
        "home": "LOS DE SIEMPRE FC",
-       "away": "CDE FORUSIA",
-       "score": "0-4",
+       "away": "BARÇA MURAI",
+       "score": "3-5",
        "result": "V"
       },
       {
-       "date": "2026-09-27T19:00:00",
-       "home": "CDE FORUSIA",
+       "date": "2026-11-21T20:00:00",
+       "home": "BARÇA MURAI",
        "away": "BASTARD MÜNCHEN",
-       "score": "6-2",
+       "score": "7-2",
        "result": "V"
       },
       {
-       "date": "2026-10-04T16:00:00",
+       "date": "2026-11-28T18:00:00",
        "home": "LOS PATXIS FC",
-       "away": "CDE FORUSIA",
-       "score": "1-5",
+       "away": "BARÇA MURAI",
+       "score": "2-7",
        "result": "V"
-      },
-      {
-       "date": "2026-10-17T20:00:00",
-       "home": "ACHIPERROS FC",
-       "away": "CDE FORUSIA",
-       "score": "1-4",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-24T21:00:00",
-       "home": "CDE FORUSIA",
-       "away": "LEGIÓN SUR F.C.",
-       "score": "5-2",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-15T15:00:00",
-       "home": "CDE FORUSIA",
-       "away": "PORRATHINAIKOS",
-       "score": "0-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-22T12:00:00",
-       "home": "GALÁCTICOS FC",
-       "away": "CDE FORUSIA",
-       "score": "5-11",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-28T20:00:00",
-       "home": "CDE FORUSIA",
-       "away": "BURDEL KING",
-       "score": "0-2",
-       "result": "D"
       },
       {
        "date": "2026-12-13T15:00:00",
@@ -383,96 +483,17 @@
        "result": "E"
       },
       {
-       "date": "2026-12-19T16:00:00",
-       "home": "CDE FORUSIA",
-       "away": "MANCHESTER PITIS",
-       "score": "9-2",
+       "date": "2026-12-19T15:00:00",
+       "home": "LEGIÓN SUR F.C.",
+       "away": "BARÇA MURAI",
+       "score": "3-7",
        "result": "V"
-      }
-     ]
-    },
-    {
-     "id": "1875645",
-     "name": "COCA JUNIORS",
-     "pos": 5,
-     "phase": "",
-     "pj": 9,
-     "g": 6,
-     "e": 1,
-     "p": 2,
-     "gf": 38,
-     "gc": 26,
-     "dg": 12,
-     "pts": 19,
-     "form": [
-      "V",
-      "E",
-      "D",
-      "V",
-      "V"
-     ],
-     "matches": [
+      },
       {
-       "date": "2026-09-20T21:00:00",
+       "date": "2026-12-27T16:00:00",
        "home": "COCA JUNIORS",
-       "away": "SKUAD DEL GÜEBO",
-       "score": "4-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-09-26T18:00:00",
-       "home": "PORRATHINAIKOS",
-       "away": "COCA JUNIORS",
-       "score": "1-7",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-03T17:00:00",
-       "home": "COCA JUNIORS",
-       "away": "GALÁCTICOS FC",
-       "score": "3-0",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-17T19:00:00",
-       "home": "BURDEL KING",
-       "away": "COCA JUNIORS",
-       "score": "8-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-08T13:00:00",
-       "home": "MANCHESTER PITIS",
-       "away": "COCA JUNIORS",
-       "score": "0-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-13T22:15:00",
-       "home": "COCA JUNIORS",
-       "away": "ACHIPERROS FC",
-       "score": "2-2",
-       "result": "E"
-      },
-      {
-       "date": "2026-11-22T20:00:00",
-       "home": "COCA JUNIORS",
-       "away": "SEITO DURO FC",
-       "score": "2-5",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-11T21:15:00",
-       "home": "LOS DE SIEMPRE FC",
-       "away": "COCA JUNIORS",
-       "score": "3-4",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-20T19:00:00",
-       "home": "LOS PATXIS FC",
-       "away": "COCA JUNIORS",
-       "score": "4-10",
+       "away": "BARÇA MURAI",
+       "score": "3-12",
        "result": "V"
       }
      ]
@@ -571,95 +592,95 @@
      ]
     },
     {
-     "id": "2870267",
-     "name": "BARÇA MURAI",
+     "id": "1875645",
+     "name": "COCA JUNIORS",
      "pos": 7,
      "phase": "",
      "pj": 10,
-     "g": 5,
+     "g": 6,
      "e": 1,
-     "p": 4,
-     "gf": 40,
-     "gc": 31,
-     "dg": 9,
-     "pts": 16,
+     "p": 3,
+     "gf": 41,
+     "gc": 38,
+     "dg": 3,
+     "pts": 19,
      "form": [
-      "V",
-      "V",
-      "V",
       "E",
-      "V"
+      "D",
+      "V",
+      "V",
+      "D"
      ],
      "matches": [
       {
-       "date": "2026-09-20T19:00:00",
-       "home": "BARÇA MURAI",
+       "date": "2026-09-20T21:00:00",
+       "home": "COCA JUNIORS",
+       "away": "SKUAD DEL GÜEBO",
+       "score": "4-3",
+       "result": "V"
+      },
+      {
+       "date": "2026-09-26T18:00:00",
+       "home": "PORRATHINAIKOS",
+       "away": "COCA JUNIORS",
+       "score": "1-7",
+       "result": "V"
+      },
+      {
+       "date": "2026-10-03T17:00:00",
+       "home": "COCA JUNIORS",
        "away": "GALÁCTICOS FC",
-       "score": "2-4",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-04T19:00:00",
-       "home": "BARÇA MURAI",
-       "away": "ACHIPERROS FC",
-       "score": "3-6",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-10T18:00:00",
-       "home": "BURDEL KING",
-       "away": "BARÇA MURAI",
-       "score": "4-0",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-06T21:00:00",
-       "home": "BARÇA MURAI",
-       "away": "MANCHESTER PITIS",
        "score": "3-0",
        "result": "V"
       },
       {
-       "date": "2026-11-07T17:00:00",
-       "home": "BARÇA MURAI",
-       "away": "SEITO DURO FC",
-       "score": "1-2",
+       "date": "2026-10-17T19:00:00",
+       "home": "BURDEL KING",
+       "away": "COCA JUNIORS",
+       "score": "8-3",
        "result": "D"
       },
       {
-       "date": "2026-11-15T20:00:00",
-       "home": "LOS DE SIEMPRE FC",
-       "away": "BARÇA MURAI",
-       "score": "3-5",
+       "date": "2026-11-08T13:00:00",
+       "home": "MANCHESTER PITIS",
+       "away": "COCA JUNIORS",
+       "score": "0-3",
        "result": "V"
       },
       {
-       "date": "2026-11-21T20:00:00",
-       "home": "BARÇA MURAI",
-       "away": "BASTARD MÜNCHEN",
-       "score": "7-2",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-28T18:00:00",
-       "home": "LOS PATXIS FC",
-       "away": "BARÇA MURAI",
-       "score": "2-7",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-13T15:00:00",
-       "home": "BARÇA MURAI",
-       "away": "CDE FORUSIA",
-       "score": "5-5",
+       "date": "2026-11-13T22:15:00",
+       "home": "COCA JUNIORS",
+       "away": "ACHIPERROS FC",
+       "score": "2-2",
        "result": "E"
       },
       {
-       "date": "2026-12-19T15:00:00",
-       "home": "LEGIÓN SUR F.C.",
-       "away": "BARÇA MURAI",
-       "score": "3-7",
+       "date": "2026-11-22T20:00:00",
+       "home": "COCA JUNIORS",
+       "away": "SEITO DURO FC",
+       "score": "2-5",
+       "result": "D"
+      },
+      {
+       "date": "2026-12-11T21:15:00",
+       "home": "LOS DE SIEMPRE FC",
+       "away": "COCA JUNIORS",
+       "score": "3-4",
        "result": "V"
+      },
+      {
+       "date": "2026-12-20T19:00:00",
+       "home": "LOS PATXIS FC",
+       "away": "COCA JUNIORS",
+       "score": "4-10",
+       "result": "V"
+      },
+      {
+       "date": "2026-12-27T16:00:00",
+       "home": "COCA JUNIORS",
+       "away": "BARÇA MURAI",
+       "score": "3-12",
+       "result": "D"
       }
      ]
     },
@@ -668,19 +689,19 @@
      "name": "SKUAD DEL GÜEBO",
      "pos": 8,
      "phase": "",
-     "pj": 9,
+     "pj": 10,
      "g": 3,
      "e": 1,
-     "p": 5,
-     "gf": 36,
-     "gc": 34,
-     "dg": 2,
+     "p": 6,
+     "gf": 38,
+     "gc": 37,
+     "dg": 1,
      "pts": 10,
      "form": [
       "V",
-      "V",
       "D",
       "E",
+      "D",
       "D"
      ],
      "matches": [
@@ -745,6 +766,13 @@
        "home": "SKUAD DEL GÜEBO",
        "away": "PORRATHINAIKOS",
        "score": "3-5",
+       "result": "D"
+      },
+      {
+       "date": "2026-12-27T17:00:00",
+       "home": "SKUAD DEL GÜEBO",
+       "away": "CDE FORUSIA",
+       "score": "2-3",
        "result": "D"
       }
      ]
