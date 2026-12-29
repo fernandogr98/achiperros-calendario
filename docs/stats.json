@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T22:30+01:00",
+ "updated": "2026-12-29T08:16+01:00",
  "competitions": [
   {
    "name": "FÚTBOL 7 LABORAL 26/27",
-   "url": "https://www.competize.com/es/competition/view/409666-futbol-7-laboral-2627",
+   "url": "https://www.competize.com/es/competition/view/409666-futbol-7-laboral-2627/results",
    "id": "409666",
    "standings": [
     {
@@ -1763,7 +1763,7 @@
   },
   {
    "name": "FÚTBOL 7 FINDE 26/27 1ª DIVISIÓN",
-   "url": "https://www.competize.com/es/competition/view/409114-futbol-7-finde-2627-1a-division",
+   "url": "https://www.competize.com/es/competition/view/409114-futbol-7-finde-2627-1a-division/results",
    "id": "409114",
    "standings": [
     {
@@ -3955,7 +3955,7 @@
   "sanctions": [],
   "last_results": [
    {
-    "date": "2026-12-22T21:15:00",
+    "date": "2026-12-22T00:00:00",
     "home": "F.C SKBIA-2",
     "away": "BETA - PUBLIX CF",
     "score": [
@@ -3966,7 +3966,7 @@
     "url": "https://www.competize.com/es/matches/view/9087079"
    },
    {
-    "date": "2026-12-17T21:15:00",
+    "date": "2026-12-17T00:00:00",
     "home": "BETA - PUBLIX CF",
     "away": "CREATIVE PROJECT",
     "score": [
@@ -3977,7 +3977,7 @@
     "url": "https://www.competize.com/es/matches/view/9087088"
    },
    {
-    "date": "2026-11-26T22:15:00",
+    "date": "2026-11-26T00:00:00",
     "home": "BETA - PUBLIX CF",
     "away": "MONSINES FC",
     "score": [
@@ -3988,7 +3988,7 @@
     "url": "https://www.competize.com/es/matches/view/9087075"
    },
    {
-    "date": "2026-11-11T21:15:00",
+    "date": "2026-11-11T00:00:00",
     "home": "BETA - PUBLIX CF",
     "away": "CDE FORUSIA",
     "score": [
@@ -3999,7 +3999,7 @@
     "url": "https://www.competize.com/es/matches/view/9087062"
    },
    {
-    "date": "2026-10-26T21:15:00",
+    "date": "2026-10-26T00:00:00",
     "home": "SANFERDOG",
     "away": "BETA - PUBLIX CF",
     "score": [

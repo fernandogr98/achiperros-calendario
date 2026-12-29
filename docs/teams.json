@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:31",
+ "updated": "2026-12-29T08:16",
  "competitions": [
   {
    "id": "409114",
@@ -18,92 +18,8 @@
      "gc": 20,
      "dg": 32,
      "pts": 30,
-     "form": [
-      "V",
-      "V",
-      "V",
-      "V",
-      "V"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-25T22:00:00",
-       "home": "SEITO DURO FC",
-       "away": "LEGIÓN SUR F.C.",
-       "score": "5-2",
-       "result": "V"
-      },
-      {
-       "date": "2026-09-27T12:00:00",
-       "home": "SKUAD DEL GÜEBO",
-       "away": "SEITO DURO FC",
-       "score": "3-7",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-03T20:00:00",
-       "home": "SEITO DURO FC",
-       "away": "PORRATHINAIKOS",
-       "score": "3-1",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-18T19:00:00",
-       "home": "GALÁCTICOS FC",
-       "away": "SEITO DURO FC",
-       "score": "4-5",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-24T16:00:00",
-       "home": "SEITO DURO FC",
-       "away": "BURDEL KING",
-       "score": "2-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-07T17:00:00",
-       "home": "BARÇA MURAI",
-       "away": "SEITO DURO FC",
-       "score": "1-2",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-15T14:00:00",
-       "home": "SEITO DURO FC",
-       "away": "MANCHESTER PITIS",
-       "score": "3-0",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-22T20:00:00",
-       "home": "COCA JUNIORS",
-       "away": "SEITO DURO FC",
-       "score": "2-5",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-29T13:00:00",
-       "home": "SEITO DURO FC",
-       "away": "ACHIPERROS FC",
-       "score": "10-1",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-12T20:00:00",
-       "home": "SEITO DURO FC",
-       "away": "LOS DE SIEMPRE FC",
-       "score": "5-2",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-20T15:00:00",
-       "home": "BASTARD MÜNCHEN",
-       "away": "SEITO DURO FC",
-       "score": "1-5",
-       "result": "V"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "2332139",
@@ -118,85 +34,8 @@
      "gc": 13,
      "dg": 46,
      "pts": 27,
-     "form": [
-      "V",
-      "V",
-      "V",
-      "V",
-      "V"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-20T20:00:00",
-       "home": "BURDEL KING",
-       "away": "ACHIPERROS FC",
-       "score": "3-7",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-04T12:00:00",
-       "home": "MANCHESTER PITIS",
-       "away": "BURDEL KING",
-       "score": "0-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-10T18:00:00",
-       "home": "BURDEL KING",
-       "away": "BARÇA MURAI",
-       "score": "4-0",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-17T19:00:00",
-       "home": "BURDEL KING",
-       "away": "COCA JUNIORS",
-       "score": "8-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-24T16:00:00",
-       "home": "SEITO DURO FC",
-       "away": "BURDEL KING",
-       "score": "2-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-07T18:00:00",
-       "home": "BURDEL KING",
-       "away": "LOS DE SIEMPRE FC",
-       "score": "9-1",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-14T19:00:00",
-       "home": "BASTARD MÜNCHEN",
-       "away": "BURDEL KING",
-       "score": "0-6",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-21T19:00:00",
-       "home": "BURDEL KING",
-       "away": "LOS PATXIS FC",
-       "score": "8-0",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-28T20:00:00",
-       "home": "CDE FORUSIA",
-       "away": "BURDEL KING",
-       "score": "0-2",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-12T19:00:00",
-       "home": "BURDEL KING",
-       "away": "LEGIÓN SUR F.C.",
-       "score": "13-0",
-       "result": "V"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "2538194",
@@ -211,92 +50,8 @@
      "gc": 25,
      "dg": 27,
      "pts": 25,
-     "form": [
-      "V",
-      "D",
-      "E",
-      "V",
-      "V"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-19T19:00:00",
-       "home": "LOS DE SIEMPRE FC",
-       "away": "CDE FORUSIA",
-       "score": "0-4",
-       "result": "V"
-      },
-      {
-       "date": "2026-09-27T19:00:00",
-       "home": "CDE FORUSIA",
-       "away": "BASTARD MÜNCHEN",
-       "score": "6-2",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-04T16:00:00",
-       "home": "LOS PATXIS FC",
-       "away": "CDE FORUSIA",
-       "score": "1-5",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-17T20:00:00",
-       "home": "ACHIPERROS FC",
-       "away": "CDE FORUSIA",
-       "score": "1-4",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-24T21:00:00",
-       "home": "CDE FORUSIA",
-       "away": "LEGIÓN SUR F.C.",
-       "score": "5-2",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-15T15:00:00",
-       "home": "CDE FORUSIA",
-       "away": "PORRATHINAIKOS",
-       "score": "0-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-22T12:00:00",
-       "home": "GALÁCTICOS FC",
-       "away": "CDE FORUSIA",
-       "score": "5-11",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-28T20:00:00",
-       "home": "CDE FORUSIA",
-       "away": "BURDEL KING",
-       "score": "0-2",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-13T15:00:00",
-       "home": "BARÇA MURAI",
-       "away": "CDE FORUSIA",
-       "score": "5-5",
-       "result": "E"
-      },
-      {
-       "date": "2026-12-19T16:00:00",
-       "home": "CDE FORUSIA",
-       "away": "MANCHESTER PITIS",
-       "score": "9-2",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-27T17:00:00",
-       "home": "SKUAD DEL GÜEBO",
-       "away": "CDE FORUSIA",
-       "score": "2-3",
-       "result": "V"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "2538202",
@@ -311,92 +66,8 @@
      "gc": 31,
      "dg": 25,
      "pts": 25,
-     "form": [
-      "E",
-      "V",
-      "D",
-      "V",
-      "V"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-20T20:00:00",
-       "home": "BURDEL KING",
-       "away": "ACHIPERROS FC",
-       "score": "3-7",
-       "result": "V"
-      },
-      {
-       "date": "2026-09-26T16:00:00",
-       "home": "ACHIPERROS FC",
-       "away": "LOS PATXIS FC",
-       "score": "14-2",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-04T19:00:00",
-       "home": "BARÇA MURAI",
-       "away": "ACHIPERROS FC",
-       "score": "3-6",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-17T20:00:00",
-       "home": "ACHIPERROS FC",
-       "away": "CDE FORUSIA",
-       "score": "1-4",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-25T13:00:00",
-       "home": "MANCHESTER PITIS",
-       "away": "ACHIPERROS FC",
-       "score": "0-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-08T16:00:00",
-       "home": "ACHIPERROS FC",
-       "away": "LEGIÓN SUR F.C.",
-       "score": "9-0",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-13T22:15:00",
-       "home": "COCA JUNIORS",
-       "away": "ACHIPERROS FC",
-       "score": "2-2",
-       "result": "E"
-      },
-      {
-       "date": "2026-11-21T17:00:00",
-       "home": "ACHIPERROS FC",
-       "away": "SKUAD DEL GÜEBO",
-       "score": "3-0",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-29T13:00:00",
-       "home": "SEITO DURO FC",
-       "away": "ACHIPERROS FC",
-       "score": "10-1",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-12T16:00:00",
-       "home": "ACHIPERROS FC",
-       "away": "PORRATHINAIKOS",
-       "score": "3-1",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-19T14:00:00",
-       "home": "LOS DE SIEMPRE FC",
-       "away": "ACHIPERROS FC",
-       "score": "6-7",
-       "result": "V"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "2870267",
@@ -411,92 +82,8 @@
      "gc": 34,
      "dg": 18,
      "pts": 19,
-     "form": [
-      "V",
-      "V",
-      "E",
-      "V",
-      "V"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-20T19:00:00",
-       "home": "BARÇA MURAI",
-       "away": "GALÁCTICOS FC",
-       "score": "2-4",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-04T19:00:00",
-       "home": "BARÇA MURAI",
-       "away": "ACHIPERROS FC",
-       "score": "3-6",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-10T18:00:00",
-       "home": "BURDEL KING",
-       "away": "BARÇA MURAI",
-       "score": "4-0",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-06T21:00:00",
-       "home": "BARÇA MURAI",
-       "away": "MANCHESTER PITIS",
-       "score": "3-0",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-07T17:00:00",
-       "home": "BARÇA MURAI",
-       "away": "SEITO DURO FC",
-       "score": "1-2",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-15T20:00:00",
-       "home": "LOS DE SIEMPRE FC",
-       "away": "BARÇA MURAI",
-       "score": "3-5",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-21T20:00:00",
-       "home": "BARÇA MURAI",
-       "away": "BASTARD MÜNCHEN",
-       "score": "7-2",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-28T18:00:00",
-       "home": "LOS PATXIS FC",
-       "away": "BARÇA MURAI",
-       "score": "2-7",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-13T15:00:00",
-       "home": "BARÇA MURAI",
-       "away": "CDE FORUSIA",
-       "score": "5-5",
-       "result": "E"
-      },
-      {
-       "date": "2026-12-19T15:00:00",
-       "home": "LEGIÓN SUR F.C.",
-       "away": "BARÇA MURAI",
-       "score": "3-7",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-27T16:00:00",
-       "home": "COCA JUNIORS",
-       "away": "BARÇA MURAI",
-       "score": "3-12",
-       "result": "V"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "2870362",
@@ -511,85 +98,8 @@
      "gc": 21,
      "dg": 5,
      "pts": 19,
-     "form": [
-      "V",
-      "V",
-      "V",
-      "D",
-      "V"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-19T16:00:00",
-       "home": "MANCHESTER PITIS",
-       "away": "PORRATHINAIKOS",
-       "score": "0-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-09-26T18:00:00",
-       "home": "PORRATHINAIKOS",
-       "away": "COCA JUNIORS",
-       "score": "1-7",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-03T20:00:00",
-       "home": "SEITO DURO FC",
-       "away": "PORRATHINAIKOS",
-       "score": "3-1",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-16T21:00:00",
-       "home": "PORRATHINAIKOS",
-       "away": "LOS DE SIEMPRE FC",
-       "score": "1-1",
-       "result": "E"
-      },
-      {
-       "date": "2026-10-25T16:00:00",
-       "home": "BASTARD MÜNCHEN",
-       "away": "PORRATHINAIKOS",
-       "score": "0-1",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-07T15:00:00",
-       "home": "PORRATHINAIKOS",
-       "away": "LOS PATXIS FC",
-       "score": "7-4",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-15T15:00:00",
-       "home": "CDE FORUSIA",
-       "away": "PORRATHINAIKOS",
-       "score": "0-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-22T15:00:00",
-       "home": "PORRATHINAIKOS",
-       "away": "LEGIÓN SUR F.C.",
-       "score": "3-0",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-12T16:00:00",
-       "home": "ACHIPERROS FC",
-       "away": "PORRATHINAIKOS",
-       "score": "3-1",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-26T17:00:00",
-       "home": "SKUAD DEL GÜEBO",
-       "away": "PORRATHINAIKOS",
-       "score": "3-5",
-       "result": "V"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "1875645",
@@ -604,85 +114,8 @@
      "gc": 38,
      "dg": 3,
      "pts": 19,
-     "form": [
-      "E",
-      "D",
-      "V",
-      "V",
-      "D"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-20T21:00:00",
-       "home": "COCA JUNIORS",
-       "away": "SKUAD DEL GÜEBO",
-       "score": "4-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-09-26T18:00:00",
-       "home": "PORRATHINAIKOS",
-       "away": "COCA JUNIORS",
-       "score": "1-7",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-03T17:00:00",
-       "home": "COCA JUNIORS",
-       "away": "GALÁCTICOS FC",
-       "score": "3-0",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-17T19:00:00",
-       "home": "BURDEL KING",
-       "away": "COCA JUNIORS",
-       "score": "8-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-08T13:00:00",
-       "home": "MANCHESTER PITIS",
-       "away": "COCA JUNIORS",
-       "score": "0-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-13T22:15:00",
-       "home": "COCA JUNIORS",
-       "away": "ACHIPERROS FC",
-       "score": "2-2",
-       "result": "E"
-      },
-      {
-       "date": "2026-11-22T20:00:00",
-       "home": "COCA JUNIORS",
-       "away": "SEITO DURO FC",
-       "score": "2-5",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-11T21:15:00",
-       "home": "LOS DE SIEMPRE FC",
-       "away": "COCA JUNIORS",
-       "score": "3-4",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-20T19:00:00",
-       "home": "LOS PATXIS FC",
-       "away": "COCA JUNIORS",
-       "score": "4-10",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-27T16:00:00",
-       "home": "COCA JUNIORS",
-       "away": "BARÇA MURAI",
-       "score": "3-12",
-       "result": "D"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "2538199",
@@ -697,85 +130,8 @@
      "gc": 37,
      "dg": 1,
      "pts": 10,
-     "form": [
-      "V",
-      "D",
-      "E",
-      "D",
-      "D"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-20T21:00:00",
-       "home": "COCA JUNIORS",
-       "away": "SKUAD DEL GÜEBO",
-       "score": "4-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-09-27T12:00:00",
-       "home": "SKUAD DEL GÜEBO",
-       "away": "SEITO DURO FC",
-       "score": "3-7",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-03T21:00:00",
-       "home": "LOS DE SIEMPRE FC",
-       "away": "SKUAD DEL GÜEBO",
-       "score": "5-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-18T20:00:00",
-       "home": "SKUAD DEL GÜEBO",
-       "away": "BASTARD MÜNCHEN",
-       "score": "5-4",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-24T22:00:00",
-       "home": "LOS PATXIS FC",
-       "away": "SKUAD DEL GÜEBO",
-       "score": "2-9",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-14T18:00:00",
-       "home": "LEGIÓN SUR F.C.",
-       "away": "SKUAD DEL GÜEBO",
-       "score": "2-8",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-21T17:00:00",
-       "home": "ACHIPERROS FC",
-       "away": "SKUAD DEL GÜEBO",
-       "score": "3-0",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-13T14:00:00",
-       "home": "GALÁCTICOS FC",
-       "away": "SKUAD DEL GÜEBO",
-       "score": "2-2",
-       "result": "E"
-      },
-      {
-       "date": "2026-12-26T17:00:00",
-       "home": "SKUAD DEL GÜEBO",
-       "away": "PORRATHINAIKOS",
-       "score": "3-5",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-27T17:00:00",
-       "home": "SKUAD DEL GÜEBO",
-       "away": "CDE FORUSIA",
-       "score": "2-3",
-       "result": "D"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "1899890",
@@ -790,78 +146,8 @@
      "gc": 32,
      "dg": -4,
      "pts": 10,
-     "form": [
-      "D",
-      "D",
-      "V",
-      "D",
-      "E"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-20T19:00:00",
-       "home": "BARÇA MURAI",
-       "away": "GALÁCTICOS FC",
-       "score": "2-4",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-02T21:00:00",
-       "home": "GALÁCTICOS FC",
-       "away": "MANCHESTER PITIS",
-       "score": "3-0",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-03T17:00:00",
-       "home": "COCA JUNIORS",
-       "away": "GALÁCTICOS FC",
-       "score": "3-0",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-18T19:00:00",
-       "home": "GALÁCTICOS FC",
-       "away": "SEITO DURO FC",
-       "score": "4-5",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-24T17:00:00",
-       "home": "LOS DE SIEMPRE FC",
-       "away": "GALÁCTICOS FC",
-       "score": "5-2",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-07T16:00:00",
-       "home": "GALÁCTICOS FC",
-       "away": "BASTARD MÜNCHEN",
-       "score": "0-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-14T17:00:00",
-       "home": "LOS PATXIS FC",
-       "away": "GALÁCTICOS FC",
-       "score": "1-8",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-22T12:00:00",
-       "home": "GALÁCTICOS FC",
-       "away": "CDE FORUSIA",
-       "score": "5-11",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-13T14:00:00",
-       "home": "GALÁCTICOS FC",
-       "away": "SKUAD DEL GÜEBO",
-       "score": "2-2",
-       "result": "E"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "2723836",
@@ -876,92 +162,8 @@
      "gc": 46,
      "dg": -14,
      "pts": 10,
-     "form": [
-      "D",
-      "V",
-      "D",
-      "D",
-      "D"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-19T19:00:00",
-       "home": "LOS DE SIEMPRE FC",
-       "away": "CDE FORUSIA",
-       "score": "0-4",
-       "result": "D"
-      },
-      {
-       "date": "2026-09-26T17:00:00",
-       "home": "LEGIÓN SUR F.C.",
-       "away": "LOS DE SIEMPRE FC",
-       "score": "6-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-03T21:00:00",
-       "home": "LOS DE SIEMPRE FC",
-       "away": "SKUAD DEL GÜEBO",
-       "score": "5-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-16T21:00:00",
-       "home": "PORRATHINAIKOS",
-       "away": "LOS DE SIEMPRE FC",
-       "score": "1-1",
-       "result": "E"
-      },
-      {
-       "date": "2026-10-24T17:00:00",
-       "home": "LOS DE SIEMPRE FC",
-       "away": "GALÁCTICOS FC",
-       "score": "5-2",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-07T18:00:00",
-       "home": "BURDEL KING",
-       "away": "LOS DE SIEMPRE FC",
-       "score": "9-1",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-15T20:00:00",
-       "home": "LOS DE SIEMPRE FC",
-       "away": "BARÇA MURAI",
-       "score": "3-5",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-22T19:00:00",
-       "home": "MANCHESTER PITIS",
-       "away": "LOS DE SIEMPRE FC",
-       "score": "0-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-11T21:15:00",
-       "home": "LOS DE SIEMPRE FC",
-       "away": "COCA JUNIORS",
-       "score": "3-4",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-12T20:00:00",
-       "home": "SEITO DURO FC",
-       "away": "LOS DE SIEMPRE FC",
-       "score": "5-2",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-19T14:00:00",
-       "home": "LOS DE SIEMPRE FC",
-       "away": "ACHIPERROS FC",
-       "score": "6-7",
-       "result": "D"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "2726443",
@@ -976,85 +178,8 @@
      "gc": 56,
      "dg": -26,
      "pts": 9,
-     "form": [
-      "D",
-      "D",
-      "D",
-      "D",
-      "D"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-25T22:00:00",
-       "home": "SEITO DURO FC",
-       "away": "LEGIÓN SUR F.C.",
-       "score": "5-2",
-       "result": "D"
-      },
-      {
-       "date": "2026-09-26T17:00:00",
-       "home": "LEGIÓN SUR F.C.",
-       "away": "LOS DE SIEMPRE FC",
-       "score": "6-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-04T21:00:00",
-       "home": "BASTARD MÜNCHEN",
-       "away": "LEGIÓN SUR F.C.",
-       "score": "2-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-17T17:00:00",
-       "home": "LEGIÓN SUR F.C.",
-       "away": "LOS PATXIS FC",
-       "score": "12-1",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-24T21:00:00",
-       "home": "CDE FORUSIA",
-       "away": "LEGIÓN SUR F.C.",
-       "score": "5-2",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-08T16:00:00",
-       "home": "ACHIPERROS FC",
-       "away": "LEGIÓN SUR F.C.",
-       "score": "9-0",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-14T18:00:00",
-       "home": "LEGIÓN SUR F.C.",
-       "away": "SKUAD DEL GÜEBO",
-       "score": "2-8",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-22T15:00:00",
-       "home": "PORRATHINAIKOS",
-       "away": "LEGIÓN SUR F.C.",
-       "score": "3-0",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-12T19:00:00",
-       "home": "BURDEL KING",
-       "away": "LEGIÓN SUR F.C.",
-       "score": "13-0",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-19T15:00:00",
-       "home": "LEGIÓN SUR F.C.",
-       "away": "BARÇA MURAI",
-       "score": "3-7",
-       "result": "D"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "2870272",
@@ -1069,85 +194,8 @@
      "gc": 34,
      "dg": -10,
      "pts": 7,
-     "form": [
-      "V",
-      "D",
-      "D",
-      "V",
-      "D"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-19T17:00:00",
-       "home": "BASTARD MÜNCHEN",
-       "away": "LOS PATXIS FC",
-       "score": "0-0",
-       "result": "E"
-      },
-      {
-       "date": "2026-09-27T19:00:00",
-       "home": "CDE FORUSIA",
-       "away": "BASTARD MÜNCHEN",
-       "score": "6-2",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-04T21:00:00",
-       "home": "BASTARD MÜNCHEN",
-       "away": "LEGIÓN SUR F.C.",
-       "score": "2-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-18T20:00:00",
-       "home": "SKUAD DEL GÜEBO",
-       "away": "BASTARD MÜNCHEN",
-       "score": "5-4",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-25T16:00:00",
-       "home": "BASTARD MÜNCHEN",
-       "away": "PORRATHINAIKOS",
-       "score": "0-1",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-07T16:00:00",
-       "home": "GALÁCTICOS FC",
-       "away": "BASTARD MÜNCHEN",
-       "score": "0-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-14T19:00:00",
-       "home": "BASTARD MÜNCHEN",
-       "away": "BURDEL KING",
-       "score": "0-6",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-21T20:00:00",
-       "home": "BARÇA MURAI",
-       "away": "BASTARD MÜNCHEN",
-       "score": "7-2",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-29T14:00:00",
-       "home": "BASTARD MÜNCHEN",
-       "away": "MANCHESTER PITIS",
-       "score": "10-1",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-20T15:00:00",
-       "home": "BASTARD MÜNCHEN",
-       "away": "SEITO DURO FC",
-       "score": "1-5",
-       "result": "D"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "2871925",
@@ -1162,92 +210,8 @@
      "gc": 80,
      "dg": -60,
      "pts": 4,
-     "form": [
-      "D",
-      "D",
-      "D",
-      "V",
-      "D"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-19T17:00:00",
-       "home": "BASTARD MÜNCHEN",
-       "away": "LOS PATXIS FC",
-       "score": "0-0",
-       "result": "E"
-      },
-      {
-       "date": "2026-09-26T16:00:00",
-       "home": "ACHIPERROS FC",
-       "away": "LOS PATXIS FC",
-       "score": "14-2",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-04T16:00:00",
-       "home": "LOS PATXIS FC",
-       "away": "CDE FORUSIA",
-       "score": "1-5",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-17T17:00:00",
-       "home": "LEGIÓN SUR F.C.",
-       "away": "LOS PATXIS FC",
-       "score": "12-1",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-24T22:00:00",
-       "home": "LOS PATXIS FC",
-       "away": "SKUAD DEL GÜEBO",
-       "score": "2-9",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-07T15:00:00",
-       "home": "PORRATHINAIKOS",
-       "away": "LOS PATXIS FC",
-       "score": "7-4",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-14T17:00:00",
-       "home": "LOS PATXIS FC",
-       "away": "GALÁCTICOS FC",
-       "score": "1-8",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-21T19:00:00",
-       "home": "BURDEL KING",
-       "away": "LOS PATXIS FC",
-       "score": "8-0",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-28T18:00:00",
-       "home": "LOS PATXIS FC",
-       "away": "BARÇA MURAI",
-       "score": "2-7",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-12T15:00:00",
-       "home": "MANCHESTER PITIS",
-       "away": "LOS PATXIS FC",
-       "score": "0-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-20T19:00:00",
-       "home": "LOS PATXIS FC",
-       "away": "COCA JUNIORS",
-       "score": "4-10",
-       "result": "D"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "2870268",
@@ -1262,92 +226,8 @@
      "gc": 46,
      "dg": -43,
      "pts": 0,
-     "form": [
-      "D",
-      "D",
-      "D",
-      "D",
-      "D"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-19T16:00:00",
-       "home": "MANCHESTER PITIS",
-       "away": "PORRATHINAIKOS",
-       "score": "0-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-02T21:00:00",
-       "home": "GALÁCTICOS FC",
-       "away": "MANCHESTER PITIS",
-       "score": "3-0",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-04T12:00:00",
-       "home": "MANCHESTER PITIS",
-       "away": "BURDEL KING",
-       "score": "0-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-25T13:00:00",
-       "home": "MANCHESTER PITIS",
-       "away": "ACHIPERROS FC",
-       "score": "0-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-06T21:00:00",
-       "home": "BARÇA MURAI",
-       "away": "MANCHESTER PITIS",
-       "score": "3-0",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-08T13:00:00",
-       "home": "MANCHESTER PITIS",
-       "away": "COCA JUNIORS",
-       "score": "0-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-15T14:00:00",
-       "home": "SEITO DURO FC",
-       "away": "MANCHESTER PITIS",
-       "score": "3-0",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-22T19:00:00",
-       "home": "MANCHESTER PITIS",
-       "away": "LOS DE SIEMPRE FC",
-       "score": "0-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-29T14:00:00",
-       "home": "BASTARD MÜNCHEN",
-       "away": "MANCHESTER PITIS",
-       "score": "10-1",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-12T15:00:00",
-       "home": "MANCHESTER PITIS",
-       "away": "LOS PATXIS FC",
-       "score": "0-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-19T16:00:00",
-       "home": "CDE FORUSIA",
-       "away": "MANCHESTER PITIS",
-       "score": "9-2",
-       "result": "D"
-      }
-     ]
+     "form": [],
+     "matches": []
     }
    ]
   },
@@ -1368,78 +248,8 @@
      "gc": 18,
      "dg": 40,
      "pts": 24,
-     "form": [
-      "V",
-      "V",
-      "V",
-      "D",
-      "V"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-30T22:15:00",
-       "home": "ACHIPERROS FC",
-       "away": "F.C SKBIA-2",
-       "score": "11-1",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-06T22:15:00",
-       "home": "CREATIVE PROJECT",
-       "away": "ACHIPERROS FC",
-       "score": "3-8",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-20T21:15:00",
-       "home": "ACHIPERROS FC",
-       "away": "SANFERDOG",
-       "score": "4-2",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-04T21:15:00",
-       "home": "ACHIPERROS FC",
-       "away": "PUB OSCAR F.C.",
-       "score": "4-2",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-17T21:15:00",
-       "home": "ACHIPERROS FC",
-       "away": "FONTANERÍA RUBIO",
-       "score": "9-0",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-23T21:15:00",
-       "home": "BAR CON PAN Y TODO NAVALCARNERO",
-       "away": "ACHIPERROS FC",
-       "score": "3-5",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-09T22:15:00",
-       "home": "BARRIO SÉSAMO",
-       "away": "ACHIPERROS FC",
-       "score": "1-12",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-16T22:15:00",
-       "home": "ALLIGATORS",
-       "away": "ACHIPERROS FC",
-       "score": "6-2",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-22T22:15:00",
-       "home": "ACHIPERROS FC",
-       "away": "POLEMICAS APARTE FC",
-       "score": "3-0",
-       "result": "V"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "2332120",
@@ -1454,78 +264,8 @@
      "gc": 23,
      "dg": 35,
      "pts": 22,
-     "form": [
-      "V",
-      "V",
-      "V",
-      "V",
-      "V"
-     ],
-     "matches": [
-      {
-       "date": "2026-10-01T21:15:00",
-       "home": "CREATIVE PROJECT",
-       "away": "SANFERDOG",
-       "score": "2-2",
-       "result": "E"
-      },
-      {
-       "date": "2026-10-05T21:15:00",
-       "home": "SANFERDOG",
-       "away": "ALLIGATORS",
-       "score": "11-4",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-20T21:15:00",
-       "home": "ACHIPERROS FC",
-       "away": "SANFERDOG",
-       "score": "4-2",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-26T21:15:00",
-       "home": "SANFERDOG",
-       "away": "BETA - PUBLIX CF",
-       "score": "4-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-10T21:15:00",
-       "home": "PUB OSCAR F.C.",
-       "away": "SANFERDOG",
-       "score": "4-7",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-16T22:15:00",
-       "home": "SANFERDOG",
-       "away": "CDE FORUSIA",
-       "score": "6-5",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-25T21:15:00",
-       "home": "BARRIO SÉSAMO",
-       "away": "SANFERDOG",
-       "score": "0-17",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-02T21:15:00",
-       "home": "SANFERDOG",
-       "away": "RECRELEGENS F.C.",
-       "score": "5-0",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-15T22:15:00",
-       "home": "FONTANERÍA RUBIO",
-       "away": "SANFERDOG",
-       "score": "1-4",
-       "result": "V"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "1871444",
@@ -1540,78 +280,8 @@
      "gc": 40,
      "dg": 19,
      "pts": 19,
-     "form": [
-      "V",
-      "V",
-      "E",
-      "V",
-      "V"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-28T21:15:00",
-       "home": "POLEMICAS APARTE FC",
-       "away": "ALLIGATORS",
-       "score": "2-6",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-05T21:15:00",
-       "home": "SANFERDOG",
-       "away": "ALLIGATORS",
-       "score": "11-4",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-19T21:15:00",
-       "home": "ALLIGATORS",
-       "away": "BETA - PUBLIX CF",
-       "score": "8-2",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-05T21:15:00",
-       "home": "CDE FORUSIA",
-       "away": "ALLIGATORS",
-       "score": "8-6",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-09T22:15:00",
-       "home": "ALLIGATORS",
-       "away": "RECRELEGENS F.C.",
-       "score": "12-1",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-19T21:15:00",
-       "home": "MONSINES FC",
-       "away": "ALLIGATORS",
-       "score": "2-4",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-23T22:15:00",
-       "home": "ALLIGATORS",
-       "away": "F.C SKBIA-2",
-       "score": "5-5",
-       "result": "E"
-      },
-      {
-       "date": "2026-12-01T21:15:00",
-       "home": "CREATIVE PROJECT",
-       "away": "ALLIGATORS",
-       "score": "7-8",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-16T22:15:00",
-       "home": "ALLIGATORS",
-       "away": "ACHIPERROS FC",
-       "score": "6-2",
-       "result": "V"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "30129",
@@ -1626,71 +296,8 @@
      "gc": 20,
      "dg": 33,
      "pts": 18,
-     "form": [
-      "D",
-      "D",
-      "V",
-      "V",
-      "V"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-30T21:15:00",
-       "home": "PUB OSCAR F.C.",
-       "away": "MONSINES FC",
-       "score": "7-4",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-05T22:15:00",
-       "home": "F.C SKBIA-2",
-       "away": "PUB OSCAR F.C.",
-       "score": "2-9",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-22T21:15:00",
-       "home": "PUB OSCAR F.C.",
-       "away": "CREATIVE PROJECT",
-       "score": "3-0",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-04T21:15:00",
-       "home": "ACHIPERROS FC",
-       "away": "PUB OSCAR F.C.",
-       "score": "4-2",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-10T21:15:00",
-       "home": "PUB OSCAR F.C.",
-       "away": "SANFERDOG",
-       "score": "4-7",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-16T21:15:00",
-       "home": "PUB OSCAR F.C.",
-       "away": "BARRIO SÉSAMO",
-       "score": "18-2",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-09T21:15:00",
-       "home": "FONTANERÍA RUBIO",
-       "away": "PUB OSCAR F.C.",
-       "score": "0-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-23T21:00:00",
-       "home": "PUB OSCAR F.C.",
-       "away": "BAR CON PAN Y TODO NAVALCARNERO",
-       "score": "7-1",
-       "result": "V"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "2806044",
@@ -1705,78 +312,8 @@
      "gc": 45,
      "dg": 24,
      "pts": 18,
-     "form": [
-      "V",
-      "D",
-      "V",
-      "V",
-      "V"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-29T21:15:00",
-       "home": "FONTANERÍA RUBIO",
-       "away": "CDE FORUSIA",
-       "score": "4-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-07T22:15:00",
-       "home": "CDE FORUSIA",
-       "away": "BAR CON PAN Y TODO NAVALCARNERO",
-       "score": "7-6",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-20T22:15:00",
-       "home": "POLEMICAS APARTE FC",
-       "away": "CDE FORUSIA",
-       "score": "6-5",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-05T21:15:00",
-       "home": "CDE FORUSIA",
-       "away": "ALLIGATORS",
-       "score": "8-6",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-11T21:15:00",
-       "home": "BETA - PUBLIX CF",
-       "away": "CDE FORUSIA",
-       "score": "4-9",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-16T22:15:00",
-       "home": "SANFERDOG",
-       "away": "CDE FORUSIA",
-       "score": "6-5",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-24T21:15:00",
-       "home": "CDE FORUSIA",
-       "away": "RECRELEGENS F.C.",
-       "score": "10-6",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-30T21:15:00",
-       "home": "MONSINES FC",
-       "away": "CDE FORUSIA",
-       "score": "2-13",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-14T21:15:00",
-       "home": "CDE FORUSIA",
-       "away": "F.C SKBIA-2",
-       "score": "9-5",
-       "result": "V"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "2874265",
@@ -1791,78 +328,8 @@
      "gc": 32,
      "dg": 48,
      "pts": 16,
-     "form": [
-      "V",
-      "V",
-      "V",
-      "D",
-      "V"
-     ],
-     "matches": [
-      {
-       "date": "2026-10-01T21:15:00",
-       "home": "CREATIVE PROJECT",
-       "away": "SANFERDOG",
-       "score": "2-2",
-       "result": "E"
-      },
-      {
-       "date": "2026-10-06T22:15:00",
-       "home": "CREATIVE PROJECT",
-       "away": "ACHIPERROS FC",
-       "score": "3-8",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-22T21:15:00",
-       "home": "PUB OSCAR F.C.",
-       "away": "CREATIVE PROJECT",
-       "score": "3-0",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-27T22:15:00",
-       "home": "CREATIVE PROJECT",
-       "away": "BARRIO SÉSAMO",
-       "score": "15-1",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-12T21:15:00",
-       "home": "FONTANERÍA RUBIO",
-       "away": "CREATIVE PROJECT",
-       "score": "4-16",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-18T22:15:00",
-       "home": "CREATIVE PROJECT",
-       "away": "BAR CON PAN Y TODO NAVALCARNERO",
-       "score": "9-4",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-26T21:15:00",
-       "home": "POLEMICAS APARTE FC",
-       "away": "CREATIVE PROJECT",
-       "score": "1-16",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-01T21:15:00",
-       "home": "CREATIVE PROJECT",
-       "away": "ALLIGATORS",
-       "score": "7-8",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-17T21:15:00",
-       "home": "BETA - PUBLIX CF",
-       "away": "CREATIVE PROJECT",
-       "score": "1-12",
-       "result": "V"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "1327061",
@@ -1877,78 +344,8 @@
      "gc": 37,
      "dg": 17,
      "pts": 15,
-     "form": [
-      "V",
-      "D",
-      "D",
-      "V",
-      "D"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-28T22:15:00",
-       "home": "BAR CON PAN Y TODO NAVALCARNERO",
-       "away": "BETA - PUBLIX CF",
-       "score": "9-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-07T22:15:00",
-       "home": "CDE FORUSIA",
-       "away": "BAR CON PAN Y TODO NAVALCARNERO",
-       "score": "7-6",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-22T22:15:00",
-       "home": "BAR CON PAN Y TODO NAVALCARNERO",
-       "away": "RECRELEGENS F.C.",
-       "score": "11-1",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-28T22:15:00",
-       "home": "MONSINES FC",
-       "away": "BAR CON PAN Y TODO NAVALCARNERO",
-       "score": "1-6",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-09T21:15:00",
-       "home": "BAR CON PAN Y TODO NAVALCARNERO",
-       "away": "F.C SKBIA-2",
-       "score": "6-1",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-18T22:15:00",
-       "home": "CREATIVE PROJECT",
-       "away": "BAR CON PAN Y TODO NAVALCARNERO",
-       "score": "9-4",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-23T21:15:00",
-       "home": "BAR CON PAN Y TODO NAVALCARNERO",
-       "away": "ACHIPERROS FC",
-       "score": "3-5",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-14T22:15:00",
-       "home": "BAR CON PAN Y TODO NAVALCARNERO",
-       "away": "BARRIO SÉSAMO",
-       "score": "8-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-23T21:00:00",
-       "home": "PUB OSCAR F.C.",
-       "away": "BAR CON PAN Y TODO NAVALCARNERO",
-       "score": "7-1",
-       "result": "D"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "1871372",
@@ -1963,71 +360,8 @@
      "gc": 40,
      "dg": -2,
      "pts": 12,
-     "form": [
-      "D",
-      "V",
-      "D",
-      "V",
-      "D"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-30T21:15:00",
-       "home": "PUB OSCAR F.C.",
-       "away": "MONSINES FC",
-       "score": "7-4",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-07T21:15:00",
-       "home": "MONSINES FC",
-       "away": "BARRIO SÉSAMO",
-       "score": "11-0",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-19T22:15:00",
-       "home": "FONTANERÍA RUBIO",
-       "away": "MONSINES FC",
-       "score": "4-6",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-28T22:15:00",
-       "home": "MONSINES FC",
-       "away": "BAR CON PAN Y TODO NAVALCARNERO",
-       "score": "1-6",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-10T22:15:00",
-       "home": "POLEMICAS APARTE FC",
-       "away": "MONSINES FC",
-       "score": "5-10",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-19T21:15:00",
-       "home": "MONSINES FC",
-       "away": "ALLIGATORS",
-       "score": "2-4",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-26T22:15:00",
-       "home": "BETA - PUBLIX CF",
-       "away": "MONSINES FC",
-       "score": "1-2",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-30T21:15:00",
-       "home": "MONSINES FC",
-       "away": "CDE FORUSIA",
-       "score": "2-13",
-       "result": "D"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "2870356",
@@ -2042,71 +376,8 @@
      "gc": 46,
      "dg": -16,
      "pts": 12,
-     "form": [
-      "V",
-      "D",
-      "V",
-      "D",
-      "D"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-28T21:15:00",
-       "home": "POLEMICAS APARTE FC",
-       "away": "ALLIGATORS",
-       "score": "2-6",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-06T21:15:00",
-       "home": "BETA - PUBLIX CF",
-       "away": "POLEMICAS APARTE FC",
-       "score": "1-7",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-20T22:15:00",
-       "home": "POLEMICAS APARTE FC",
-       "away": "CDE FORUSIA",
-       "score": "6-5",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-27T21:15:00",
-       "home": "RECRELEGENS F.C.",
-       "away": "POLEMICAS APARTE FC",
-       "score": "3-4",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-10T22:15:00",
-       "home": "POLEMICAS APARTE FC",
-       "away": "MONSINES FC",
-       "score": "5-10",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-17T22:15:00",
-       "home": "F.C SKBIA-2",
-       "away": "POLEMICAS APARTE FC",
-       "score": "2-5",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-26T21:15:00",
-       "home": "POLEMICAS APARTE FC",
-       "away": "CREATIVE PROJECT",
-       "score": "1-16",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-22T22:15:00",
-       "home": "ACHIPERROS FC",
-       "away": "POLEMICAS APARTE FC",
-       "score": "3-0",
-       "result": "D"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "2739966",
@@ -2121,78 +392,8 @@
      "gc": 55,
      "dg": -21,
      "pts": 7,
-     "form": [
-      "D",
-      "D",
-      "E",
-      "D",
-      "D"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-30T22:15:00",
-       "home": "ACHIPERROS FC",
-       "away": "F.C SKBIA-2",
-       "score": "11-1",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-05T22:15:00",
-       "home": "F.C SKBIA-2",
-       "away": "PUB OSCAR F.C.",
-       "score": "2-9",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-21T21:15:00",
-       "home": "BARRIO SÉSAMO",
-       "away": "F.C SKBIA-2",
-       "score": "2-11",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-29T21:15:00",
-       "home": "F.C SKBIA-2",
-       "away": "FONTANERÍA RUBIO",
-       "score": "2-1",
-       "result": "V"
-      },
-      {
-       "date": "2026-11-09T21:15:00",
-       "home": "BAR CON PAN Y TODO NAVALCARNERO",
-       "away": "F.C SKBIA-2",
-       "score": "6-1",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-17T22:15:00",
-       "home": "F.C SKBIA-2",
-       "away": "POLEMICAS APARTE FC",
-       "score": "2-5",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-23T22:15:00",
-       "home": "ALLIGATORS",
-       "away": "F.C SKBIA-2",
-       "score": "5-5",
-       "result": "E"
-      },
-      {
-       "date": "2026-12-14T21:15:00",
-       "home": "CDE FORUSIA",
-       "away": "F.C SKBIA-2",
-       "score": "9-5",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-22T21:15:00",
-       "home": "F.C SKBIA-2",
-       "away": "BETA - PUBLIX CF",
-       "score": "5-7",
-       "result": "D"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "2332125",
@@ -2207,78 +408,8 @@
      "gc": 51,
      "dg": -26,
      "pts": 7,
-     "form": [
-      "D",
-      "D",
-      "V",
-      "D",
-      "D"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-29T21:15:00",
-       "home": "FONTANERÍA RUBIO",
-       "away": "CDE FORUSIA",
-       "score": "4-3",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-08T21:15:00",
-       "home": "RECRELEGENS F.C.",
-       "away": "FONTANERÍA RUBIO",
-       "score": "4-4",
-       "result": "E"
-      },
-      {
-       "date": "2026-10-19T22:15:00",
-       "home": "FONTANERÍA RUBIO",
-       "away": "MONSINES FC",
-       "score": "4-6",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-29T21:15:00",
-       "home": "F.C SKBIA-2",
-       "away": "FONTANERÍA RUBIO",
-       "score": "2-1",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-12T21:15:00",
-       "home": "FONTANERÍA RUBIO",
-       "away": "CREATIVE PROJECT",
-       "score": "4-16",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-17T21:15:00",
-       "home": "ACHIPERROS FC",
-       "away": "FONTANERÍA RUBIO",
-       "score": "9-0",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-01T22:15:00",
-       "home": "BARRIO SÉSAMO",
-       "away": "FONTANERÍA RUBIO",
-       "score": "4-7",
-       "result": "V"
-      },
-      {
-       "date": "2026-12-09T21:15:00",
-       "home": "FONTANERÍA RUBIO",
-       "away": "PUB OSCAR F.C.",
-       "score": "0-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-15T22:15:00",
-       "home": "FONTANERÍA RUBIO",
-       "away": "SANFERDOG",
-       "score": "1-4",
-       "result": "D"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "2874263",
@@ -2293,64 +424,8 @@
      "gc": 48,
      "dg": -29,
      "pts": 4,
-     "form": [
-      "D",
-      "D",
-      "D",
-      "D",
-      "D"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-29T22:15:00",
-       "home": "BARRIO SÉSAMO",
-       "away": "RECRELEGENS F.C.",
-       "score": "2-4",
-       "result": "V"
-      },
-      {
-       "date": "2026-10-08T21:15:00",
-       "home": "RECRELEGENS F.C.",
-       "away": "FONTANERÍA RUBIO",
-       "score": "4-4",
-       "result": "E"
-      },
-      {
-       "date": "2026-10-22T22:15:00",
-       "home": "BAR CON PAN Y TODO NAVALCARNERO",
-       "away": "RECRELEGENS F.C.",
-       "score": "11-1",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-27T21:15:00",
-       "home": "RECRELEGENS F.C.",
-       "away": "POLEMICAS APARTE FC",
-       "score": "3-4",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-09T22:15:00",
-       "home": "ALLIGATORS",
-       "away": "RECRELEGENS F.C.",
-       "score": "12-1",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-24T21:15:00",
-       "home": "CDE FORUSIA",
-       "away": "RECRELEGENS F.C.",
-       "score": "10-6",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-02T21:15:00",
-       "home": "SANFERDOG",
-       "away": "RECRELEGENS F.C.",
-       "score": "5-0",
-       "result": "D"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "30142",
@@ -2365,71 +440,8 @@
      "gc": 56,
      "dg": -34,
      "pts": 3,
-     "form": [
-      "D",
-      "D",
-      "D",
-      "D",
-      "V"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-28T22:15:00",
-       "home": "BAR CON PAN Y TODO NAVALCARNERO",
-       "away": "BETA - PUBLIX CF",
-       "score": "9-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-06T21:15:00",
-       "home": "BETA - PUBLIX CF",
-       "away": "POLEMICAS APARTE FC",
-       "score": "1-7",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-19T21:15:00",
-       "home": "ALLIGATORS",
-       "away": "BETA - PUBLIX CF",
-       "score": "8-2",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-26T21:15:00",
-       "home": "SANFERDOG",
-       "away": "BETA - PUBLIX CF",
-       "score": "4-3",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-11T21:15:00",
-       "home": "BETA - PUBLIX CF",
-       "away": "CDE FORUSIA",
-       "score": "4-9",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-26T22:15:00",
-       "home": "BETA - PUBLIX CF",
-       "away": "MONSINES FC",
-       "score": "1-2",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-17T21:15:00",
-       "home": "BETA - PUBLIX CF",
-       "away": "CREATIVE PROJECT",
-       "score": "1-12",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-22T21:15:00",
-       "home": "F.C SKBIA-2",
-       "away": "BETA - PUBLIX CF",
-       "score": "5-7",
-       "result": "V"
-      }
-     ]
+     "form": [],
+     "matches": []
     },
     {
      "id": "30160",
@@ -2444,78 +456,8 @@
      "gc": 103,
      "dg": -88,
      "pts": 0,
-     "form": [
-      "D",
-      "D",
-      "D",
-      "D",
-      "D"
-     ],
-     "matches": [
-      {
-       "date": "2026-09-29T22:15:00",
-       "home": "BARRIO SÉSAMO",
-       "away": "RECRELEGENS F.C.",
-       "score": "2-4",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-07T21:15:00",
-       "home": "MONSINES FC",
-       "away": "BARRIO SÉSAMO",
-       "score": "11-0",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-21T21:15:00",
-       "home": "BARRIO SÉSAMO",
-       "away": "F.C SKBIA-2",
-       "score": "2-11",
-       "result": "D"
-      },
-      {
-       "date": "2026-10-27T22:15:00",
-       "home": "CREATIVE PROJECT",
-       "away": "BARRIO SÉSAMO",
-       "score": "15-1",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-16T21:15:00",
-       "home": "PUB OSCAR F.C.",
-       "away": "BARRIO SÉSAMO",
-       "score": "18-2",
-       "result": "D"
-      },
-      {
-       "date": "2026-11-25T21:15:00",
-       "home": "BARRIO SÉSAMO",
-       "away": "SANFERDOG",
-       "score": "0-17",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-01T22:15:00",
-       "home": "BARRIO SÉSAMO",
-       "away": "FONTANERÍA RUBIO",
-       "score": "4-7",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-09T22:15:00",
-       "home": "BARRIO SÉSAMO",
-       "away": "ACHIPERROS FC",
-       "score": "1-12",
-       "result": "D"
-      },
-      {
-       "date": "2026-12-14T22:15:00",
-       "home": "BAR CON PAN Y TODO NAVALCARNERO",
-       "away": "BARRIO SÉSAMO",
-       "score": "8-3",
-       "result": "D"
-      }
-     ]
+     "form": [],
+     "matches": []
     }
    ]
   }
