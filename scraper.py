@@ -57,100 +57,132 @@ def _check_blocked(r: requests.Response) -> None:
 
 
 def fetch_fixtures(session: requests.Session, team_id: int | str = TEAM_ID) -> str:
-    """Historial completo de partidos de un equipo (pestaña «Partidos» de Competize).
+    """Página del equipo con todos sus partidos (próximos y resultados) en el HTML.
 
-    Competize pagina los resultados (25 por página). Se usa el endpoint
-    `ajaxFilterMatchesTab` con `sortBy=date_desc` (más recientes primero) y se
-    recorren todas las páginas hasta agotarlas, concatenando el HTML.
+    Competize rediseñó la web (dic-2026): el endpoint AJAX `ajaxFilterMatchesTab` ya no
+    existe (404). Ahora la pestaña de partidos se renderiza en el servidor, dentro de la
+    propia página del equipo (secciones `data-tabs="matches"` y `data-tabs="results"`).
     """
-    team_url = f"{BASE}/team/view/{team_id}"
-    if not any("csrf" in c.name for c in session.cookies):
-        first = session.get(TEAM_URL, timeout=30)
-        _check_blocked(first)
-        first.raise_for_status()
-    token = next((c.value for c in session.cookies if "csrf" in c.name), None)
-    if not token:
-        raise RuntimeError("No se encontró la cookie CSRF de Competize")
+    url = f"{BASE}/team/view/{team_id}"
+    r = session.get(url, timeout=30)
+    _check_blocked(r)
+    r.raise_for_status()
+    return r.text
 
-    pages: list[str] = []
-    seen_hrefs: set[str] = set()
-    for page in range(1, 11):  # límite de seguridad: máx 10 páginas
-        r = session.post(
-            f"{BASE}/team/ajaxFilterMatchesTab",
-            data={"csrf_token_competize_production": token, "page": page, "team": team_id,
-                  "sortBy": "date_desc", "matchDate": 0, "status": -1,
-                  "idEvent": 0, "idOrganiser": 0, "idSeason": 0},
-            headers={"X-Requested-With": "XMLHttpRequest", "Referer": team_url},
-            timeout=30,
-        )
-        r.raise_for_status()
-        soup = BeautifulSoup(r.text, "html.parser")
-        if not soup.select(".match-round"):
-            break  # página sin partidos: fin de la paginación
-        hrefs = {a["href"] for a in soup.select("a.link-encapsulated") if a.has_attr("href")}
-        if hrefs and hrefs <= seen_hrefs:
-            break  # la página no aporta partidos nuevos (paginación agotada o rota)
-        seen_hrefs |= hrefs
-        pages.append(r.text)
 
-    if not pages:
-        # Fallback al endpoint original por si el de filtrado cambia de nombre
-        r = session.post(
-            f"{BASE}/team/loadFixturesTab",
-            data={"csrf_token_competize_production": token, "team": team_id,
-                  "idEvent": 0, "idOrganiser": 0, "idSeason": 0},
-            headers={"X-Requested-With": "XMLHttpRequest", "Referer": team_url},
-            timeout=30,
-        )
-        r.raise_for_status()
-        return r.text
-    return "\n".join(pages)
+def _year_for(month: int, since: date) -> int:
+    """Año del partido: la temporada arranca en agosto (26/27 = ago-2026..jul-2027)."""
+    return since.year if month >= since.month else since.year + 1
+
+
+def _parse_short_date(text: str, since: date) -> datetime | None:
+    """'Miércoles 13 Ene' / 'Mar 22 Dic' -> datetime (hora 00:00, año inferido por temporada)."""
+    m = re.search(r"(\d{1,2})\s+(\w{3})", text)
+    if not m:
+        return None
+    mon = m.group(2).lower()[:3]
+    if mon not in MONTHS:
+        return None
+    month = MONTHS[mon]
+    return datetime(_year_for(month, since), month, int(m.group(1)))
+
+
+def _split_vs(text: str) -> tuple[str, str]:
+    """'ACHIPERROS FC vs BETA - PUBLIX CF' -> (local, visitante)."""
+    parts = re.split(r"\s+vs\s+", text.strip(), maxsplit=1)
+    return (parts[0].strip(), parts[1].strip()) if len(parts) == 2 else (text.strip(), "")
+
+
+def _parse_eyebrow(text: str) -> tuple[str, str]:
+    """'FÚTBOL 7 LABORAL 26/27, Jornada 10, victoria' -> (competición, 'Jornada 10')."""
+    comp, _, rest = text.partition(", ")
+    md = ""
+    mm = re.search(r"Jornada\s+\d+", rest)
+    if mm:
+        md = mm.group(0)
+    return comp.strip(), md
 
 
 def parse_matches(html: str) -> list[dict]:
+    """Partidos de un equipo desde la página nueva de Competize (server-side rendering).
+
+    Lee dos secciones: `data-tabs="matches"` (partidos por jugar, con hora e instalación)
+    y `data-tabs="results"` (resultados, con marcador pero sin hora).
+    """
     soup = BeautifulSoup(html, "html.parser")
-    matches = []
+    since = season_start(date.today())
+    matches: list[dict] = []
     seen: set[str] = set()
-    for rnd in soup.select(".matches-round"):
-        title = rnd.select_one(".matches-round-title")
-        matchday = title.get_text(strip=True) if title else ""
-        for card in rnd.select(".match-round"):
-            link = card.select_one("a.link-encapsulated")
-            date_el = card.select_one(".info-date")
-            if not link or not date_el:
-                continue
-            m = re.search(r"/(\d+)$", link["href"])
-            if not m:
-                continue
-            mid = m.group(1)
-            if mid in seen:
-                continue  # dedupe: Competize puede repetir el listado completo en cada página
-            seen.add(mid)
-            start = parse_date(date_el.get_text())
-            if not start:
-                continue
-            names = [n.get_text(strip=True) for n in card.select(".match-round-team-name span")]
-            if len(names) < 2:
-                continue
-            score = [s.get_text(strip=True) for s in card.select(".match-round-scoreboard span")]
-            score = [s for s in score if s]
-            status_el = card.select_one(".match-round-score")
-            status = status_el.get_text(strip=True) if status_el else ""
-            postponed = any(w in status.lower() for w in ("pospuesto", "aplazado", "suspendido"))
-            group = card.select_one(".info-group")
-            venue = card.select_one(".match-round-venue")
-            matches.append({
-                "id": mid,
-                "url": link["href"],
-                "start": start,
-                "matchday": matchday,
-                "group": group.get_text(strip=True) if group else "",
-                "home": names[0],
-                "away": names[1],
-                "score": score if len(score) == 2 else None,
-                "venue": venue.get_text(strip=True) if venue else "",
-                "postponed": postponed,
-            })
+
+    def _add(mid, url, start, home, away, score, matchday, group, venue, postponed):
+        if not mid or mid in seen or start is None or not home:
+            return
+        seen.add(mid)
+        matches.append({
+            "id": mid, "url": url, "start": start, "matchday": matchday, "group": group,
+            "home": home, "away": away, "score": score, "venue": venue, "postponed": postponed,
+        })
+
+    # --- Partidos por jugar (próximos) ---
+    sec = soup.select_one('section[data-tabs="matches"]')
+    for card in (sec.select(".team-page__match") if sec else []):
+        link = card.select_one(".team-page__versus a")
+        if not link:
+            continue
+        mm = re.search(r"matches/view/(\d+)", link.get("href", ""))
+        mid = mm.group(1) if mm else ""
+        if mid in seen:
+            continue
+        day_el = card.select_one(".team-page__day")
+        start = _parse_short_date(day_el.get_text(" ", strip=True) if day_el else "", since)
+        where = card.select_one(".team-page__where")
+        time_s, venue = "", ""
+        if where:
+            t = where.select_one("strong")
+            time_s = t.get_text(strip=True) if t else ""
+            ps = where.select("p")
+            if len(ps) >= 2:
+                venue = ps[1].get_text(" ", strip=True)
+        if start and time_s:
+            hm = time_s.split(":")
+            if len(hm) == 2:
+                try:
+                    start = start.replace(hour=int(hm[0]), minute=int(hm[1]))
+                except ValueError:
+                    pass
+        eyebrow = card.select_one(".team-page__eyebrow")
+        comp, matchday = _parse_eyebrow(eyebrow.get_text(" ", strip=True) if eyebrow else "")
+        home, away = _split_vs(link.get_text(" ", strip=True))
+        _add(mid, link["href"], start, home, away, None, matchday, comp, venue, False)
+
+    # --- Resultados (pasados) ---
+    sec = soup.select_one('section[data-tabs="results"]')
+    for li in (sec.select("li") if sec else []):
+        link = li.select_one("a")
+        date_el = li.select_one(".team-page__date")
+        if not link or not date_el:
+            continue
+        mm = re.search(r"matches/view/(\d+)", link.get("href", ""))
+        mid = mm.group(1) if mm else ""
+        if mid in seen:
+            continue
+        start = _parse_short_date(date_el.get_text(" ", strip=True), since)
+        score = None
+        score_el = li.select_one(".team-page__score")
+        if score_el:
+            sm = re.fullmatch(r"\s*(\d+)\s*[-–—:]\s*(\d+)\s*", score_el.get_text(" ", strip=True))
+            if sm:
+                score = [sm.group(1), sm.group(2)]
+        outcome = li.select_one(".team-page__outcome")
+        small = li.select_one("small")
+        small_txt = small.get_text(" ", strip=True) if small else ""
+        outcome_txt = outcome.get_text(" ", strip=True) if outcome else ""
+        postponed = any(w in (small_txt + " " + outcome_txt).lower()
+                        for w in ("pospuesto", "aplazado", "suspendido"))
+        comp, matchday = _parse_eyebrow(small_txt)
+        home, away = _split_vs(link.get_text(" ", strip=True))
+        _add(mid, link["href"], start, home, away, score, matchday, comp, "", postponed)
+
     return matches
 
 
@@ -319,10 +351,18 @@ def main():
 
     cache = json.loads(CACHE_FILE.read_text(encoding="utf-8")) if CACHE_FILE.exists() else {}
     for m in matches:
-        if not isinstance(cache.get(m["id"]), dict) or not cache[m["id"]].get("url"):
+        entry = cache.get(m["id"])
+        if not isinstance(entry, dict) or "url" not in entry or "time" not in entry:
             cache[m["id"]] = stats.competition_info(session, m["url"])
         info = cache[m["id"]]
         m["competition"], m["competition_url"], m["competition_id"] = info["name"], info["url"], info["id"]
+        # La lista de resultados no trae hora; se rellena desde el detalle del partido.
+        if info.get("time") and m["start"] and m["start"].hour == 0 and m["start"].minute == 0:
+            try:
+                hh, mm = info["time"].split(":")
+                m["start"] = m["start"].replace(hour=int(hh), minute=int(mm))
+            except ValueError:
+                pass
     CACHE_FILE.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
 
     # Partidos "pospuestos" en la lista pero con resultado real en el detalle

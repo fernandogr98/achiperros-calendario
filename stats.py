@@ -57,12 +57,20 @@ def _ajax(session: requests.Session, url: str, referer: str, **data) -> requests
 
 
 def competition_info(session: requests.Session, match_url: str) -> dict:
-    """Nombre y URL de la competición a la que pertenece un partido."""
+    """Nombre, URL e ID de la competición de un partido, más la hora de comienzo.
+
+    La hora la extraemos del detalle del partido porque la lista de resultados de la
+    página del equipo ya no la trae (rediseño de dic-2026).
+    """
     html = session.get(match_url, timeout=30).text
-    m = re.search(r"(https://www\.competize\.com/es/competition/view/(\d+)[^'\"/]*)/results'>([^<]+)</a>", html)
-    if not m:
-        return {"name": "", "url": "", "id": ""}
-    return {"name": m.group(3).strip(), "url": m.group(1), "id": m.group(2)}
+    info = {"name": "", "url": "", "id": "", "time": ""}
+    m = re.search(r'href="([^"]*competition/view/(\d+)[^"]*)"[^>]*>([^<]+)</a>', html)
+    if m:
+        info.update(name=m.group(3).strip(), url=m.group(1), id=m.group(2))
+    t = re.search(r"Comienzo</div>\s*.*?(\d{1,2}):(\d{2})", html)
+    if t:
+        info["time"] = f"{t.group(1)}:{t.group(2)}"
+    return info
 
 
 def _standings(soup: BeautifulSoup) -> list[dict]:
