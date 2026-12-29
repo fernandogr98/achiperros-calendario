@@ -186,6 +186,61 @@ def parse_matches(html: str) -> list[dict]:
     return matches
 
 
+def parse_competition_matches(html: str) -> list[dict]:
+    """Partidos de una COMPETICIÓN (fragmento `matchesContent` del endpoint de la liga).
+
+    Esta vista NO cambió con el rediseño de dic-2026: sigue usando `.matches-round` /
+    `.match-round`, con fechas `parse_date` (día + año + hora) e `.info-group` (fase).
+    La usa `league.py` para la agenda del vigilante y el fichero de equipos.
+    """
+    soup = BeautifulSoup(html, "html.parser")
+    matches = []
+    seen: set[str] = set()
+    for rnd in soup.select(".matches-round"):
+        title = rnd.select_one(".matches-round-title")
+        round_day = title.get_text(strip=True) if title else ""
+        for card in rnd.select(".match-round"):
+            link = card.select_one("a.link-encapsulated")
+            date_el = card.select_one(".info-date")
+            if not link or not date_el:
+                continue
+            m = re.search(r"/(\d+)$", link["href"])
+            if not m:
+                continue
+            mid = m.group(1)
+            if mid in seen:
+                continue
+            seen.add(mid)
+            start = parse_date(date_el.get_text())
+            if not start:
+                continue
+            names = [n.get_text(strip=True) for n in card.select(".match-round-team-name span")]
+            if len(names) < 2:
+                continue
+            score = [s.get_text(strip=True) for s in card.select(".match-round-scoreboard span")]
+            score = [s for s in score if s]
+            status_el = card.select_one(".match-round-score")
+            status = status_el.get_text(strip=True) if status_el else ""
+            postponed = any(w in status.lower() for w in ("pospuesto", "aplazado", "suspendido"))
+            md_el = card.select_one(".match-round-matchday")
+            matchday = md_el.get_text(strip=True) if md_el else round_day
+            group = card.select_one(".info-group")
+            venue = card.select_one(".match-round-venue")
+            matches.append({
+                "id": mid,
+                "url": link["href"],
+                "start": start,
+                "matchday": matchday,
+                "group": group.get_text(strip=True) if group else "",
+                "home": names[0],
+                "away": names[1],
+                "score": score if len(score) == 2 else None,
+                "venue": venue.get_text(strip=True) if venue else "",
+                "postponed": postponed,
+            })
+    return matches
+
+
 def _players(side) -> list[dict]:
     """Jugadores de un equipo con sus estadísticas ({'Gol': 2, 'Tarjeta Amarilla': 1, ...})."""
     players = []
