@@ -153,7 +153,7 @@ def parse_matches(html: str) -> list[dict]:
         eyebrow = card.select_one(".team-page__eyebrow")
         comp, matchday = _parse_eyebrow(eyebrow.get_text(" ", strip=True) if eyebrow else "")
         home, away = _split_vs(link.get_text(" ", strip=True))
-        _add(mid, link["href"], start, home, away, None, matchday, comp, venue, False)
+        _add(mid, link["href"], start, home, away, None, matchday, "", venue, False)
 
     # --- Resultados (pasados) ---
     sec = soup.select_one('section[data-tabs="results"]')
@@ -181,7 +181,7 @@ def parse_matches(html: str) -> list[dict]:
                         for w in ("pospuesto", "aplazado", "suspendido"))
         comp, matchday = _parse_eyebrow(small_txt)
         home, away = _split_vs(link.get_text(" ", strip=True))
-        _add(mid, link["href"], start, home, away, score, matchday, comp, "", postponed)
+        _add(mid, link["href"], start, home, away, score, matchday, "", "", postponed)
 
     return matches
 
